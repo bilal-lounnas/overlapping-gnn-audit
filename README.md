@@ -53,3 +53,7 @@ Two components must be fetched separately. Without them, the tests that use them
 - Amazon and DBLP: from the [SNAP collection](https://snap.stanford.edu/data/), Yang and Leskovec (2015).
 
 `data/processed/` holds the cleaned versions used here; `data/README.md` describes the cleaning. Please cite the original sources. The code in `third_party/` keeps its own licences.
+
+## Licence
+
+MIT, see `LICENSE`. It covers our own code, protocols and results. It does not cover `third_party/`, where each folder keeps its authors' licence, or the networks in `data/processed/` and the Amazon and DBLP samples in `results/stage5/samples/`, which remain under the terms of their original sources.
