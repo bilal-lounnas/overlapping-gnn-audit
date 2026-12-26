@@ -40,7 +40,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m pytest tests
 ```
 
-Two components must be fetched separately:
+Two components must be fetched separately. Without them, the tests that use them stop with "file not found":
 
 - **OSLOM** (GPL): download `OSLOM2.tar.gz` from oslom.org, check it against `third_party/DOWNLOADS.json`, unpack it to `third_party/oslom_src/`, and run `third_party/oslom_build/build.sh`. Anything that uses OSLOM needs it, including rule R7.
 - **UCoDe reference code** (no stated licence): only needed by the test that checks the UCoDe port. Files and versions are in `third_party/DOWNLOADS.json`.
