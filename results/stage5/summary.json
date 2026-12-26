@@ -1,0 +1,9885 @@
+{
+ "runs": 700,
+ "versions": [
+  [
+   "cea1dd815a99985c",
+   "7dd9e3a5d7038d6c"
+  ]
+ ],
+ "same_graphs": true,
+ "same_splits": true,
+ "nocd": {
+  "verdict": "not supported",
+  "units": {
+   "fb_348": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_414": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_686": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_698": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_1684": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_1912": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "amazon": [
+    "fail",
+    [
+     "A0 retention",
+     "A1 retention"
+    ]
+   ],
+   "dblp": [
+    "fail",
+    [
+     "A0 retention",
+     "A1 retention"
+    ]
+   ]
+  },
+  "A": {
+   "fb_348": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4187,
+      "retention": 1.0,
+      "matched": 33.7,
+      "false": 31.3,
+      "real": 44.0,
+      "between_kept": 1.0,
+      "recovery": 0.5611,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3316,
+      "retention": 0.9505,
+      "matched": 32.0,
+      "false": 20.0,
+      "real": 39.0,
+      "between_kept": 0.7,
+      "recovery": 0.5333,
+      "retention_by_size": [
+       0.857,
+       0.943,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.15,
+       0.636,
+       0.727,
+       0.9
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0929,
+      "retention": 0.7426,
+      "matched": 25.0,
+      "false": 3.3,
+      "real": 27.7,
+      "between_kept": 0.458,
+      "recovery": 0.4167,
+      "retention_by_size": [
+       0.619,
+       0.6,
+       0.9,
+       0.933
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.136,
+       0.233
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.255,
+      "retention": 0.9208,
+      "matched": 31.0,
+      "false": 14.0,
+      "real": 41.0,
+      "between_kept": 0.638,
+      "recovery": 0.5167,
+      "retention_by_size": [
+       0.571,
+       1.029,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.273,
+       1.2
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1686,
+      "retention": 0.7723,
+      "matched": 26.0,
+      "false": 6.0,
+      "real": 26.0,
+      "between_kept": 0.468,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       0.286,
+       0.771,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.6
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.04,
+      "retention": 0.5644,
+      "matched": 19.0,
+      "false": 1.0,
+      "real": 18.0,
+      "between_kept": 1.0,
+      "recovery": 0.3167,
+      "retention_by_size": [
+       0.571,
+       0.343,
+       0.6,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.1
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1194,
+      "retention": 0.8317,
+      "matched": 28.0,
+      "false": 4.0,
+      "real": 28.0,
+      "between_kept": 1.0,
+      "recovery": 0.4667,
+      "retention_by_size": [
+       0.571,
+       0.771,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.4
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1435,
+       "omega": 0.2054,
+       "coverage": 0.733,
+       "K_hat": 23.2,
+       "mean_memberships": 1.5397,
+       "f1": 0.3475,
+       "precision": 0.2366,
+       "recall": 0.6567,
+       "jaccard": 0.3704,
+       "best_f1": 0.4772
+      },
+      "seed": {
+       "onmi": 0.1553,
+       "omega": 0.1971,
+       "coverage": 0.6906,
+       "K_hat": 18.2,
+       "mean_memberships": 1.3946,
+       "f1": 0.3656,
+       "precision": 0.2559,
+       "recall": 0.6429,
+       "jaccard": 0.3802,
+       "best_f1": 0.4901
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3806,
+      "retention": 1.0,
+      "matched": 33.3,
+      "false": 24.3,
+      "real": 39.0,
+      "between_kept": 1.0,
+      "recovery": 0.5556,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1709,
+      "retention": 0.98,
+      "matched": 32.7,
+      "false": 7.7,
+      "real": 34.7,
+      "between_kept": 0.684,
+      "recovery": 0.5444,
+      "retention_by_size": [
+       1.0,
+       0.949,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.091,
+       0.143,
+       0.69
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1053,
+      "retention": 0.84,
+      "matched": 28.0,
+      "false": 4.0,
+      "real": 27.3,
+      "between_kept": 0.465,
+      "recovery": 0.4667,
+      "retention_by_size": [
+       0.625,
+       0.744,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.414
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3294,
+      "retention": 1.02,
+      "matched": 34.0,
+      "false": 21.0,
+      "real": 42.0,
+      "between_kept": 0.625,
+      "recovery": 0.5667,
+      "retention_by_size": [
+       1.125,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.273,
+       1.286,
+       1.448
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.2581,
+      "retention": 0.87,
+      "matched": 29.0,
+      "false": 11.0,
+      "real": 31.0,
+      "between_kept": 0.4,
+      "recovery": 0.4833,
+      "retention_by_size": [
+       0.75,
+       0.769,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       1.138
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1352,
+      "retention": 0.78,
+      "matched": 26.0,
+      "false": 4.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       1.125,
+       0.538,
+       0.8,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.414
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1619,
+      "retention": 0.78,
+      "matched": 26.0,
+      "false": 5.0,
+      "real": 26.0,
+      "between_kept": 1.0,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       0.562,
+       0.692,
+       0.9,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.517
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1614,
+       "omega": 0.1715,
+       "coverage": 0.7871,
+       "K_hat": 20.8,
+       "mean_memberships": 1.4621,
+       "f1": 0.3506,
+       "precision": 0.2419,
+       "recall": 0.6389,
+       "jaccard": 0.3719,
+       "best_f1": 0.4811
+      },
+      "seed": {
+       "onmi": 0.19,
+       "omega": 0.2077,
+       "coverage": 0.7152,
+       "K_hat": 13.8,
+       "mean_memberships": 1.196,
+       "f1": 0.406,
+       "precision": 0.2994,
+       "recall": 0.6381,
+       "jaccard": 0.4055,
+       "best_f1": 0.5249
+      }
+     }
+    }
+   },
+   "fb_414": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4201,
+      "retention": 1.0,
+      "matched": 24.7,
+      "false": 25.7,
+      "real": 35.0,
+      "between_kept": 1.0,
+      "recovery": 0.7048,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2612,
+      "retention": 0.9865,
+      "matched": 24.3,
+      "false": 12.3,
+      "real": 34.7,
+      "between_kept": 0.84,
+      "recovery": 0.6952,
+      "retention_by_size": [
+       0.938,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.2,
+       0.125,
+       0.8
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.038,
+      "retention": 0.7162,
+      "matched": 17.7,
+      "false": 1.7,
+      "real": 24.0,
+      "between_kept": 0.0,
+      "recovery": 0.5048,
+      "retention_by_size": [
+       0.688,
+       0.462,
+       0.8,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.125
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3906,
+      "retention": 0.8514,
+      "matched": 21.0,
+      "false": 18.0,
+      "real": 28.0,
+      "between_kept": 0.444,
+      "recovery": 0.6,
+      "retention_by_size": [
+       0.75,
+       0.462,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.562,
+       1.125
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.04,
+      "retention": 0.8108,
+      "matched": 20.0,
+      "false": 1.0,
+      "real": 22.0,
+      "between_kept": 0.556,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       0.75,
+       0.231,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.075
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 0.8108,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       0.938,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.375
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.21,
+      "retention": 0.7703,
+      "matched": 19.0,
+      "false": 5.0,
+      "real": 19.0,
+      "between_kept": 0.0,
+      "recovery": 0.5429,
+      "retention_by_size": [
+       0.75,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.375
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.3211,
+       "omega": 0.2378,
+       "coverage": 0.9047,
+       "K_hat": 14.0,
+       "mean_memberships": 1.65,
+       "f1": 0.4211,
+       "precision": 0.284,
+       "recall": 0.82,
+       "jaccard": 0.4878,
+       "best_f1": 0.5751
+      },
+      "seed": {
+       "onmi": 0.3893,
+       "omega": 0.2622,
+       "coverage": 0.8473,
+       "K_hat": 11.2,
+       "mean_memberships": 1.3813,
+       "f1": 0.477,
+       "precision": 0.3399,
+       "recall": 0.8129,
+       "jaccard": 0.5322,
+       "best_f1": 0.6256
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.5168,
+      "retention": 1.0,
+      "matched": 25.0,
+      "false": 35.3,
+      "real": 32.7,
+      "between_kept": 1.0,
+      "recovery": 0.7143,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.4105,
+      "retention": 0.9867,
+      "matched": 24.7,
+      "false": 23.0,
+      "real": 32.3,
+      "between_kept": 0.606,
+      "recovery": 0.7048,
+      "retention_by_size": [
+       0.938,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.111,
+       0.273,
+       0.64,
+       0.923
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0206,
+      "retention": 0.72,
+      "matched": 18.0,
+      "false": 0.7,
+      "real": 22.3,
+      "between_kept": 0.121,
+      "recovery": 0.5143,
+      "retention_by_size": [
+       0.75,
+       0.429,
+       0.8,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.038
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.4342,
+      "retention": 0.92,
+      "matched": 23.0,
+      "false": 23.0,
+      "real": 30.0,
+      "between_kept": 0.455,
+      "recovery": 0.6571,
+      "retention_by_size": [
+       0.938,
+       0.643,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.84,
+       0.923
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1067,
+      "retention": 0.88,
+      "matched": 22.0,
+      "false": 3.0,
+      "real": 24.0,
+      "between_kept": 0.455,
+      "recovery": 0.6286,
+      "retention_by_size": [
+       0.938,
+       0.429,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.173
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.12,
+      "retention": 0.72,
+      "matched": 18.0,
+      "false": 3.0,
+      "real": 18.0,
+      "between_kept": 0.0,
+      "recovery": 0.5143,
+      "retention_by_size": [
+       0.938,
+       0.0,
+       0.6,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.173
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 0.8,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       0.938,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.288
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2674,
+       "omega": 0.2959,
+       "coverage": 0.9193,
+       "K_hat": 15.6,
+       "mean_memberships": 1.6207,
+       "f1": 0.42,
+       "precision": 0.2843,
+       "recall": 0.8082,
+       "jaccard": 0.4237,
+       "best_f1": 0.5051
+      },
+      "seed": {
+       "onmi": 0.3139,
+       "omega": 0.3071,
+       "coverage": 0.888,
+       "K_hat": 12.2,
+       "mean_memberships": 1.4513,
+       "f1": 0.458,
+       "precision": 0.323,
+       "recall": 0.8047,
+       "jaccard": 0.4651,
+       "best_f1": 0.5506
+      }
+     }
+    }
+   },
+   "fb_686": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4993,
+      "retention": 1.0,
+      "matched": 35.7,
+      "false": 33.3,
+      "real": 33.3,
+      "between_kept": 1.0,
+      "recovery": 0.5487,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3733,
+      "retention": 0.9907,
+      "matched": 35.3,
+      "false": 20.0,
+      "real": 33.0,
+      "between_kept": 0.756,
+      "recovery": 0.5436,
+      "retention_by_size": [
+       1.0,
+       0.938,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.167,
+       0.0,
+       0.2,
+       0.902
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.7944,
+      "matched": 28.3,
+      "false": 0.0,
+      "real": 20.3,
+      "between_kept": 0.14,
+      "recovery": 0.4359,
+      "retention_by_size": [
+       0.75,
+       0.75,
+       0.733,
+       0.933
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3588,
+      "retention": 0.9252,
+      "matched": 33.0,
+      "false": 18.0,
+      "real": 32.0,
+      "between_kept": 0.542,
+      "recovery": 0.5077,
+      "retention_by_size": [
+       0.562,
+       0.938,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.4,
+       0.787
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.2079,
+      "retention": 0.8972,
+      "matched": 32.0,
+      "false": 8.0,
+      "real": 30.0,
+      "between_kept": 0.375,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.375,
+       0.938,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.393
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1476,
+      "retention": 0.9813,
+      "matched": 35.0,
+      "false": 5.0,
+      "real": 29.0,
+      "between_kept": 1.0,
+      "recovery": 0.5385,
+      "retention_by_size": [
+       0.938,
+       0.938,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.246
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1571,
+      "retention": 0.8972,
+      "matched": 32.0,
+      "false": 5.0,
+      "real": 27.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.562,
+       0.938,
+       1.0,
+       0.9
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.246
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1627,
+       "omega": 0.1444,
+       "coverage": 0.8935,
+       "K_hat": 19.0,
+       "mean_memberships": 1.7673,
+       "f1": 0.3397,
+       "precision": 0.2789,
+       "recall": 0.4346,
+       "jaccard": 0.3422,
+       "best_f1": 0.4572
+      },
+      "seed": {
+       "onmi": 0.184,
+       "omega": 0.1604,
+       "coverage": 0.8458,
+       "K_hat": 15.6,
+       "mean_memberships": 1.5792,
+       "f1": 0.3626,
+       "precision": 0.3119,
+       "recall": 0.4336,
+       "jaccard": 0.3628,
+       "best_f1": 0.4828
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.5129,
+      "retention": 1.0,
+      "matched": 35.0,
+      "false": 36.7,
+      "real": 34.3,
+      "between_kept": 1.0,
+      "recovery": 0.5385,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3977,
+      "retention": 1.0,
+      "matched": 35.0,
+      "false": 23.0,
+      "real": 34.3,
+      "between_kept": 0.671,
+      "recovery": 0.5385,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.4,
+       0.286,
+       0.379,
+       0.877
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0361,
+      "retention": 0.6762,
+      "matched": 23.7,
+      "false": 1.3,
+      "real": 19.0,
+      "between_kept": 0.171,
+      "recovery": 0.3641,
+      "retention_by_size": [
+       0.533,
+       0.8,
+       0.6,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.07
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.4576,
+      "retention": 0.9143,
+      "matched": 32.0,
+      "false": 25.0,
+      "real": 30.0,
+      "between_kept": 0.333,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.4,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.931,
+       0.842
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.2821,
+      "retention": 0.8857,
+      "matched": 31.0,
+      "false": 11.0,
+      "real": 27.0,
+      "between_kept": 0.267,
+      "recovery": 0.4769,
+      "retention_by_size": [
+       0.2,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.103,
+       0.526
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1738,
+      "retention": 0.9714,
+      "matched": 34.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.5231,
+      "retention_by_size": [
+       0.8,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.263
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1667,
+      "retention": 0.8571,
+      "matched": 30.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4615,
+      "retention_by_size": [
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.263
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1504,
+       "omega": 0.1401,
+       "coverage": 0.897,
+       "K_hat": 19.2,
+       "mean_memberships": 1.869,
+       "f1": 0.3393,
+       "precision": 0.2727,
+       "recall": 0.4493,
+       "jaccard": 0.3221,
+       "best_f1": 0.4372
+      },
+      "seed": {
+       "onmi": 0.1828,
+       "omega": 0.1536,
+       "coverage": 0.828,
+       "K_hat": 15.2,
+       "mean_memberships": 1.5804,
+       "f1": 0.3728,
+       "precision": 0.3222,
+       "recall": 0.4446,
+       "jaccard": 0.3471,
+       "best_f1": 0.4675
+      }
+     }
+    }
+   },
+   "fb_698": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.6349,
+      "retention": 1.0,
+      "matched": 38.7,
+      "false": 50.3,
+      "real": 28.7,
+      "between_kept": 1.0,
+      "recovery": 0.9667,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       null
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.5844,
+      "retention": 1.0,
+      "matched": 38.7,
+      "false": 41.0,
+      "real": 28.3,
+      "between_kept": 0.857,
+      "recovery": 0.9667,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.56,
+       0.926,
+       1.0,
+       null
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.0,
+      "matched": 0.0,
+      "false": 0.0,
+      "real": 0.0,
+      "between_kept": 0.0,
+      "recovery": 0.0,
+      "retention_by_size": [
+       0.0,
+       0.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.7241,
+      "matched": 28.0,
+      "false": 0.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.7,
+      "retention_by_size": [
+       0.536,
+       0.9,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.7759,
+      "matched": 30.0,
+      "false": 0.0,
+      "real": 23.0,
+      "between_kept": 0.444,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.536,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0286,
+      "retention": 0.75,
+      "matched": 29.0,
+      "false": 1.0,
+      "real": 20.0,
+      "between_kept": 1.0,
+      "recovery": 0.725,
+      "retention_by_size": [
+       0.482,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0905,
+      "retention": 0.8534,
+      "matched": 33.0,
+      "false": 3.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.825,
+      "retention_by_size": [
+       0.696,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2304,
+       "omega": 0.2269,
+       "coverage": 0.9951,
+       "K_hat": 18.2,
+       "mean_memberships": 1.7164,
+       "f1": 0.3726,
+       "precision": 0.2523,
+       "recall": 0.7135,
+       "jaccard": 0.4712,
+       "best_f1": 0.5588
+      },
+      "seed": {
+       "onmi": 0.2483,
+       "omega": 0.2326,
+       "coverage": 0.982,
+       "K_hat": 16.4,
+       "mean_memberships": 1.6066,
+       "f1": 0.3902,
+       "precision": 0.2694,
+       "recall": 0.7108,
+       "jaccard": 0.4814,
+       "best_f1": 0.5695
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.6343,
+      "retention": 1.0,
+      "matched": 40.0,
+      "false": 51.0,
+      "real": 29.3,
+      "between_kept": 1.0,
+      "recovery": 1.0,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       null
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.5949,
+      "retention": 1.0,
+      "matched": 40.0,
+      "false": 43.3,
+      "real": 29.0,
+      "between_kept": 0.931,
+      "recovery": 1.0,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.789,
+       0.867,
+       1.0,
+       null
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.0,
+      "matched": 0.0,
+      "false": 0.0,
+      "real": 0.0,
+      "between_kept": 0.0,
+      "recovery": 0.0,
+      "retention_by_size": [
+       0.0,
+       0.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.05,
+      "retention": 0.7,
+      "matched": 28.0,
+      "false": 1.0,
+      "real": 17.0,
+      "between_kept": 0.0,
+      "recovery": 0.7,
+      "retention_by_size": [
+       0.4,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.036,
+       0.0,
+       null
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.08,
+      "retention": 0.75,
+      "matched": 30.0,
+      "false": 2.0,
+      "real": 18.0,
+      "between_kept": 0.05,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.5,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.072,
+       0.0,
+       null
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.775,
+      "matched": 31.0,
+      "false": 0.0,
+      "real": 19.0,
+      "between_kept": 1.0,
+      "recovery": 0.775,
+      "retention_by_size": [
+       0.55,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1286,
+      "retention": 0.975,
+      "matched": 39.0,
+      "false": 4.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.975,
+      "retention_by_size": [
+       0.95,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2335,
+       "omega": 0.2454,
+       "coverage": 0.9869,
+       "K_hat": 17.2,
+       "mean_memberships": 1.5852,
+       "f1": 0.371,
+       "precision": 0.2566,
+       "recall": 0.6703,
+       "jaccard": 0.4608,
+       "best_f1": 0.5514
+      },
+      "seed": {
+       "onmi": 0.2397,
+       "omega": 0.2455,
+       "coverage": 0.9803,
+       "K_hat": 16.4,
+       "mean_memberships": 1.5459,
+       "f1": 0.3751,
+       "precision": 0.2615,
+       "recall": 0.6649,
+       "jaccard": 0.4653,
+       "best_f1": 0.5562
+      }
+     }
+    }
+   },
+   "fb_1684": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.1971,
+      "retention": 1.0,
+      "matched": 55.7,
+      "false": 19.3,
+      "real": 78.3,
+      "between_kept": 1.0,
+      "recovery": 0.7422,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1851,
+      "retention": 0.9461,
+      "matched": 52.7,
+      "false": 16.3,
+      "real": 71.7,
+      "between_kept": 0.541,
+      "recovery": 0.7022,
+      "retention_by_size": [
+       null,
+       0.919,
+       0.833,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.667,
+       0.5,
+       0.936
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.154,
+      "retention": 0.8802,
+      "matched": 49.0,
+      "false": 12.7,
+      "real": 62.0,
+      "between_kept": 0.431,
+      "recovery": 0.6533,
+      "retention_by_size": [
+       null,
+       0.851,
+       0.778,
+       0.933
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.667,
+       0.333,
+       0.723
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.1294,
+      "retention": 0.9162,
+      "matched": 51.0,
+      "false": 11.0,
+      "real": 74.0,
+      "between_kept": 0.961,
+      "recovery": 0.68,
+      "retention_by_size": [
+       null,
+       0.77,
+       1.167,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.702
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0767,
+      "retention": 0.8982,
+      "matched": 50.0,
+      "false": 5.0,
+      "real": 61.0,
+      "between_kept": 0.529,
+      "recovery": 0.6667,
+      "retention_by_size": [
+       null,
+       0.73,
+       1.167,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.319
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.8084,
+      "matched": 45.0,
+      "false": 0.0,
+      "real": 46.0,
+      "between_kept": 1.0,
+      "recovery": 0.6,
+      "retention_by_size": [
+       null,
+       0.689,
+       1.333,
+       0.76
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.8443,
+      "matched": 47.0,
+      "false": 0.0,
+      "real": 51.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       0.608,
+       1.667,
+       0.68
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.237,
+       "omega": 0.2213,
+       "coverage": 0.7672,
+       "K_hat": 26.4,
+       "mean_memberships": 1.3711,
+       "f1": 0.3262,
+       "precision": 0.2214,
+       "recall": 0.6206,
+       "jaccard": 0.4387,
+       "best_f1": 0.56
+      },
+      "seed": {
+       "onmi": 0.2476,
+       "omega": 0.2184,
+       "coverage": 0.755,
+       "K_hat": 21.0,
+       "mean_memberships": 1.2791,
+       "f1": 0.3396,
+       "precision": 0.2348,
+       "recall": 0.6143,
+       "jaccard": 0.4361,
+       "best_f1": 0.5563
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.1761,
+      "retention": 1.0,
+      "matched": 55.7,
+      "false": 17.0,
+      "real": 79.0,
+      "between_kept": 1.0,
+      "recovery": 0.7422,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1141,
+      "retention": 0.8503,
+      "matched": 47.3,
+      "false": 8.7,
+      "real": 66.7,
+      "between_kept": 0.573,
+      "recovery": 0.6311,
+      "retention_by_size": [
+       0.0,
+       0.768,
+       0.7,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.5,
+       0.0,
+       0.727
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1185,
+      "retention": 0.7904,
+      "matched": 44.0,
+      "false": 8.3,
+      "real": 57.0,
+      "between_kept": 0.395,
+      "recovery": 0.5867,
+      "retention_by_size": [
+       0.667,
+       0.739,
+       0.5,
+       0.92
+      ],
+      "false_kept_by_size": [
+       0.125,
+       0.5,
+       0.167,
+       0.636
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.1675,
+      "retention": 0.9162,
+      "matched": 51.0,
+      "false": 16.0,
+      "real": 80.0,
+      "between_kept": 0.929,
+      "recovery": 0.68,
+      "retention_by_size": [
+       0.0,
+       0.957,
+       0.75,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       1.455
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0848,
+      "retention": 0.8982,
+      "matched": 50.0,
+      "false": 6.0,
+      "real": 65.0,
+      "between_kept": 0.524,
+      "recovery": 0.6667,
+      "retention_by_size": [
+       0.0,
+       0.957,
+       0.6,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.545
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0956,
+      "retention": 0.8443,
+      "matched": 47.0,
+      "false": 6.0,
+      "real": 46.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       3.0,
+       0.696,
+       1.2,
+       0.8
+      ],
+      "false_kept_by_size": [
+       1.5,
+       0.0,
+       0.0,
+       0.182
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0921,
+      "retention": 0.8443,
+      "matched": 47.0,
+      "false": 5.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       4.0,
+       0.652,
+       1.5,
+       0.72
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.455
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2367,
+       "omega": 0.1977,
+       "coverage": 0.7888,
+       "K_hat": 27.2,
+       "mean_memberships": 1.3807,
+       "f1": 0.324,
+       "precision": 0.2193,
+       "recall": 0.6201,
+       "jaccard": 0.433,
+       "best_f1": 0.5599
+      },
+      "seed": {
+       "onmi": 0.2501,
+       "omega": 0.1935,
+       "coverage": 0.765,
+       "K_hat": 19.2,
+       "mean_memberships": 1.2538,
+       "f1": 0.3345,
+       "precision": 0.2328,
+       "recall": 0.5958,
+       "jaccard": 0.4064,
+       "best_f1": 0.5245
+      }
+     }
+    }
+   },
+   "fb_1912": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2249,
+      "retention": 1.0,
+      "matched": 38.7,
+      "false": 18.0,
+      "real": 61.3,
+      "between_kept": 1.0,
+      "recovery": 0.1983,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1692,
+      "retention": 0.9828,
+      "matched": 38.0,
+      "false": 12.0,
+      "real": 58.3,
+      "between_kept": 0.653,
+      "recovery": 0.1949,
+      "retention_by_size": [
+       1.0,
+       0.833,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.857
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0517,
+      "retention": 0.8793,
+      "matched": 34.0,
+      "false": 3.0,
+      "real": 47.7,
+      "between_kept": 0.213,
+      "recovery": 0.1744,
+      "retention_by_size": [
+       1.0,
+       0.25,
+       0.933,
+       0.947
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.214
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.178,
+      "retention": 1.0086,
+      "matched": 39.0,
+      "false": 13.0,
+      "real": 59.0,
+      "between_kept": 1.0,
+      "recovery": 0.2,
+      "retention_by_size": [
+       0.857,
+       1.25,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.929
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.093,
+      "retention": 0.9828,
+      "matched": 38.0,
+      "false": 5.0,
+      "real": 49.0,
+      "between_kept": 0.706,
+      "recovery": 0.1949,
+      "retention_by_size": [
+       0.857,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.357
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0897,
+      "retention": 1.2672,
+      "matched": 49.0,
+      "false": 5.0,
+      "real": 51.0,
+      "between_kept": 1.0,
+      "recovery": 0.2513,
+      "retention_by_size": [
+       2.357,
+       3.25,
+       1.0,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.357
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.073,
+      "retention": 1.2672,
+      "matched": 49.0,
+      "false": 4.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.2513,
+      "retention_by_size": [
+       2.571,
+       3.75,
+       1.0,
+       0.68
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.286
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.3406,
+       "omega": 0.1873,
+       "coverage": 0.7639,
+       "K_hat": 21.0,
+       "mean_memberships": 1.3738,
+       "f1": 0.4064,
+       "precision": 0.3084,
+       "recall": 0.5983,
+       "jaccard": 0.3172,
+       "best_f1": 0.4024
+      },
+      "seed": {
+       "onmi": 0.3588,
+       "omega": 0.1871,
+       "coverage": 0.7594,
+       "K_hat": 16.8,
+       "mean_memberships": 1.3336,
+       "f1": 0.4121,
+       "precision": 0.3162,
+       "recall": 0.5945,
+       "jaccard": 0.3546,
+       "best_f1": 0.4418
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2161,
+      "retention": 1.0,
+      "matched": 39.3,
+      "false": 17.0,
+      "real": 61.3,
+      "between_kept": 1.0,
+      "recovery": 0.2017,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1706,
+      "retention": 0.9576,
+      "matched": 37.7,
+      "false": 12.3,
+      "real": 59.7,
+      "between_kept": 0.667,
+      "recovery": 0.1932,
+      "retention_by_size": [
+       0.929,
+       0.714,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.841
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1077,
+      "retention": 0.839,
+      "matched": 33.0,
+      "false": 6.3,
+      "real": 46.7,
+      "between_kept": 0.292,
+      "recovery": 0.1692,
+      "retention_by_size": [
+       0.643,
+       0.214,
+       1.0,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.432
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.1522,
+      "retention": 1.0169,
+      "matched": 40.0,
+      "false": 11.0,
+      "real": 62.0,
+      "between_kept": 0.947,
+      "recovery": 0.2051,
+      "retention_by_size": [
+       0.857,
+       1.286,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.75
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1071,
+      "retention": 0.9661,
+      "matched": 38.0,
+      "false": 6.0,
+      "real": 49.0,
+      "between_kept": 0.579,
+      "recovery": 0.1949,
+      "retention_by_size": [
+       0.643,
+       1.071,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.409
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1409,
+      "retention": 1.2458,
+      "matched": 49.0,
+      "false": 8.0,
+      "real": 49.0,
+      "between_kept": 1.0,
+      "recovery": 0.2513,
+      "retention_by_size": [
+       2.786,
+       2.357,
+       1.0,
+       0.8
+      ],
+      "false_kept_by_size": [
+       2.25,
+       0.0,
+       0.0,
+       0.341
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0702,
+      "retention": 1.2712,
+      "matched": 50.0,
+      "false": 4.0,
+      "real": 52.0,
+      "between_kept": 1.0,
+      "recovery": 0.2564,
+      "retention_by_size": [
+       3.0,
+       3.0,
+       1.0,
+       0.68
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.273
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.3086,
+       "omega": 0.2337,
+       "coverage": 0.7319,
+       "K_hat": 20.4,
+       "mean_memberships": 1.4862,
+       "f1": 0.3821,
+       "precision": 0.2818,
+       "recall": 0.5941,
+       "jaccard": 0.314,
+       "best_f1": 0.3986
+      },
+      "seed": {
+       "onmi": 0.3187,
+       "omega": 0.2339,
+       "coverage": 0.7292,
+       "K_hat": 17.6,
+       "mean_memberships": 1.4552,
+       "f1": 0.385,
+       "precision": 0.2859,
+       "recall": 0.5901,
+       "jaccard": 0.3304,
+       "best_f1": 0.4137
+      }
+     }
+    }
+   },
+   "amazon": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5707,
+      "retention": 1.0,
+      "matched": 217.3,
+      "false": 185.3,
+      "real": 145.3,
+      "between_kept": 1.0,
+      "recovery": 0.269,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0088,
+      "retention": 0.4095,
+      "matched": 89.0,
+      "false": 1.0,
+      "real": 50.7,
+      "between_kept": 0.0,
+      "recovery": 0.1101,
+      "retention_by_size": [
+       0.167,
+       0.072,
+       0.309,
+       0.755
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.006
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.3681,
+      "matched": 80.0,
+      "false": 0.0,
+      "real": 44.7,
+      "between_kept": 0.0,
+      "recovery": 0.099,
+      "retention_by_size": [
+       0.167,
+       0.052,
+       0.261,
+       0.711
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.3228,
+      "retention": 0.7132,
+      "matched": 155.0,
+      "false": 44.0,
+      "real": 103.0,
+      "between_kept": 0.95,
+      "recovery": 0.1918,
+      "retention_by_size": [
+       0.333,
+       0.619,
+       0.613,
+       0.956
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.252
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.0569,
+      "retention": 0.6672,
+      "matched": 145.0,
+      "false": 4.0,
+      "real": 79.0,
+      "between_kept": 0.46,
+      "recovery": 0.1795,
+      "retention_by_size": [
+       0.333,
+       0.495,
+       0.559,
+       0.956
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.023
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.004,
+      "retention": 2.8344,
+      "matched": 616.0,
+      "false": 2.0,
+      "real": 493.0,
+      "between_kept": 1.0,
+      "recovery": 0.7624,
+      "retention_by_size": [
+       36.5,
+       5.567,
+       1.315,
+       1.044
+      ],
+      "false_kept_by_size": [
+       0.6,
+       0.0,
+       0.0,
+       0.006
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.017,
+      "retention": 3.3359,
+      "matched": 725.0,
+      "false": 10.0,
+      "real": 602.0,
+      "between_kept": 1.0,
+      "recovery": 0.8973,
+      "retention_by_size": [
+       51.5,
+       6.155,
+       1.324,
+       1.029
+      ],
+      "false_kept_by_size": [
+       3.6,
+       2.4,
+       0.0,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1379,
+       "omega": 0.0905,
+       "coverage": 0.9961,
+       "K_hat": 47.2,
+       "mean_memberships": 1.8638,
+       "f1": 0.2393,
+       "precision": 0.1623,
+       "recall": 0.4696,
+       "jaccard": 0.2507,
+       "best_f1": 0.3462
+      },
+      "seed": {
+       "onmi": 0.1439,
+       "omega": 0.2736,
+       "coverage": 0.1262,
+       "K_hat": 5.1,
+       "mean_memberships": 0.1341,
+       "f1": 0.2195,
+       "precision": 0.7028,
+       "recall": 0.1364,
+       "jaccard": 0.3882,
+       "best_f1": 0.4583
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5702,
+      "retention": 1.0,
+      "matched": 183.7,
+      "false": 147.7,
+      "real": 123.0,
+      "between_kept": 1.0,
+      "recovery": 0.2273,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.4465,
+      "matched": 82.0,
+      "false": 0.0,
+      "real": 45.0,
+      "between_kept": 0.004,
+      "recovery": 0.1015,
+      "retention_by_size": [
+       0.0,
+       0.089,
+       0.307,
+       0.777
+      ],
+      "false_kept_by_size": [
+       null,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.4229,
+      "matched": 77.7,
+      "false": 0.0,
+      "real": 41.0,
+      "between_kept": 0.0,
+      "recovery": 0.0961,
+      "retention_by_size": [
+       0.0,
+       0.089,
+       0.282,
+       0.746
+      ],
+      "false_kept_by_size": [
+       null,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.606,
+      "retention": 0.6479,
+      "matched": 119.0,
+      "false": 126.0,
+      "real": 92.0,
+      "between_kept": 0.991,
+      "recovery": 0.1473,
+      "retention_by_size": [
+       0.0,
+       0.375,
+       0.585,
+       0.853
+      ],
+      "false_kept_by_size": [
+       null,
+       0.0,
+       0.818,
+       0.858
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.2296,
+      "retention": 0.5989,
+      "matched": 110.0,
+      "false": 15.0,
+      "real": 66.0,
+      "between_kept": 0.441,
+      "recovery": 0.1361,
+      "retention_by_size": [
+       0.0,
+       0.375,
+       0.533,
+       0.792
+      ],
+      "false_kept_by_size": [
+       null,
+       0.0,
+       0.0,
+       0.105
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.2586,
+      "retention": 2.6243,
+      "matched": 482.0,
+      "false": 129.0,
+      "real": 377.0,
+      "between_kept": 1.0,
+      "recovery": 0.5965,
+      "retention_by_size": [
+       38.455,
+       7.018,
+       1.432,
+       1.112
+      ],
+      "false_kept_by_size": [
+       null,
+       19.5,
+       3.273,
+       0.44
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.3567,
+      "retention": 3.6642,
+      "matched": 673.0,
+      "false": 305.0,
+      "real": 554.0,
+      "between_kept": 1.0,
+      "recovery": 0.8329,
+      "retention_by_size": [
+       71.727,
+       10.607,
+       1.505,
+       1.036
+      ],
+      "false_kept_by_size": [
+       null,
+       210.0,
+       28.364,
+       0.056
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1288,
+       "omega": 0.0986,
+       "coverage": 0.989,
+       "K_hat": 46.6,
+       "mean_memberships": 1.7649,
+       "f1": 0.2714,
+       "precision": 0.187,
+       "recall": 0.5122,
+       "jaccard": 0.2408,
+       "best_f1": 0.3423
+      },
+      "seed": {
+       "onmi": 0.1399,
+       "omega": 0.2377,
+       "coverage": 0.1252,
+       "K_hat": 4.6,
+       "mean_memberships": 0.1383,
+       "f1": 0.2159,
+       "precision": 0.6602,
+       "recall": 0.1367,
+       "jaccard": 0.3667,
+       "best_f1": 0.4223
+      }
+     }
+    }
+   },
+   "dblp": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.6154,
+      "retention": 1.0,
+      "matched": 116.3,
+      "false": 168.7,
+      "real": 110.0,
+      "between_kept": 1.0,
+      "recovery": 0.1123,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.3152,
+      "matched": 36.7,
+      "false": 0.0,
+      "real": 34.0,
+      "between_kept": 0.111,
+      "recovery": 0.0354,
+      "retention_by_size": [
+       0.111,
+       0.306,
+       0.39,
+       0.44
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.2865,
+      "matched": 33.3,
+      "false": 0.0,
+      "real": 29.7,
+      "between_kept": 0.139,
+      "recovery": 0.0322,
+      "retention_by_size": [
+       0.185,
+       0.218,
+       0.407,
+       0.32
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.5014,
+      "retention": 0.404,
+      "matched": 47.0,
+      "false": 54.0,
+      "real": 53.0,
+      "between_kept": 1.0,
+      "recovery": 0.0454,
+      "retention_by_size": [
+       0.333,
+       0.347,
+       0.537,
+       0.24
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.338
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.1929,
+      "retention": 0.3524,
+      "matched": 41.0,
+      "false": 9.0,
+      "real": 39.0,
+      "between_kept": 0.709,
+      "recovery": 0.0396,
+      "retention_by_size": [
+       0.333,
+       0.265,
+       0.488,
+       0.24
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.056
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.014,
+      "retention": 7.0745,
+      "matched": 823.0,
+      "false": 10.0,
+      "real": 727.0,
+      "between_kept": 1.0,
+      "recovery": 0.7944,
+      "retention_by_size": [
+       24.278,
+       6.327,
+       1.683,
+       0.84
+      ],
+      "false_kept_by_size": [
+       1.5,
+       0.0,
+       0.0,
+       0.044
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.0166,
+      "retention": 7.8825,
+      "matched": 917.0,
+      "false": 14.0,
+      "real": 800.0,
+      "between_kept": 1.0,
+      "recovery": 0.8851,
+      "retention_by_size": [
+       27.278,
+       7.061,
+       1.78,
+       0.84
+      ],
+      "false_kept_by_size": [
+       4.0,
+       1.5,
+       0.6,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0484,
+       "omega": 0.0738,
+       "coverage": 0.9943,
+       "K_hat": 46.9,
+       "mean_memberships": 1.7617,
+       "f1": 0.1994,
+       "precision": 0.1331,
+       "recall": 0.3978,
+       "jaccard": 0.2064,
+       "best_f1": 0.3158
+      },
+      "seed": {
+       "onmi": 0.0374,
+       "omega": 0.1856,
+       "coverage": 0.1099,
+       "K_hat": 5.2,
+       "mean_memberships": 0.1231,
+       "f1": 0.1328,
+       "precision": 0.3801,
+       "recall": 0.0825,
+       "jaccard": 0.212,
+       "best_f1": 0.292
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.6363,
+      "retention": 1.0,
+      "matched": 104.7,
+      "false": 173.0,
+      "real": 104.7,
+      "between_kept": 1.0,
+      "recovery": 0.101,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.3025,
+      "matched": 31.7,
+      "false": 0.0,
+      "real": 28.7,
+      "between_kept": 0.083,
+      "recovery": 0.0306,
+      "retention_by_size": [
+       0.0,
+       0.292,
+       0.371,
+       0.364
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.2707,
+      "matched": 28.3,
+      "false": 0.0,
+      "real": 25.7,
+      "between_kept": 0.088,
+      "recovery": 0.0273,
+      "retention_by_size": [
+       0.0,
+       0.231,
+       0.386,
+       0.182
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.7687,
+      "retention": 0.3535,
+      "matched": 37.0,
+      "false": 135.0,
+      "real": 41.0,
+      "between_kept": 0.988,
+      "recovery": 0.0357,
+      "retention_by_size": [
+       0.7,
+       0.162,
+       0.432,
+       0.545
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.333,
+       0.794
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.493,
+      "retention": 0.3439,
+      "matched": 36.0,
+      "false": 33.0,
+      "real": 34.0,
+      "between_kept": 0.664,
+      "recovery": 0.0347,
+      "retention_by_size": [
+       0.7,
+       0.138,
+       0.432,
+       0.545
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.196
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.1774,
+      "retention": 6.8217,
+      "matched": 714.0,
+      "false": 132.0,
+      "real": 625.0,
+      "between_kept": 1.0,
+      "recovery": 0.6892,
+      "retention_by_size": [
+       37.1,
+       6.323,
+       1.409,
+       0.955
+      ],
+      "false_kept_by_size": [
+       75.0,
+       10.5,
+       3.333,
+       0.385
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.2843,
+      "retention": 8.4841,
+      "matched": 888.0,
+      "false": 305.0,
+      "real": 771.0,
+      "between_kept": 1.0,
+      "recovery": 0.8571,
+      "retention_by_size": [
+       47.5,
+       7.731,
+       1.614,
+       0.955
+      ],
+      "false_kept_by_size": [
+       84.0,
+       157.5,
+       44.0,
+       0.071
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0439,
+       "omega": 0.0863,
+       "coverage": 0.9879,
+       "K_hat": 47.3,
+       "mean_memberships": 1.7137,
+       "f1": 0.2081,
+       "precision": 0.1398,
+       "recall": 0.4071,
+       "jaccard": 0.1948,
+       "best_f1": 0.3021
+      },
+      "seed": {
+       "onmi": 0.0338,
+       "omega": 0.1829,
+       "coverage": 0.1088,
+       "K_hat": 4.6,
+       "mean_memberships": 0.1151,
+       "f1": 0.1342,
+       "precision": 0.4216,
+       "recall": 0.0829,
+       "jaccard": 0.2267,
+       "best_f1": 0.3156
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "fb_348": {
+    "difference": -0.0637,
+    "pairs": 79,
+    "kept": 306,
+    "reported": 366,
+    "quality": {
+     "none": {
+      "onmi": 0.2498,
+      "omega": 0.2519,
+      "coverage": 0.925,
+      "K_hat": 23.6,
+      "mean_memberships": 1.992,
+      "f1": 0.4455,
+      "precision": 0.3466,
+      "recall": 0.6243,
+      "jaccard": 0.42,
+      "best_f1": 0.5403
+     },
+     "seed": {
+      "onmi": 0.2549,
+      "omega": 0.2562,
+      "coverage": 0.908,
+      "K_hat": 21.0,
+      "mean_memberships": 1.8902,
+      "f1": 0.4537,
+      "precision": 0.3595,
+      "recall": 0.6154,
+      "jaccard": 0.4151,
+      "best_f1": 0.5335
+     }
+    }
+   },
+   "fb_414": {
+    "difference": 0.0455,
+    "pairs": 34,
+    "kept": 171,
+    "reported": 194,
+    "quality": {
+     "none": {
+      "onmi": 0.4161,
+      "omega": 0.518,
+      "coverage": 0.9213,
+      "K_hat": 14.0,
+      "mean_memberships": 1.892,
+      "f1": 0.5969,
+      "precision": 0.4785,
+      "recall": 0.7953,
+      "jaccard": 0.5073,
+      "best_f1": 0.6253
+     },
+     "seed": {
+      "onmi": 0.4384,
+      "omega": 0.5198,
+      "coverage": 0.9213,
+      "K_hat": 12.4,
+      "mean_memberships": 1.7893,
+      "f1": 0.6189,
+      "precision": 0.5086,
+      "recall": 0.7953,
+      "jaccard": 0.5231,
+      "best_f1": 0.6399
+     }
+    }
+   },
+   "fb_686": {
+    "difference": 0.1576,
+    "pairs": 24,
+    "kept": 218,
+    "reported": 233,
+    "quality": {
+     "none": {
+      "onmi": 0.2185,
+      "omega": 0.1642,
+      "coverage": 0.9321,
+      "K_hat": 15.4,
+      "mean_memberships": 1.8095,
+      "f1": 0.4633,
+      "precision": 0.5255,
+      "recall": 0.4157,
+      "jaccard": 0.3837,
+      "best_f1": 0.5194
+     },
+     "seed": {
+      "onmi": 0.22,
+      "omega": 0.1644,
+      "coverage": 0.9286,
+      "K_hat": 14.2,
+      "mean_memberships": 1.7369,
+      "f1": 0.466,
+      "precision": 0.54,
+      "recall": 0.411,
+      "jaccard": 0.3899,
+      "best_f1": 0.5257
+     }
+    }
+   },
+   "fb_698": {
+    "difference": 0.339,
+    "pairs": 23,
+    "kept": 158,
+    "reported": 169,
+    "quality": {
+     "none": {
+      "onmi": 0.5066,
+      "omega": 0.4346,
+      "coverage": 0.9639,
+      "K_hat": 10.8,
+      "mean_memberships": 1.7016,
+      "f1": 0.64,
+      "precision": 0.5512,
+      "recall": 0.7676,
+      "jaccard": 0.6782,
+      "best_f1": 0.7852
+     },
+     "seed": {
+      "onmi": 0.5243,
+      "omega": 0.4323,
+      "coverage": 0.9574,
+      "K_hat": 10.2,
+      "mean_memberships": 1.6459,
+      "f1": 0.6532,
+      "precision": 0.5717,
+      "recall": 0.7676,
+      "jaccard": 0.6881,
+      "best_f1": 0.7933
+     }
+    }
+   },
+   "fb_1684": {
+    "difference": 0.3609,
+    "pairs": 141,
+    "kept": 368,
+    "reported": 434,
+    "quality": {
+     "none": {
+      "onmi": 0.3165,
+      "omega": 0.4883,
+      "coverage": 0.9545,
+      "K_hat": 28.8,
+      "mean_memberships": 1.5265,
+      "f1": 0.4725,
+      "precision": 0.3874,
+      "recall": 0.6057,
+      "jaccard": 0.5094,
+      "best_f1": 0.6293
+     },
+     "seed": {
+      "onmi": 0.352,
+      "omega": 0.5013,
+      "coverage": 0.9064,
+      "K_hat": 24.2,
+      "mean_memberships": 1.3552,
+      "f1": 0.5041,
+      "precision": 0.4348,
+      "recall": 0.6013,
+      "jaccard": 0.517,
+      "best_f1": 0.6388
+     }
+    }
+   },
+   "fb_1912": {
+    "difference": 0.283,
+    "pairs": 55,
+    "kept": 304,
+    "reported": 348,
+    "quality": {
+     "none": {
+      "onmi": 0.406,
+      "omega": 0.4023,
+      "coverage": 0.9299,
+      "K_hat": 22.0,
+      "mean_memberships": 1.7751,
+      "f1": 0.5207,
+      "precision": 0.4693,
+      "recall": 0.5874,
+      "jaccard": 0.344,
+      "best_f1": 0.4407
+     },
+     "seed": {
+      "onmi": 0.4152,
+      "omega": 0.4013,
+      "coverage": 0.9232,
+      "K_hat": 19.8,
+      "mean_memberships": 1.725,
+      "f1": 0.5275,
+      "precision": 0.4819,
+      "recall": 0.5855,
+      "jaccard": 0.3604,
+      "best_f1": 0.4576
+     }
+    }
+   },
+   "amazon": {
+    "difference": 0.2582,
+    "pairs": 664,
+    "kept": 751,
+    "reported": 1385,
+    "quality": {
+     "none": {
+      "onmi": 0.5273,
+      "omega": 0.5082,
+      "coverage": 0.9999,
+      "K_hat": 46.0,
+      "mean_memberships": 1.1147,
+      "f1": 0.5744,
+      "precision": 0.6247,
+      "recall": 0.5417,
+      "jaccard": 0.5505,
+      "best_f1": 0.6633
+     },
+     "seed": {
+      "onmi": 0.4277,
+      "omega": 0.5288,
+      "coverage": 0.6228,
+      "K_hat": 25.1,
+      "mean_memberships": 0.6475,
+      "f1": 0.5207,
+      "precision": 0.7996,
+      "recall": 0.3933,
+      "jaccard": 0.5463,
+      "best_f1": 0.6165
+     }
+    }
+   },
+   "dblp": {
+    "difference": 0.0642,
+    "pairs": 743,
+    "kept": 779,
+    "reported": 1358,
+    "quality": {
+     "none": {
+      "onmi": 0.3729,
+      "omega": 0.5362,
+      "coverage": 0.9999,
+      "K_hat": 46.3,
+      "mean_memberships": 1.0834,
+      "f1": 0.5202,
+      "precision": 0.543,
+      "recall": 0.4997,
+      "jaccard": 0.4718,
+      "best_f1": 0.6157
+     },
+     "seed": {
+      "onmi": 0.2393,
+      "omega": 0.4831,
+      "coverage": 0.6366,
+      "K_hat": 25.9,
+      "mean_memberships": 0.6606,
+      "f1": 0.4104,
+      "precision": 0.5746,
+      "recall": 0.3233,
+      "jaccard": 0.4025,
+      "best_f1": 0.5207
+     }
+    }
+   }
+  },
+  "C": {
+   "fb_348": {
+    "share_with_any": 1.0,
+    "mean_kept": 2.87,
+    "own_cutoff": 0.865
+   },
+   "fb_414": {
+    "share_with_any": 1.0,
+    "mean_kept": 7.2,
+    "own_cutoff": 0.939
+   },
+   "fb_686": {
+    "share_with_any": 1.0,
+    "mean_kept": 8.47,
+    "own_cutoff": 0.945
+   },
+   "fb_698": {
+    "share_with_any": 1.0,
+    "mean_kept": 16.27,
+    "own_cutoff": 1.0
+   },
+   "fb_1684": {
+    "share_with_any": 0.533,
+    "mean_kept": 0.53,
+    "own_cutoff": 0.758
+   },
+   "fb_1912": {
+    "share_with_any": 1.0,
+    "mean_kept": 1.93,
+    "own_cutoff": 0.942
+   },
+   "amazon": {
+    "share_with_any": 0.5,
+    "mean_kept": 0.7,
+    "own_cutoff": 0.723
+   },
+   "dblp": {
+    "share_with_any": 0.3,
+    "mean_kept": 0.63,
+    "own_cutoff": 0.704
+   }
+  }
+ },
+ "ucode": {
+  "verdict": "not supported",
+  "units": {
+   "fb_348": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_414": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_686": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_698": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_1684": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error",
+     "A0 retention"
+    ]
+   ],
+   "fb_1912": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "amazon": [
+    "fail",
+    [
+     "A1 retention"
+    ]
+   ],
+   "dblp": [
+    "fail",
+    [
+     "A1 error",
+     "A0 retention",
+     "A1 retention"
+    ]
+   ]
+  },
+  "A": {
+   "fb_348": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4948,
+      "retention": 1.0,
+      "matched": 17.7,
+      "false": 67.7,
+      "real": 69.3,
+      "between_kept": 1.0,
+      "recovery": 0.2944,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.4984,
+      "retention": 0.9623,
+      "matched": 17.0,
+      "false": 65.3,
+      "real": 66.0,
+      "between_kept": 0.925,
+      "recovery": 0.2833,
+      "retention_by_size": [
+       0.333,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.99
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.5206,
+      "retention": 0.9245,
+      "matched": 16.3,
+      "false": 65.3,
+      "real": 60.3,
+      "between_kept": 0.898,
+      "recovery": 0.2722,
+      "retention_by_size": [
+       0.333,
+       1.0,
+       0.9,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.99
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.4724,
+      "retention": 0.9623,
+      "matched": 17.0,
+      "false": 67.0,
+      "real": 75.0,
+      "between_kept": 0.944,
+      "recovery": 0.2833,
+      "retention_by_size": [
+       0.0,
+       1.0,
+       1.05,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       1.015
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.4333,
+      "retention": 0.283,
+      "matched": 5.0,
+      "false": 4.0,
+      "real": 7.0,
+      "between_kept": 0.097,
+      "recovery": 0.0833,
+      "retention_by_size": [
+       0.0,
+       0.0,
+       0.15,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.061
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1543,
+      "retention": 1.6415,
+      "matched": 29.0,
+      "false": 5.0,
+      "real": 28.0,
+      "between_kept": 1.0,
+      "recovery": 0.4833,
+      "retention_by_size": [
+       4.0,
+       2.4,
+       1.2,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.076
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1194,
+      "retention": 1.5849,
+      "matched": 28.0,
+      "false": 4.0,
+      "real": 28.0,
+      "between_kept": 1.0,
+      "recovery": 0.4667,
+      "retention_by_size": [
+       4.0,
+       1.8,
+       1.5,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.061
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0792,
+       "omega": 0.0597,
+       "coverage": 0.954,
+       "K_hat": 41.0,
+       "mean_memberships": 9.7509,
+       "f1": 0.0802,
+       "precision": 0.0424,
+       "recall": 0.749,
+       "jaccard": 0.307,
+       "best_f1": 0.4073
+      },
+      "seed": {
+       "onmi": 0.0799,
+       "omega": 0.0601,
+       "coverage": 0.954,
+       "K_hat": 39.0,
+       "mean_memberships": 9.6978,
+       "f1": 0.0813,
+       "precision": 0.0429,
+       "recall": 0.7547,
+       "jaccard": 0.3045,
+       "best_f1": 0.403
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.496,
+      "retention": 1.0,
+      "matched": 17.0,
+      "false": 68.7,
+      "real": 70.3,
+      "between_kept": 1.0,
+      "recovery": 0.2833,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       null,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.5034,
+      "retention": 0.9608,
+      "matched": 16.3,
+      "false": 67.3,
+      "real": 67.0,
+      "between_kept": 0.935,
+      "recovery": 0.2722,
+      "retention_by_size": [
+       0.75,
+       1.0,
+       0.941,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.522,
+      "retention": 0.902,
+      "matched": 15.3,
+      "false": 66.7,
+      "real": 61.7,
+      "between_kept": 0.916,
+      "recovery": 0.2556,
+      "retention_by_size": [
+       0.25,
+       0.933,
+       0.941,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.99
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.4703,
+      "retention": 1.2941,
+      "matched": 22.0,
+      "false": 70.0,
+      "real": 79.0,
+      "between_kept": 0.944,
+      "recovery": 0.3667,
+      "retention_by_size": [
+       2.25,
+       1.0,
+       1.588,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       1.04
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.4467,
+      "retention": 0.5294,
+      "matched": 9.0,
+      "false": 6.0,
+      "real": 11.0,
+      "between_kept": 0.07,
+      "recovery": 0.15,
+      "retention_by_size": [
+       0.0,
+       0.2,
+       0.882,
+       0.6
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.089
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1705,
+      "retention": 1.4706,
+      "matched": 25.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4167,
+      "retention_by_size": [
+       3.75,
+       2.0,
+       1.235,
+       0.6
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.074
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1619,
+      "retention": 1.5294,
+      "matched": 26.0,
+      "false": 5.0,
+      "real": 26.0,
+      "between_kept": 1.0,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       2.25,
+       1.8,
+       1.588,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.074
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0811,
+       "omega": 0.0587,
+       "coverage": 0.9482,
+       "K_hat": 43.6,
+       "mean_memberships": 10.3268,
+       "f1": 0.0783,
+       "precision": 0.0412,
+       "recall": 0.7709,
+       "jaccard": 0.3014,
+       "best_f1": 0.4042
+      },
+      "seed": {
+       "onmi": 0.08,
+       "omega": 0.0592,
+       "coverage": 0.9473,
+       "K_hat": 41.4,
+       "mean_memberships": 10.2442,
+       "f1": 0.0796,
+       "precision": 0.0419,
+       "recall": 0.7781,
+       "jaccard": 0.2892,
+       "best_f1": 0.3939
+      }
+     }
+    }
+   },
+   "fb_414": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2852,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.7,
+      "real": 64.3,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2826,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.3,
+      "real": 64.3,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.987
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.2835,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.3,
+      "real": 64.0,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.987
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2814,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.0,
+      "real": 64.0,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.974
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.3667,
+      "retention": 0.6667,
+      "matched": 10.0,
+      "false": 5.0,
+      "real": 10.0,
+      "between_kept": 0.0,
+      "recovery": 0.2857,
+      "retention_by_size": [
+       null,
+       null,
+       0.6,
+       0.7
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.195
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.21,
+      "retention": 1.2667,
+      "matched": 19.0,
+      "false": 5.0,
+      "real": 19.0,
+      "between_kept": 0.0,
+      "recovery": 0.5429,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.195
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.21,
+      "retention": 1.2667,
+      "matched": 19.0,
+      "false": 5.0,
+      "real": 19.0,
+      "between_kept": 0.0,
+      "recovery": 0.5429,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.195
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2889,
+       "omega": 0.1223,
+       "coverage": 0.934,
+       "K_hat": 17.6,
+       "mean_memberships": 4.2847,
+       "f1": 0.2194,
+       "precision": 0.1243,
+       "recall": 0.9376,
+       "jaccard": 0.5403,
+       "best_f1": 0.6021
+      },
+      "seed": {
+       "onmi": 0.2889,
+       "omega": 0.1223,
+       "coverage": 0.934,
+       "K_hat": 17.6,
+       "mean_memberships": 4.2847,
+       "f1": 0.2194,
+       "precision": 0.1243,
+       "recall": 0.9376,
+       "jaccard": 0.5403,
+       "best_f1": 0.6021
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2941,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 26.3,
+      "real": 63.3,
+      "between_kept": 1.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       null,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2858,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.3,
+      "real": 63.3,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.987
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.2858,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 25.3,
+      "real": 63.3,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.987
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2933,
+      "retention": 1.0,
+      "matched": 15.0,
+      "false": 27.0,
+      "real": 65.0,
+      "between_kept": 0.0,
+      "recovery": 0.4286,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       1.052
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1733,
+      "retention": 0.7333,
+      "matched": 11.0,
+      "false": 3.0,
+      "real": 12.0,
+      "between_kept": 0.0,
+      "recovery": 0.3143,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       0.6
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.117
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 1.3333,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.195
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 1.3333,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.195
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2875,
+       "omega": 0.1234,
+       "coverage": 0.9307,
+       "K_hat": 17.6,
+       "mean_memberships": 4.196,
+       "f1": 0.2232,
+       "precision": 0.1267,
+       "recall": 0.9365,
+       "jaccard": 0.5354,
+       "best_f1": 0.5979
+      },
+      "seed": {
+       "onmi": 0.2898,
+       "omega": 0.1234,
+       "coverage": 0.9307,
+       "K_hat": 17.4,
+       "mean_memberships": 4.1733,
+       "f1": 0.2243,
+       "precision": 0.1274,
+       "recall": 0.9365,
+       "jaccard": 0.5388,
+       "best_f1": 0.6015
+      }
+     }
+    }
+   },
+   "fb_686": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.37,
+      "retention": 1.0,
+      "matched": 38.7,
+      "false": 27.3,
+      "real": 47.0,
+      "between_kept": 1.0,
+      "recovery": 0.5949,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3774,
+      "retention": 0.9741,
+      "matched": 37.7,
+      "false": 27.0,
+      "real": 45.0,
+      "between_kept": 0.654,
+      "recovery": 0.5795,
+      "retention_by_size": [
+       0.786,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.3987,
+      "retention": 0.9483,
+      "matched": 36.7,
+      "false": 26.7,
+      "real": 40.7,
+      "between_kept": 0.538,
+      "recovery": 0.5641,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       0.976
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       0.988
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3917,
+      "retention": 0.8793,
+      "matched": 34.0,
+      "false": 27.0,
+      "real": 43.0,
+      "between_kept": 0.833,
+      "recovery": 0.5231,
+      "retention_by_size": [
+       0.214,
+       1.0,
+       1.0,
+       0.929
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.3067,
+      "retention": 0.6983,
+      "matched": 27.0,
+      "false": 5.0,
+      "real": 13.0,
+      "between_kept": 0.167,
+      "recovery": 0.4154,
+      "retention_by_size": [
+       0.214,
+       0.8,
+       0.733,
+       0.786
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       0.185
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1705,
+      "retention": 0.8276,
+      "matched": 32.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       0.933,
+       0.714
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       0.185
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1571,
+      "retention": 0.8276,
+      "matched": 32.0,
+      "false": 5.0,
+      "real": 27.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       0.643
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       null,
+       0.185
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1698,
+       "omega": 0.1341,
+       "coverage": 0.9107,
+       "K_hat": 16.4,
+       "mean_memberships": 3.8244,
+       "f1": 0.2965,
+       "precision": 0.1923,
+       "recall": 0.6493,
+       "jaccard": 0.3686,
+       "best_f1": 0.4774
+      },
+      "seed": {
+       "onmi": 0.1708,
+       "omega": 0.1341,
+       "coverage": 0.9107,
+       "K_hat": 15.8,
+       "mean_memberships": 3.8149,
+       "f1": 0.296,
+       "precision": 0.1921,
+       "recall": 0.6472,
+       "jaccard": 0.3737,
+       "best_f1": 0.483
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3687,
+      "retention": 1.0,
+      "matched": 37.0,
+      "false": 27.7,
+      "real": 47.7,
+      "between_kept": 1.0,
+      "recovery": 0.5692,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.381,
+      "retention": 0.964,
+      "matched": 35.7,
+      "false": 27.3,
+      "real": 44.7,
+      "between_kept": 0.389,
+      "recovery": 0.5487,
+      "retention_by_size": [
+       0.692,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.3959,
+      "retention": 0.955,
+      "matched": 35.3,
+      "false": 27.3,
+      "real": 42.0,
+      "between_kept": 0.278,
+      "recovery": 0.5436,
+      "retention_by_size": [
+       0.615,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       1.0
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.396,
+      "retention": 0.8649,
+      "matched": 32.0,
+      "false": 27.0,
+      "real": 42.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.231,
+       0.8,
+       1.0,
+       0.947
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       0.988
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1967,
+      "retention": 0.8108,
+      "matched": 30.0,
+      "false": 5.0,
+      "real": 18.0,
+      "between_kept": 0.286,
+      "recovery": 0.4615,
+      "retention_by_size": [
+       0.0,
+       0.8,
+       0.933,
+       0.947
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       0.183
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1786,
+      "retention": 0.9189,
+      "matched": 34.0,
+      "false": 5.0,
+      "real": 24.0,
+      "between_kept": 1.0,
+      "recovery": 0.5231,
+      "retention_by_size": [
+       1.154,
+       1.2,
+       0.867,
+       0.789
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       0.183
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1667,
+      "retention": 0.8108,
+      "matched": 30.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4615,
+      "retention_by_size": [
+       0.0,
+       1.0,
+       1.0,
+       0.789
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       0.0,
+       0.183
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1706,
+       "omega": 0.1557,
+       "coverage": 0.906,
+       "K_hat": 16.0,
+       "mean_memberships": 3.622,
+       "f1": 0.2961,
+       "precision": 0.1944,
+       "recall": 0.621,
+       "jaccard": 0.3893,
+       "best_f1": 0.4968
+      },
+      "seed": {
+       "onmi": 0.169,
+       "omega": 0.1565,
+       "coverage": 0.8976,
+       "K_hat": 14.6,
+       "mean_memberships": 3.5696,
+       "f1": 0.2943,
+       "precision": 0.1939,
+       "recall": 0.6105,
+       "jaccard": 0.3665,
+       "best_f1": 0.4721
+      }
+     }
+    }
+   },
+   "fb_698": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3092,
+      "retention": 1.0,
+      "matched": 33.0,
+      "false": 29.0,
+      "real": 64.7,
+      "between_kept": 1.0,
+      "recovery": 0.825,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3002,
+      "retention": 0.9596,
+      "matched": 31.7,
+      "false": 27.3,
+      "real": 63.7,
+      "between_kept": 0.0,
+      "recovery": 0.7917,
+      "retention_by_size": [
+       0.897,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.968,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0158,
+      "retention": 0.5152,
+      "matched": 17.0,
+      "false": 1.0,
+      "real": 28.7,
+      "between_kept": 0.0,
+      "recovery": 0.425,
+      "retention_by_size": [
+       0.385,
+       0.6,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.058
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.1352,
+      "retention": 0.9091,
+      "matched": 30.0,
+      "false": 10.0,
+      "real": 59.0,
+      "between_kept": 0.0,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.769,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.774,
+       0.115
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.5152,
+      "matched": 17.0,
+      "false": 0.0,
+      "real": 10.0,
+      "between_kept": 0.0,
+      "recovery": 0.425,
+      "retention_by_size": [
+       0.231,
+       0.7,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1705,
+      "retention": 1.0909,
+      "matched": 36.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 0.0,
+      "recovery": 0.9,
+      "retention_by_size": [
+       1.231,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.288
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0905,
+      "retention": 1.0,
+      "matched": 33.0,
+      "false": 3.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.825,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.173
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2192,
+       "omega": 0.0762,
+       "coverage": 1.0,
+       "K_hat": 18.8,
+       "mean_memberships": 3.8082,
+       "f1": 0.2571,
+       "precision": 0.1491,
+       "recall": 0.9351,
+       "jaccard": 0.5207,
+       "best_f1": 0.6252
+      },
+      "seed": {
+       "onmi": 0.2224,
+       "omega": 0.0772,
+       "coverage": 0.9918,
+       "K_hat": 18.4,
+       "mean_memberships": 3.741,
+       "f1": 0.259,
+       "precision": 0.1506,
+       "recall": 0.927,
+       "jaccard": 0.5196,
+       "best_f1": 0.6221
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3131,
+      "retention": 1.0,
+      "matched": 32.3,
+      "false": 30.0,
+      "real": 65.7,
+      "between_kept": 1.0,
+      "recovery": 0.8083,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3039,
+      "retention": 0.9485,
+      "matched": 30.7,
+      "false": 28.0,
+      "real": 64.0,
+      "between_kept": 0.25,
+      "recovery": 0.7667,
+      "retention_by_size": [
+       0.865,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.571,
+       0.968,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0525,
+      "retention": 0.5155,
+      "matched": 16.7,
+      "false": 3.7,
+      "real": 32.7,
+      "between_kept": 0.0,
+      "recovery": 0.4167,
+      "retention_by_size": [
+       0.378,
+       0.6,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.175,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.183,
+      "retention": 0.9588,
+      "matched": 31.0,
+      "false": 13.0,
+      "real": 51.0,
+      "between_kept": 0.0,
+      "recovery": 0.775,
+      "retention_by_size": [
+       0.892,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.619,
+       0.0
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.2474,
+      "matched": 8.0,
+      "false": 0.0,
+      "real": 6.0,
+      "between_kept": 0.0,
+      "recovery": 0.2,
+      "retention_by_size": [
+       0.324,
+       0.2,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1,
+      "retention": 1.1134,
+      "matched": 36.0,
+      "false": 3.0,
+      "real": 22.0,
+      "between_kept": 1.0,
+      "recovery": 0.9,
+      "retention_by_size": [
+       1.297,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.474
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1286,
+      "retention": 1.2062,
+      "matched": 39.0,
+      "false": 4.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.975,
+      "retention_by_size": [
+       1.541,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.632
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2216,
+       "omega": 0.0842,
+       "coverage": 0.9951,
+       "K_hat": 19.8,
+       "mean_memberships": 3.4885,
+       "f1": 0.2794,
+       "precision": 0.1642,
+       "recall": 0.9405,
+       "jaccard": 0.5226,
+       "best_f1": 0.6293
+      },
+      "seed": {
+       "onmi": 0.2247,
+       "omega": 0.088,
+       "coverage": 0.9885,
+       "K_hat": 18.2,
+       "mean_memberships": 3.3607,
+       "f1": 0.2861,
+       "precision": 0.1691,
+       "recall": 0.9324,
+       "jaccard": 0.5078,
+       "best_f1": 0.6127
+      }
+     }
+    }
+   },
+   "fb_1684": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3236,
+      "retention": 1.0,
+      "matched": 26.0,
+      "false": 64.3,
+      "real": 134.3,
+      "between_kept": 1.0,
+      "recovery": 0.3467,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3356,
+      "retention": 0.7949,
+      "matched": 20.7,
+      "false": 63.3,
+      "real": 125.3,
+      "between_kept": 0.892,
+      "recovery": 0.2756,
+      "retention_by_size": [
+       null,
+       0.636,
+       0.8,
+       0.878
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       0.995
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.3264,
+      "retention": 0.9231,
+      "matched": 24.0,
+      "false": 63.3,
+      "real": 130.7,
+      "between_kept": 0.919,
+      "recovery": 0.32,
+      "retention_by_size": [
+       null,
+       0.773,
+       1.0,
+       0.976
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       0.995
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3357,
+      "retention": 0.9231,
+      "matched": 24.0,
+      "false": 64.0,
+      "real": 127.0,
+      "between_kept": 0.932,
+      "recovery": 0.32,
+      "retention_by_size": [
+       null,
+       1.227,
+       1.0,
+       0.732
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       1.005
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1836,
+      "retention": 0.7692,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 24.0,
+      "between_kept": 0.364,
+      "recovery": 0.2667,
+      "retention_by_size": [
+       null,
+       0.682,
+       1.0,
+       0.732
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       0.079
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0321,
+      "retention": 1.8077,
+      "matched": 47.0,
+      "false": 2.0,
+      "real": 48.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       2.455,
+       1.6,
+       1.39
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       0.031
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 1.8077,
+      "matched": 47.0,
+      "false": 0.0,
+      "real": 51.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       2.045,
+       2.0,
+       1.244
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       null,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1969,
+       "omega": 0.0995,
+       "coverage": 0.8668,
+       "K_hat": 46.8,
+       "mean_memberships": 8.4878,
+       "f1": 0.0981,
+       "precision": 0.0519,
+       "recall": 0.8999,
+       "jaccard": 0.423,
+       "best_f1": 0.4981
+      },
+      "seed": {
+       "onmi": 0.1964,
+       "omega": 0.0997,
+       "coverage": 0.857,
+       "K_hat": 44.2,
+       "mean_memberships": 8.4193,
+       "f1": 0.0968,
+       "precision": 0.0512,
+       "recall": 0.8819,
+       "jaccard": 0.4048,
+       "best_f1": 0.4698
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.334,
+      "retention": 1.0,
+      "matched": 24.3,
+      "false": 65.7,
+      "real": 131.0,
+      "between_kept": 1.0,
+      "recovery": 0.3244,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3417,
+      "retention": 0.8767,
+      "matched": 21.3,
+      "false": 65.3,
+      "real": 126.0,
+      "between_kept": 0.823,
+      "recovery": 0.2844,
+      "retention_by_size": [
+       null,
+       0.826,
+       0.786,
+       0.944
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.995
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.3374,
+      "retention": 0.9315,
+      "matched": 22.7,
+      "false": 65.7,
+      "real": 129.0,
+      "between_kept": 0.858,
+      "recovery": 0.3022,
+      "retention_by_size": [
+       null,
+       0.87,
+       1.0,
+       0.944
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.319,
+      "retention": 1.0274,
+      "matched": 25.0,
+      "false": 64.0,
+      "real": 137.0,
+      "between_kept": 1.0,
+      "recovery": 0.3333,
+      "retention_by_size": [
+       null,
+       0.913,
+       1.071,
+       1.083
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.975
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1428,
+      "retention": 0.9041,
+      "matched": 22.0,
+      "false": 5.0,
+      "real": 32.0,
+      "between_kept": 0.412,
+      "recovery": 0.2933,
+      "retention_by_size": [
+       null,
+       0.652,
+       0.857,
+       1.083
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.076
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0582,
+      "retention": 1.9315,
+      "matched": 47.0,
+      "false": 3.0,
+      "real": 46.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       2.348,
+       1.5,
+       1.5
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.03
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0921,
+      "retention": 1.9315,
+      "matched": 47.0,
+      "false": 5.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       1.957,
+       2.143,
+       1.5
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.076
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1926,
+       "omega": 0.0987,
+       "coverage": 0.8623,
+       "K_hat": 46.8,
+       "mean_memberships": 8.7812,
+       "f1": 0.0912,
+       "precision": 0.0482,
+       "recall": 0.8654,
+       "jaccard": 0.4168,
+       "best_f1": 0.4932
+      },
+      "seed": {
+       "onmi": 0.1944,
+       "omega": 0.0992,
+       "coverage": 0.8541,
+       "K_hat": 44.2,
+       "mean_memberships": 8.707,
+       "f1": 0.0921,
+       "precision": 0.0487,
+       "recall": 0.8665,
+       "jaccard": 0.4032,
+       "best_f1": 0.4682
+      }
+     }
+    }
+   },
+   "fb_1912": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2643,
+      "retention": 1.0,
+      "matched": 24.7,
+      "false": 62.0,
+      "real": 172.7,
+      "between_kept": 1.0,
+      "recovery": 0.1265,
+      "retention_by_size": [
+       1.0,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2665,
+      "retention": 0.8919,
+      "matched": 22.0,
+      "false": 61.7,
+      "real": 169.7,
+      "between_kept": 0.0,
+      "recovery": 0.1128,
+      "retention_by_size": [
+       0.0,
+       null,
+       0.545,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.995
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.2643,
+      "retention": 0.9595,
+      "matched": 23.7,
+      "false": 61.7,
+      "real": 171.7,
+      "between_kept": 0.0,
+      "recovery": 0.1214,
+      "retention_by_size": [
+       0.0,
+       null,
+       0.909,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.995
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2695,
+      "retention": 0.973,
+      "matched": 24.0,
+      "false": 62.0,
+      "real": 168.0,
+      "between_kept": 0.0,
+      "recovery": 0.1231,
+      "retention_by_size": [
+       0.0,
+       null,
+       1.091,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1202,
+      "retention": 0.9324,
+      "matched": 23.0,
+      "false": 5.0,
+      "real": 37.0,
+      "between_kept": 0.0,
+      "recovery": 0.1179,
+      "retention_by_size": [
+       0.0,
+       null,
+       0.818,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.081
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0656,
+      "retention": 2.1892,
+      "matched": 54.0,
+      "false": 4.0,
+      "real": 56.0,
+      "between_kept": 1.0,
+      "recovery": 0.2769,
+      "retention_by_size": [
+       21.0,
+       null,
+       1.091,
+       1.082
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.065
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.073,
+      "retention": 1.9865,
+      "matched": 49.0,
+      "false": 4.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.2513,
+      "retention_by_size": [
+       18.0,
+       null,
+       1.364,
+       0.836
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.065
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2106,
+       "omega": 0.1258,
+       "coverage": 0.8501,
+       "K_hat": 47.6,
+       "mean_memberships": 8.6171,
+       "f1": 0.1109,
+       "precision": 0.06,
+       "recall": 0.7345,
+       "jaccard": 0.3253,
+       "best_f1": 0.3916
+      },
+      "seed": {
+       "onmi": 0.2106,
+       "omega": 0.1258,
+       "coverage": 0.8497,
+       "K_hat": 47.2,
+       "mean_memberships": 8.6162,
+       "f1": 0.1109,
+       "precision": 0.06,
+       "recall": 0.734,
+       "jaccard": 0.3239,
+       "best_f1": 0.3893
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2746,
+      "retention": 1.0,
+      "matched": 24.7,
+      "false": 63.3,
+      "real": 167.3,
+      "between_kept": 1.0,
+      "recovery": 0.1265,
+      "retention_by_size": [
+       1.0,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.28,
+      "retention": 0.8378,
+      "matched": 20.7,
+      "false": 63.0,
+      "real": 162.0,
+      "between_kept": 0.0,
+      "recovery": 0.106,
+      "retention_by_size": [
+       0.0,
+       null,
+       0.222,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.995
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.2752,
+      "retention": 0.9459,
+      "matched": 23.3,
+      "false": 63.0,
+      "real": 166.0,
+      "between_kept": 1.0,
+      "recovery": 0.1197,
+      "retention_by_size": [
+       0.0,
+       null,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.995
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2639,
+      "retention": 0.9324,
+      "matched": 23.0,
+      "false": 61.0,
+      "real": 170.0,
+      "between_kept": 1.0,
+      "recovery": 0.1179,
+      "retention_by_size": [
+       0.0,
+       null,
+       1.0,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.963
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1402,
+      "retention": 0.8919,
+      "matched": 22.0,
+      "false": 6.0,
+      "real": 37.0,
+      "between_kept": 0.0,
+      "recovery": 0.1128,
+      "retention_by_size": [
+       0.0,
+       null,
+       0.667,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.095
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.086,
+      "retention": 2.1486,
+      "matched": 53.0,
+      "false": 5.0,
+      "real": 54.0,
+      "between_kept": 1.0,
+      "recovery": 0.2718,
+      "retention_by_size": [
+       11.25,
+       null,
+       1.667,
+       0.984
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.079
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0702,
+      "retention": 2.027,
+      "matched": 50.0,
+      "false": 4.0,
+      "real": 52.0,
+      "between_kept": 1.0,
+      "recovery": 0.2564,
+      "retention_by_size": [
+       10.5,
+       null,
+       1.667,
+       0.836
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.063
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1998,
+       "omega": 0.1311,
+       "coverage": 0.8499,
+       "K_hat": 46.4,
+       "mean_memberships": 8.7344,
+       "f1": 0.1119,
+       "precision": 0.0605,
+       "recall": 0.7501,
+       "jaccard": 0.317,
+       "best_f1": 0.3813
+      },
+      "seed": {
+       "onmi": 0.1996,
+       "omega": 0.131,
+       "coverage": 0.8466,
+       "K_hat": 45.6,
+       "mean_memberships": 8.707,
+       "f1": 0.1117,
+       "precision": 0.0604,
+       "recall": 0.7469,
+       "jaccard": 0.3116,
+       "best_f1": 0.375
+      }
+     }
+    }
+   },
+   "amazon": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5601,
+      "retention": 1.0,
+      "matched": 142.7,
+      "false": 155.0,
+      "real": 134.0,
+      "between_kept": 1.0,
+      "recovery": 0.1766,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0037,
+      "retention": 0.8388,
+      "matched": 119.7,
+      "false": 0.3,
+      "real": 98.3,
+      "between_kept": 0.043,
+      "recovery": 0.1481,
+      "retention_by_size": [
+       null,
+       0.0,
+       0.757,
+       0.945
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.002
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0028,
+      "retention": 0.7734,
+      "matched": 110.3,
+      "false": 0.3,
+      "real": 88.7,
+      "between_kept": 0.044,
+      "recovery": 0.1366,
+      "retention_by_size": [
+       null,
+       0.0,
+       0.637,
+       0.94
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.002
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.2856,
+      "retention": 0.9673,
+      "matched": 138.0,
+      "false": 47.0,
+      "real": 125.0,
+      "between_kept": 0.937,
+      "recovery": 0.1708,
+      "retention_by_size": [
+       null,
+       3.0,
+       0.889,
+       1.025
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.303
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.1613,
+      "retention": 0.8271,
+      "matched": 118.0,
+      "false": 14.0,
+      "real": 79.0,
+      "between_kept": 0.747,
+      "recovery": 0.146,
+      "retention_by_size": [
+       null,
+       3.0,
+       0.81,
+       0.814
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.09
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.0162,
+      "retention": 4.0093,
+      "matched": 572.0,
+      "false": 7.0,
+      "real": 458.0,
+      "between_kept": 1.0,
+      "recovery": 0.7079,
+      "retention_by_size": [
+       null,
+       164.0,
+       1.872,
+       1.01
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.039
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.017,
+      "retention": 5.0818,
+      "matched": 725.0,
+      "false": 10.0,
+      "real": 602.0,
+      "between_kept": 1.0,
+      "recovery": 0.8973,
+      "retention_by_size": [
+       null,
+       199.0,
+       1.951,
+       1.055
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0844,
+       "omega": 0.0308,
+       "coverage": 1.0,
+       "K_hat": 50.0,
+       "mean_memberships": 3.1206,
+       "f1": 0.2289,
+       "precision": 0.1385,
+       "recall": 0.6729,
+       "jaccard": 0.2053,
+       "best_f1": 0.303
+      },
+      "seed": {
+       "onmi": 0.2227,
+       "omega": 0.2134,
+       "coverage": 0.2905,
+       "K_hat": 11.0,
+       "mean_memberships": 0.4562,
+       "f1": 0.3449,
+       "precision": 0.4308,
+       "recall": 0.3001,
+       "jaccard": 0.3064,
+       "best_f1": 0.4018
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5453,
+      "retention": 1.0,
+      "matched": 143.0,
+      "false": 137.3,
+      "real": 124.0,
+      "between_kept": 1.0,
+      "recovery": 0.177,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0335,
+      "retention": 0.7622,
+      "matched": 109.0,
+      "false": 3.0,
+      "real": 86.0,
+      "between_kept": 0.049,
+      "recovery": 0.1349,
+      "retention_by_size": [
+       null,
+       0.0,
+       0.639,
+       0.904
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.022
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0206,
+      "retention": 0.711,
+      "matched": 101.7,
+      "false": 1.7,
+      "real": 76.7,
+      "between_kept": 0.041,
+      "recovery": 0.1258,
+      "retention_by_size": [
+       null,
+       0.0,
+       0.532,
+       0.909
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.012
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.5253,
+      "retention": 1.007,
+      "matched": 144.0,
+      "false": 122.0,
+      "real": 118.0,
+      "between_kept": 0.988,
+      "recovery": 0.1782,
+      "retention_by_size": [
+       null,
+       2.25,
+       1.042,
+       0.947
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.888
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.4852,
+      "retention": 0.7972,
+      "matched": 114.0,
+      "false": 69.0,
+      "real": 78.0,
+      "between_kept": 0.888,
+      "recovery": 0.1411,
+      "retention_by_size": [
+       null,
+       2.25,
+       0.847,
+       0.718
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.502
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.2693,
+      "retention": 3.0909,
+      "matched": 442.0,
+      "false": 123.0,
+      "real": 332.0,
+      "between_kept": 1.0,
+      "recovery": 0.547,
+      "retention_by_size": [
+       null,
+       95.25,
+       1.75,
+       0.99
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.444
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.3567,
+      "retention": 4.7063,
+      "matched": 673.0,
+      "false": 305.0,
+      "real": 554.0,
+      "between_kept": 1.0,
+      "recovery": 0.8329,
+      "retention_by_size": [
+       null,
+       148.5,
+       2.0,
+       0.976
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.058
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0838,
+       "omega": 0.0369,
+       "coverage": 0.9914,
+       "K_hat": 50.0,
+       "mean_memberships": 2.8508,
+       "f1": 0.2425,
+       "precision": 0.1491,
+       "recall": 0.6625,
+       "jaccard": 0.2013,
+       "best_f1": 0.2988
+      },
+      "seed": {
+       "onmi": 0.2036,
+       "omega": 0.2021,
+       "coverage": 0.2892,
+       "K_hat": 9.9,
+       "mean_memberships": 0.4146,
+       "f1": 0.3293,
+       "precision": 0.4499,
+       "recall": 0.2737,
+       "jaccard": 0.3031,
+       "best_f1": 0.392
+      }
+     }
+    }
+   },
+   "dblp": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.8034,
+      "retention": 1.0,
+      "matched": 25.7,
+      "false": 148.3,
+      "real": 39.7,
+      "between_kept": 1.0,
+      "recovery": 0.0248,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.033,
+      "retention": 0.6883,
+      "matched": 17.7,
+      "false": 1.7,
+      "real": 31.0,
+      "between_kept": 0.27,
+      "recovery": 0.0171,
+      "retention_by_size": [
+       null,
+       0.909,
+       0.651,
+       0.652
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.011
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0429,
+      "retention": 0.6234,
+      "matched": 16.0,
+      "false": 1.0,
+      "real": 28.7,
+      "between_kept": 0.244,
+      "recovery": 0.0154,
+      "retention_by_size": [
+       null,
+       0.818,
+       0.605,
+       0.565
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.007
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.7758,
+      "retention": 0.8571,
+      "matched": 22.0,
+      "false": 101.0,
+      "real": 34.0,
+      "between_kept": 0.997,
+      "recovery": 0.0212,
+      "retention_by_size": [
+       null,
+       0.545,
+       0.977,
+       0.783
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.681
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.485,
+      "retention": 0.7013,
+      "matched": 18.0,
+      "false": 18.0,
+      "real": 20.0,
+      "between_kept": 0.822,
+      "recovery": 0.0174,
+      "retention_by_size": [
+       null,
+       0.545,
+       0.698,
+       0.783
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.121
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.0291,
+      "retention": 29.6883,
+      "matched": 762.0,
+      "false": 19.0,
+      "real": 662.0,
+      "between_kept": 1.0,
+      "recovery": 0.7355,
+      "retention_by_size": [
+       null,
+       82.636,
+       4.047,
+       0.652
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.115
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.0166,
+      "retention": 35.7273,
+      "matched": 917.0,
+      "false": 14.0,
+      "real": 800.0,
+      "between_kept": 1.0,
+      "recovery": 0.8851,
+      "retention_by_size": [
+       null,
+       94.364,
+       5.093,
+       0.913
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0125,
+       "omega": 0.019,
+       "coverage": 1.0,
+       "K_hat": 50.0,
+       "mean_memberships": 3.2864,
+       "f1": 0.1526,
+       "precision": 0.09,
+       "recall": 0.5024,
+       "jaccard": 0.1439,
+       "best_f1": 0.2376
+      },
+      "seed": {
+       "onmi": 0.0364,
+       "omega": 0.1221,
+       "coverage": 0.3208,
+       "K_hat": 11.4,
+       "mean_memberships": 0.459,
+       "f1": 0.1863,
+       "precision": 0.2177,
+       "recall": 0.1652,
+       "jaccard": 0.1679,
+       "best_f1": 0.2562
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.7987,
+      "retention": 1.0,
+      "matched": 29.0,
+      "false": 157.3,
+      "real": 43.7,
+      "between_kept": 1.0,
+      "recovery": 0.028,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.2,
+      "retention": 0.6782,
+      "matched": 19.7,
+      "false": 3.3,
+      "real": 32.7,
+      "between_kept": 0.221,
+      "recovery": 0.019,
+      "retention_by_size": [
+       null,
+       0.538,
+       0.727,
+       0.632
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.021
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.1167,
+      "retention": 0.6322,
+      "matched": 18.3,
+      "false": 1.7,
+      "real": 30.3,
+      "between_kept": 0.185,
+      "recovery": 0.0177,
+      "retention_by_size": [
+       null,
+       0.385,
+       0.691,
+       0.632
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.011
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.8055,
+      "retention": 0.8966,
+      "matched": 26.0,
+      "false": 150.0,
+      "real": 39.0,
+      "between_kept": 1.0,
+      "recovery": 0.0251,
+      "retention_by_size": [
+       null,
+       0.462,
+       0.982,
+       0.947
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.953
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.804,
+      "retention": 0.6897,
+      "matched": 20.0,
+      "false": 83.0,
+      "real": 21.0,
+      "between_kept": 0.899,
+      "recovery": 0.0193,
+      "retention_by_size": [
+       null,
+       0.462,
+       0.709,
+       0.789
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.528
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.1576,
+      "retention": 20.5517,
+      "matched": 596.0,
+      "false": 96.0,
+      "real": 517.0,
+      "between_kept": 1.0,
+      "recovery": 0.5753,
+      "retention_by_size": [
+       null,
+       54.231,
+       2.945,
+       1.421
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.35
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.2843,
+      "retention": 30.6207,
+      "matched": 888.0,
+      "false": 305.0,
+      "real": 771.0,
+      "between_kept": 1.0,
+      "recovery": 0.8571,
+      "retention_by_size": [
+       null,
+       77.308,
+       3.873,
+       1.105
+      ],
+      "false_kept_by_size": [
+       null,
+       null,
+       null,
+       0.076
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0135,
+       "omega": 0.0244,
+       "coverage": 0.9928,
+       "K_hat": 50.0,
+       "mean_memberships": 2.9964,
+       "f1": 0.1677,
+       "precision": 0.1004,
+       "recall": 0.5107,
+       "jaccard": 0.1436,
+       "best_f1": 0.2374
+      },
+      "seed": {
+       "onmi": 0.0359,
+       "omega": 0.1509,
+       "coverage": 0.2694,
+       "K_hat": 9.5,
+       "mean_memberships": 0.3563,
+       "f1": 0.1787,
+       "precision": 0.2453,
+       "recall": 0.1458,
+       "jaccard": 0.1776,
+       "best_f1": 0.2669
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "fb_348": {
+    "difference": 0.2388,
+    "pairs": 116,
+    "kept": 640,
+    "reported": 681,
+    "quality": {
+     "none": {
+      "onmi": 0.1634,
+      "omega": 0.121,
+      "coverage": 1.0,
+      "K_hat": 45.6,
+      "mean_memberships": 7.6616,
+      "f1": 0.1735,
+      "precision": 0.0992,
+      "recall": 0.6891,
+      "jaccard": 0.4596,
+      "best_f1": 0.5923
+     },
+     "seed": {
+      "onmi": 0.1613,
+      "omega": 0.1211,
+      "coverage": 1.0,
+      "K_hat": 43.6,
+      "mean_memberships": 7.5938,
+      "f1": 0.1769,
+      "precision": 0.1013,
+      "recall": 0.6972,
+      "jaccard": 0.4381,
+      "best_f1": 0.573
+     }
+    }
+   },
+   "fb_414": {
+    "difference": 0.383,
+    "pairs": 5,
+    "kept": 225,
+    "reported": 233,
+    "quality": {
+     "none": {
+      "onmi": 0.4446,
+      "omega": 0.2849,
+      "coverage": 0.9693,
+      "K_hat": 15.4,
+      "mean_memberships": 4.6773,
+      "f1": 0.3662,
+      "precision": 0.2277,
+      "recall": 0.9376,
+      "jaccard": 0.6663,
+      "best_f1": 0.7433
+     },
+     "seed": {
+      "onmi": 0.4521,
+      "omega": 0.2851,
+      "coverage": 0.9667,
+      "K_hat": 14.6,
+      "mean_memberships": 4.604,
+      "f1": 0.3747,
+      "precision": 0.2338,
+      "recall": 0.9459,
+      "jaccard": 0.6713,
+      "best_f1": 0.7427
+     }
+    }
+   },
+   "fb_686": {
+    "difference": 0.2758,
+    "pairs": 17,
+    "kept": 245,
+    "reported": 261,
+    "quality": {
+     "none": {
+      "onmi": 0.1547,
+      "omega": 0.1221,
+      "coverage": 0.9952,
+      "K_hat": 17.4,
+      "mean_memberships": 3.4417,
+      "f1": 0.399,
+      "precision": 0.3315,
+      "recall": 0.5018,
+      "jaccard": 0.3761,
+      "best_f1": 0.5251
+     },
+     "seed": {
+      "onmi": 0.1582,
+      "omega": 0.124,
+      "coverage": 0.9905,
+      "K_hat": 16.2,
+      "mean_memberships": 3.3226,
+      "f1": 0.406,
+      "precision": 0.3419,
+      "recall": 0.5003,
+      "jaccard": 0.3778,
+      "best_f1": 0.5254
+     }
+    }
+   },
+   "fb_698": {
+    "difference": 0.2066,
+    "pairs": 7,
+    "kept": 279,
+    "reported": 284,
+    "quality": {
+     "none": {
+      "onmi": 0.3789,
+      "omega": 0.3259,
+      "coverage": 1.0,
+      "K_hat": 19.0,
+      "mean_memberships": 3.6426,
+      "f1": 0.4505,
+      "precision": 0.3008,
+      "recall": 0.9,
+      "jaccard": 0.688,
+      "best_f1": 0.7956
+     },
+     "seed": {
+      "onmi": 0.3799,
+      "omega": 0.3188,
+      "coverage": 0.9869,
+      "K_hat": 18.8,
+      "mean_memberships": 3.623,
+      "f1": 0.4524,
+      "precision": 0.3026,
+      "recall": 0.9,
+      "jaccard": 0.6895,
+      "best_f1": 0.7967
+     }
+    }
+   },
+   "fb_1684": {
+    "difference": 0.2726,
+    "pairs": 90,
+    "kept": 668,
+    "reported": 723,
+    "quality": {
+     "none": {
+      "onmi": 0.3185,
+      "omega": 0.2771,
+      "coverage": 0.9824,
+      "K_hat": 48.0,
+      "mean_memberships": 8.1323,
+      "f1": 0.1899,
+      "precision": 0.1063,
+      "recall": 0.8858,
+      "jaccard": 0.5552,
+      "best_f1": 0.66
+     },
+     "seed": {
+      "onmi": 0.3224,
+      "omega": 0.2807,
+      "coverage": 0.9723,
+      "K_hat": 43.8,
+      "mean_memberships": 7.9791,
+      "f1": 0.1938,
+      "precision": 0.1087,
+      "recall": 0.8887,
+      "jaccard": 0.5461,
+      "best_f1": 0.6465
+     }
+    }
+   },
+   "fb_1912": {
+    "difference": 0.356,
+    "pairs": 18,
+    "kept": 650,
+    "reported": 667,
+    "quality": {
+     "none": {
+      "onmi": 0.3088,
+      "omega": 0.2652,
+      "coverage": 0.9751,
+      "K_hat": 45.4,
+      "mean_memberships": 9.97,
+      "f1": 0.1965,
+      "precision": 0.1121,
+      "recall": 0.7939,
+      "jaccard": 0.4317,
+      "best_f1": 0.5147
+     },
+     "seed": {
+      "onmi": 0.3105,
+      "omega": 0.2658,
+      "coverage": 0.9727,
+      "K_hat": 43.8,
+      "mean_memberships": 9.9138,
+      "f1": 0.1975,
+      "precision": 0.1128,
+      "recall": 0.7935,
+      "jaccard": 0.4263,
+      "best_f1": 0.5093
+     }
+    }
+   },
+   "amazon": {
+    "difference": 0.3191,
+    "pairs": 747,
+    "kept": 782,
+    "reported": 1500,
+    "quality": {
+     "none": {
+      "onmi": 0.3983,
+      "omega": 0.229,
+      "coverage": 1.0,
+      "K_hat": 50.0,
+      "mean_memberships": 2.34,
+      "f1": 0.5306,
+      "precision": 0.413,
+      "recall": 0.7512,
+      "jaccard": 0.4691,
+      "best_f1": 0.5832
+     },
+     "seed": {
+      "onmi": 0.4799,
+      "omega": 0.3706,
+      "coverage": 0.6057,
+      "K_hat": 26.4,
+      "mean_memberships": 1.2162,
+      "f1": 0.5298,
+      "precision": 0.5604,
+      "recall": 0.5156,
+      "jaccard": 0.5024,
+      "best_f1": 0.575
+     }
+    }
+   },
+   "dblp": {
+    "difference": 0.0965,
+    "pairs": 823,
+    "kept": 859,
+    "reported": 1500,
+    "quality": {
+     "none": {
+      "onmi": 0.172,
+      "omega": 0.1708,
+      "coverage": 1.0,
+      "K_hat": 50.0,
+      "mean_memberships": 2.3379,
+      "f1": 0.3972,
+      "precision": 0.299,
+      "recall": 0.5925,
+      "jaccard": 0.3211,
+      "best_f1": 0.4639
+     },
+     "seed": {
+      "onmi": 0.186,
+      "omega": 0.2427,
+      "coverage": 0.6727,
+      "K_hat": 28.4,
+      "mean_memberships": 1.2736,
+      "f1": 0.3429,
+      "precision": 0.3358,
+      "recall": 0.3568,
+      "jaccard": 0.3066,
+      "best_f1": 0.4251
+     }
+    }
+   }
+  },
+  "C": {
+   "fb_348": {
+    "share_with_any": 1.0,
+    "mean_kept": 5.73,
+    "own_cutoff": 0.802
+   },
+   "fb_414": {
+    "share_with_any": 0.933,
+    "mean_kept": 2.8,
+    "own_cutoff": 0.783
+   },
+   "fb_686": {
+    "share_with_any": 0.933,
+    "mean_kept": 3.27,
+    "own_cutoff": 0.814
+   },
+   "fb_698": {
+    "share_with_any": 1.0,
+    "mean_kept": 12.87,
+    "own_cutoff": 0.976
+   },
+   "fb_1684": {
+    "share_with_any": 0.0,
+    "mean_kept": 0.0,
+    "own_cutoff": 0.585
+   },
+   "fb_1912": {
+    "share_with_any": 0.0,
+    "mean_kept": 0.0,
+    "own_cutoff": 0.434
+   },
+   "amazon": {
+    "share_with_any": 0.467,
+    "mean_kept": 0.73,
+    "own_cutoff": 0.731
+   },
+   "dblp": {
+    "share_with_any": 0.633,
+    "mean_kept": 0.77,
+    "own_cutoff": 0.733
+   }
+  }
+ },
+ "dsfocd": {
+  "verdict": "not supported",
+  "units": {
+   "fb_348": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_414": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_686": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_698": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_1684": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "fb_1912": [
+    "fail",
+    [
+     "A0 error",
+     "A1 error"
+    ]
+   ],
+   "amazon": [
+    "fail",
+    [
+     "A0 retention",
+     "A1 retention"
+    ]
+   ],
+   "dblp": [
+    "fail",
+    [
+     "A0 retention",
+     "A1 retention"
+    ]
+   ]
+  },
+  "A": {
+   "fb_348": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3318,
+      "retention": 1.0,
+      "matched": 33.3,
+      "false": 22.3,
+      "real": 45.7,
+      "between_kept": 1.0,
+      "recovery": 0.5556,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2889,
+      "retention": 0.93,
+      "matched": 31.0,
+      "false": 16.7,
+      "real": 41.0,
+      "between_kept": 0.803,
+      "recovery": 0.5167,
+      "retention_by_size": [
+       0.9,
+       0.857,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.167,
+       0.833,
+       1.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1682,
+      "retention": 0.67,
+      "matched": 22.3,
+      "false": 8.3,
+      "real": 27.0,
+      "between_kept": 0.453,
+      "recovery": 0.3722,
+      "retention_by_size": [
+       0.5,
+       0.6,
+       0.8,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.568
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3084,
+      "retention": 0.9,
+      "matched": 30.0,
+      "false": 17.0,
+      "real": 39.0,
+      "between_kept": 0.649,
+      "recovery": 0.5,
+      "retention_by_size": [
+       0.45,
+       1.029,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       1.0,
+       1.023
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1575,
+      "retention": 0.78,
+      "matched": 26.0,
+      "false": 5.0,
+      "real": 28.0,
+      "between_kept": 0.486,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       0.3,
+       0.857,
+       0.9,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.341
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0667,
+      "retention": 0.72,
+      "matched": 24.0,
+      "false": 1.0,
+      "real": 22.0,
+      "between_kept": 1.0,
+      "recovery": 0.4,
+      "retention_by_size": [
+       1.05,
+       0.343,
+       0.8,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.068
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1194,
+      "retention": 0.84,
+      "matched": 28.0,
+      "false": 4.0,
+      "real": 28.0,
+      "between_kept": 1.0,
+      "recovery": 0.4667,
+      "retention_by_size": [
+       0.6,
+       0.771,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.273
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1612,
+       "omega": 0.1493,
+       "coverage": 0.7906,
+       "K_hat": 19.6,
+       "mean_memberships": 1.6272,
+       "f1": 0.3182,
+       "precision": 0.2133,
+       "recall": 0.6267,
+       "jaccard": 0.3807,
+       "best_f1": 0.4903
+      },
+      "seed": {
+       "onmi": 0.1775,
+       "omega": 0.1447,
+       "coverage": 0.7674,
+       "K_hat": 16.4,
+       "mean_memberships": 1.5022,
+       "f1": 0.3313,
+       "precision": 0.2275,
+       "recall": 0.6146,
+       "jaccard": 0.3899,
+       "best_f1": 0.4978
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.3037,
+      "retention": 1.0,
+      "matched": 33.3,
+      "false": 20.0,
+      "real": 45.7,
+      "between_kept": 1.0,
+      "recovery": 0.5556,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3059,
+      "retention": 0.92,
+      "matched": 30.7,
+      "false": 17.3,
+      "real": 39.3,
+      "between_kept": 0.779,
+      "recovery": 0.5111,
+      "retention_by_size": [
+       0.684,
+       0.944,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.25,
+       0.625,
+       0.917,
+       0.972
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1971,
+      "retention": 0.61,
+      "matched": 20.3,
+      "false": 10.0,
+      "real": 23.7,
+      "between_kept": 0.504,
+      "recovery": 0.3389,
+      "retention_by_size": [
+       0.474,
+       0.583,
+       0.7,
+       0.667
+      ],
+      "false_kept_by_size": [
+       0.5,
+       0.625,
+       0.333,
+       0.528
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3015,
+      "retention": 0.96,
+      "matched": 32.0,
+      "false": 19.0,
+      "real": 45.0,
+      "between_kept": 0.613,
+      "recovery": 0.5333,
+      "retention_by_size": [
+       0.632,
+       1.083,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.75,
+       1.333
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.2006,
+      "retention": 0.93,
+      "matched": 31.0,
+      "false": 9.0,
+      "real": 34.0,
+      "between_kept": 0.452,
+      "recovery": 0.5167,
+      "retention_by_size": [
+       0.632,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.25,
+       0.667
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1533,
+      "retention": 0.69,
+      "matched": 23.0,
+      "false": 4.0,
+      "real": 22.0,
+      "between_kept": 1.0,
+      "recovery": 0.3833,
+      "retention_by_size": [
+       0.947,
+       0.417,
+       0.7,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.333
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1619,
+      "retention": 0.78,
+      "matched": 26.0,
+      "false": 5.0,
+      "real": 26.0,
+      "between_kept": 1.0,
+      "recovery": 0.4333,
+      "retention_by_size": [
+       0.474,
+       0.75,
+       0.9,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.417
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1766,
+       "omega": 0.1369,
+       "coverage": 0.8326,
+       "K_hat": 20.8,
+       "mean_memberships": 1.658,
+       "f1": 0.3291,
+       "precision": 0.2197,
+       "recall": 0.6583,
+       "jaccard": 0.4035,
+       "best_f1": 0.5128
+      },
+      "seed": {
+       "onmi": 0.1785,
+       "omega": 0.1363,
+       "coverage": 0.8241,
+       "K_hat": 17.6,
+       "mean_memberships": 1.5795,
+       "f1": 0.3363,
+       "precision": 0.2275,
+       "recall": 0.6478,
+       "jaccard": 0.4026,
+       "best_f1": 0.5106
+      }
+     }
+    }
+   },
+   "fb_414": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.392,
+      "retention": 1.0,
+      "matched": 24.7,
+      "false": 20.7,
+      "real": 32.0,
+      "between_kept": 1.0,
+      "recovery": 0.7048,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2902,
+      "retention": 1.0,
+      "matched": 24.7,
+      "false": 12.7,
+      "real": 31.3,
+      "between_kept": 0.739,
+      "recovery": 0.7048,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.143,
+       0.0,
+       0.949
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1328,
+      "retention": 0.7838,
+      "matched": 19.3,
+      "false": 4.7,
+      "real": 22.3,
+      "between_kept": 0.435,
+      "recovery": 0.5524,
+      "retention_by_size": [
+       0.8,
+       0.714,
+       0.8,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.359
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3575,
+      "retention": 0.7703,
+      "matched": 19.0,
+      "false": 14.0,
+      "real": 26.0,
+      "between_kept": 0.615,
+      "recovery": 0.5429,
+      "retention_by_size": [
+       0.6,
+       0.214,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.857,
+       0.923
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.04,
+      "retention": 0.7297,
+      "matched": 18.0,
+      "false": 1.0,
+      "real": 20.0,
+      "between_kept": 0.231,
+      "recovery": 0.5143,
+      "retention_by_size": [
+       0.6,
+       0.214,
+       1.0,
+       0.9
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.077
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.23,
+      "retention": 0.6892,
+      "matched": 17.0,
+      "false": 5.0,
+      "real": 17.0,
+      "between_kept": 0.0,
+      "recovery": 0.4857,
+      "retention_by_size": [
+       0.4,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.385
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.21,
+      "retention": 0.7703,
+      "matched": 19.0,
+      "false": 5.0,
+      "real": 19.0,
+      "between_kept": 0.0,
+      "recovery": 0.5429,
+      "retention_by_size": [
+       0.8,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.385
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.3069,
+       "omega": 0.2936,
+       "coverage": 0.8867,
+       "K_hat": 12.8,
+       "mean_memberships": 1.484,
+       "f1": 0.4391,
+       "precision": 0.304,
+       "recall": 0.7929,
+       "jaccard": 0.4506,
+       "best_f1": 0.5383
+      },
+      "seed": {
+       "onmi": 0.3567,
+       "omega": 0.2972,
+       "coverage": 0.8647,
+       "K_hat": 10.0,
+       "mean_memberships": 1.306,
+       "f1": 0.4783,
+       "precision": 0.3438,
+       "recall": 0.7882,
+       "jaccard": 0.4882,
+       "best_f1": 0.5781
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4419,
+      "retention": 1.0,
+      "matched": 25.0,
+      "false": 25.7,
+      "real": 32.0,
+      "between_kept": 1.0,
+      "recovery": 0.7143,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.3005,
+      "retention": 1.0,
+      "matched": 25.0,
+      "false": 14.0,
+      "real": 31.7,
+      "between_kept": 0.437,
+      "recovery": 0.7143,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.364,
+       0.353,
+       0.842
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1439,
+      "retention": 0.7867,
+      "matched": 19.7,
+      "false": 5.3,
+      "real": 23.7,
+      "between_kept": 0.094,
+      "recovery": 0.5619,
+      "retention_by_size": [
+       0.8,
+       0.733,
+       0.8,
+       0.8
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.182,
+       0.059,
+       0.342
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3614,
+      "retention": 0.8,
+      "matched": 20.0,
+      "false": 17.0,
+      "real": 29.0,
+      "between_kept": 0.7,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       0.6,
+       0.4,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.353,
+       1.184
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1233,
+      "retention": 0.8,
+      "matched": 20.0,
+      "false": 4.0,
+      "real": 25.0,
+      "between_kept": 0.4,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       0.6,
+       0.4,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.316
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 0.8,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.395
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.2,
+      "retention": 0.8,
+      "matched": 20.0,
+      "false": 5.0,
+      "real": 20.0,
+      "between_kept": 0.0,
+      "recovery": 0.5714,
+      "retention_by_size": [
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.395
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.3026,
+       "omega": 0.2534,
+       "coverage": 0.9147,
+       "K_hat": 13.4,
+       "mean_memberships": 1.5087,
+       "f1": 0.4417,
+       "precision": 0.3046,
+       "recall": 0.8071,
+       "jaccard": 0.4482,
+       "best_f1": 0.5324
+      },
+      "seed": {
+       "onmi": 0.362,
+       "omega": 0.265,
+       "coverage": 0.8747,
+       "K_hat": 10.0,
+       "mean_memberships": 1.2967,
+       "f1": 0.4877,
+       "precision": 0.3509,
+       "recall": 0.8012,
+       "jaccard": 0.4971,
+       "best_f1": 0.5867
+      }
+     }
+    }
+   },
+   "fb_686": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4241,
+      "retention": 1.0,
+      "matched": 34.7,
+      "false": 26.0,
+      "real": 35.3,
+      "between_kept": 1.0,
+      "recovery": 0.5333,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2905,
+      "retention": 0.9519,
+      "matched": 33.0,
+      "false": 14.0,
+      "real": 33.0,
+      "between_kept": 0.597,
+      "recovery": 0.5077,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.385,
+       0.077,
+       0.0,
+       0.878
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1515,
+      "retention": 0.8077,
+      "matched": 28.0,
+      "false": 5.0,
+      "real": 24.3,
+      "between_kept": 0.264,
+      "recovery": 0.4308,
+      "retention_by_size": [
+       0.429,
+       0.733,
+       0.822,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.366
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3271,
+      "retention": 0.9519,
+      "matched": 33.0,
+      "false": 15.0,
+      "real": 30.0,
+      "between_kept": 0.333,
+      "recovery": 0.5077,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.273,
+       1.024
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.2262,
+      "retention": 0.9519,
+      "matched": 33.0,
+      "false": 8.0,
+      "real": 27.0,
+      "between_kept": 0.25,
+      "recovery": 0.5077,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.273,
+       0.512
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1667,
+      "retention": 0.9231,
+      "matched": 32.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.429,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.366
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1571,
+      "retention": 0.9231,
+      "matched": 32.0,
+      "false": 5.0,
+      "real": 27.0,
+      "between_kept": 1.0,
+      "recovery": 0.4923,
+      "retention_by_size": [
+       0.643,
+       1.0,
+       1.0,
+       0.9
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.366
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1832,
+       "omega": 0.1038,
+       "coverage": 0.9125,
+       "K_hat": 17.0,
+       "mean_memberships": 1.6571,
+       "f1": 0.3579,
+       "precision": 0.3015,
+       "recall": 0.4404,
+       "jaccard": 0.3453,
+       "best_f1": 0.4653
+      },
+      "seed": {
+       "onmi": 0.2081,
+       "omega": 0.1051,
+       "coverage": 0.8595,
+       "K_hat": 12.6,
+       "mean_memberships": 1.4417,
+       "f1": 0.385,
+       "precision": 0.3464,
+       "recall": 0.4357,
+       "jaccard": 0.3502,
+       "best_f1": 0.4788
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.4093,
+      "retention": 1.0,
+      "matched": 34.7,
+      "false": 25.0,
+      "real": 36.0,
+      "between_kept": 1.0,
+      "recovery": 0.5333,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.301,
+      "retention": 0.9808,
+      "matched": 34.0,
+      "false": 15.0,
+      "real": 34.0,
+      "between_kept": 0.471,
+      "recovery": 0.5231,
+      "retention_by_size": [
+       0.857,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.333,
+       0.4,
+       0.2,
+       0.841
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0739,
+      "retention": 0.7596,
+      "matched": 26.3,
+      "false": 2.7,
+      "real": 24.7,
+      "between_kept": 0.294,
+      "recovery": 0.4051,
+      "retention_by_size": [
+       0.786,
+       0.667,
+       0.667,
+       0.933
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.182
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.3784,
+      "retention": 0.8942,
+      "matched": 31.0,
+      "false": 18.0,
+      "real": 30.0,
+      "between_kept": 0.414,
+      "recovery": 0.4769,
+      "retention_by_size": [
+       0.429,
+       1.0,
+       0.933,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.15,
+       1.159
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.3117,
+      "retention": 0.7788,
+      "matched": 27.0,
+      "false": 10.0,
+      "real": 22.0,
+      "between_kept": 0.207,
+      "recovery": 0.4154,
+      "retention_by_size": [
+       0.429,
+       0.6,
+       0.8,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.682
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1638,
+      "retention": 0.9808,
+      "matched": 34.0,
+      "false": 5.0,
+      "real": 26.0,
+      "between_kept": 1.0,
+      "recovery": 0.5231,
+      "retention_by_size": [
+       0.857,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.341
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1667,
+      "retention": 0.8654,
+      "matched": 30.0,
+      "false": 5.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.4615,
+      "retention_by_size": [
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.341
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1724,
+       "omega": 0.1285,
+       "coverage": 0.8929,
+       "K_hat": 16.8,
+       "mean_memberships": 1.706,
+       "f1": 0.3507,
+       "precision": 0.2923,
+       "recall": 0.4388,
+       "jaccard": 0.3474,
+       "best_f1": 0.4659
+      },
+      "seed": {
+       "onmi": 0.2111,
+       "omega": 0.1384,
+       "coverage": 0.8286,
+       "K_hat": 12.0,
+       "mean_memberships": 1.4083,
+       "f1": 0.3787,
+       "precision": 0.3427,
+       "recall": 0.4241,
+       "jaccard": 0.3676,
+       "best_f1": 0.4928
+      }
+     }
+    }
+   },
+   "fb_698": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.564,
+      "retention": 1.0,
+      "matched": 39.7,
+      "false": 39.0,
+      "real": 30.0,
+      "between_kept": 1.0,
+      "recovery": 0.9917,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       null
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.4274,
+      "retention": 1.0,
+      "matched": 39.7,
+      "false": 22.3,
+      "real": 30.0,
+      "between_kept": 0.71,
+      "recovery": 0.9917,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.333,
+       0.564,
+       0.862,
+       null
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.4118,
+      "matched": 16.3,
+      "false": 0.0,
+      "real": 12.0,
+      "between_kept": 0.0,
+      "recovery": 0.4083,
+      "retention_by_size": [
+       0.407,
+       0.417,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.0333,
+      "retention": 0.7563,
+      "matched": 30.0,
+      "false": 1.0,
+      "real": 22.0,
+      "between_kept": 0.091,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.508,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.103,
+       null
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.04,
+      "retention": 0.7563,
+      "matched": 30.0,
+      "false": 1.0,
+      "real": 22.0,
+      "between_kept": 0.091,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.508,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.091,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0286,
+      "retention": 0.8067,
+      "matched": 32.0,
+      "false": 1.0,
+      "real": 22.0,
+      "between_kept": 1.0,
+      "recovery": 0.8,
+      "retention_by_size": [
+       0.61,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0905,
+      "retention": 0.8319,
+      "matched": 33.0,
+      "false": 3.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.825,
+      "retention_by_size": [
+       0.661,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2484,
+       "omega": 0.2173,
+       "coverage": 0.9934,
+       "K_hat": 15.2,
+       "mean_memberships": 1.5607,
+       "f1": 0.3804,
+       "precision": 0.2645,
+       "recall": 0.6784,
+       "jaccard": 0.476,
+       "best_f1": 0.5629
+      },
+      "seed": {
+       "onmi": 0.3029,
+       "omega": 0.2316,
+       "coverage": 0.9492,
+       "K_hat": 12.0,
+       "mean_memberships": 1.3197,
+       "f1": 0.4218,
+       "precision": 0.3093,
+       "recall": 0.6676,
+       "jaccard": 0.512,
+       "best_f1": 0.6036
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.5906,
+      "retention": 1.0,
+      "matched": 40.0,
+      "false": 44.0,
+      "real": 30.3,
+      "between_kept": 1.0,
+      "recovery": 1.0,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       null
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.5303,
+      "retention": 1.0,
+      "matched": 40.0,
+      "false": 34.3,
+      "real": 30.0,
+      "between_kept": 0.917,
+      "recovery": 1.0,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.674,
+       0.77,
+       1.0,
+       null
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.0611,
+      "retention": 0.4167,
+      "matched": 16.7,
+      "false": 1.3,
+      "real": 11.7,
+      "between_kept": 0.083,
+      "recovery": 0.4167,
+      "retention_by_size": [
+       0.383,
+       0.45,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.016,
+       0.12,
+       null
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.04,
+      "retention": 0.7,
+      "matched": 28.0,
+      "false": 1.0,
+      "real": 18.0,
+      "between_kept": 0.0,
+      "recovery": 0.7,
+      "retention_by_size": [
+       0.4,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.049,
+       0.0,
+       null
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.08,
+      "retention": 0.75,
+      "matched": 30.0,
+      "false": 2.0,
+      "real": 19.0,
+      "between_kept": 0.083,
+      "recovery": 0.75,
+      "retention_by_size": [
+       0.5,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.049,
+       0.12,
+       null
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.675,
+      "matched": 27.0,
+      "false": 0.0,
+      "real": 16.0,
+      "between_kept": 1.0,
+      "recovery": 0.675,
+      "retention_by_size": [
+       0.35,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.1286,
+      "retention": 0.975,
+      "matched": 39.0,
+      "false": 4.0,
+      "real": 25.0,
+      "between_kept": 1.0,
+      "recovery": 0.975,
+      "retention_by_size": [
+       0.95,
+       1.0,
+       null,
+       null
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       null
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2486,
+       "omega": 0.2158,
+       "coverage": 0.9934,
+       "K_hat": 16.6,
+       "mean_memberships": 1.6131,
+       "f1": 0.4045,
+       "precision": 0.2785,
+       "recall": 0.7405,
+       "jaccard": 0.4732,
+       "best_f1": 0.5649
+      },
+      "seed": {
+       "onmi": 0.2684,
+       "omega": 0.2202,
+       "coverage": 0.9787,
+       "K_hat": 14.6,
+       "mean_memberships": 1.4967,
+       "f1": 0.4244,
+       "precision": 0.2985,
+       "recall": 0.7351,
+       "jaccard": 0.488,
+       "best_f1": 0.5821
+      }
+     }
+    }
+   },
+   "fb_1684": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2193,
+      "retention": 1.0,
+      "matched": 55.3,
+      "false": 21.7,
+      "real": 77.7,
+      "between_kept": 1.0,
+      "recovery": 0.7378,
+      "retention_by_size": [
+       null,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1875,
+      "retention": 0.9157,
+      "matched": 50.7,
+      "false": 16.0,
+      "real": 69.3,
+      "between_kept": 0.643,
+      "recovery": 0.6756,
+      "retention_by_size": [
+       null,
+       0.851,
+       0.882,
+       0.987
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.889
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.1834,
+      "retention": 0.9398,
+      "matched": 52.0,
+      "false": 16.0,
+      "real": 71.3,
+      "between_kept": 0.7,
+      "recovery": 0.6933,
+      "retention_by_size": [
+       null,
+       0.892,
+       0.882,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.333,
+       0.5,
+       0.852
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2307,
+      "retention": 0.9759,
+      "matched": 54.0,
+      "false": 21.0,
+      "real": 70.0,
+      "between_kept": 0.931,
+      "recovery": 0.72,
+      "retention_by_size": [
+       null,
+       0.932,
+       1.059,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       4.5,
+       1.0
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0777,
+      "retention": 0.9217,
+      "matched": 51.0,
+      "false": 5.0,
+      "real": 60.0,
+      "between_kept": 0.621,
+      "recovery": 0.68,
+      "retention_by_size": [
+       null,
+       0.811,
+       1.059,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.278
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.8133,
+      "matched": 45.0,
+      "false": 0.0,
+      "real": 43.0,
+      "between_kept": 1.0,
+      "recovery": 0.6,
+      "retention_by_size": [
+       null,
+       0.689,
+       1.059,
+       0.76
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0,
+      "retention": 0.8494,
+      "matched": 47.0,
+      "false": 0.0,
+      "real": 51.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       null,
+       0.608,
+       1.765,
+       0.68
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2481,
+       "omega": 0.3048,
+       "coverage": 0.7252,
+       "K_hat": 24.6,
+       "mean_memberships": 1.3772,
+       "f1": 0.3653,
+       "precision": 0.2478,
+       "recall": 0.6975,
+       "jaccard": 0.4447,
+       "best_f1": 0.5632
+      },
+      "seed": {
+       "onmi": 0.2523,
+       "omega": 0.3025,
+       "coverage": 0.7103,
+       "K_hat": 20.2,
+       "mean_memberships": 1.321,
+       "f1": 0.3706,
+       "precision": 0.2543,
+       "recall": 0.6863,
+       "jaccard": 0.444,
+       "best_f1": 0.561
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2116,
+      "retention": 1.0,
+      "matched": 54.7,
+      "false": 21.0,
+      "real": 77.3,
+      "between_kept": 1.0,
+      "recovery": 0.7289,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2165,
+      "retention": 0.9085,
+      "matched": 49.7,
+      "false": 19.0,
+      "real": 68.7,
+      "between_kept": 0.519,
+      "recovery": 0.6622,
+      "retention_by_size": [
+       0.0,
+       0.833,
+       0.938,
+       0.987
+      ],
+      "false_kept_by_size": [
+       0.0,
+       1.0,
+       0.333,
+       0.964
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.2218,
+      "retention": 0.8963,
+      "matched": 49.0,
+      "false": 19.0,
+      "real": 67.3,
+      "between_kept": 0.544,
+      "recovery": 0.6533,
+      "retention_by_size": [
+       0.0,
+       0.833,
+       0.813,
+       0.987
+      ],
+      "false_kept_by_size": [
+       0.0,
+       1.0,
+       0.333,
+       0.964
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2237,
+      "retention": 0.9878,
+      "matched": 54.0,
+      "false": 21.0,
+      "real": 73.0,
+      "between_kept": 1.0,
+      "recovery": 0.72,
+      "retention_by_size": [
+       6.0,
+       0.875,
+       1.312,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       1.125
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.0975,
+      "retention": 0.9695,
+      "matched": 53.0,
+      "false": 7.0,
+      "real": 67.0,
+      "between_kept": 0.682,
+      "recovery": 0.7067,
+      "retention_by_size": [
+       6.0,
+       0.875,
+       1.125,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.375
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0348,
+      "retention": 0.7866,
+      "matched": 43.0,
+      "false": 2.0,
+      "real": 39.0,
+      "between_kept": 1.0,
+      "recovery": 0.5733,
+      "retention_by_size": [
+       6.0,
+       0.667,
+       1.5,
+       0.68
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.107
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0921,
+      "retention": 0.8598,
+      "matched": 47.0,
+      "false": 5.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.6267,
+      "retention_by_size": [
+       12.0,
+       0.625,
+       1.875,
+       0.72
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.268
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2452,
+       "omega": 0.297,
+       "coverage": 0.7304,
+       "K_hat": 23.6,
+       "mean_memberships": 1.3774,
+       "f1": 0.3548,
+       "precision": 0.2408,
+       "recall": 0.6761,
+       "jaccard": 0.4455,
+       "best_f1": 0.5602
+      },
+      "seed": {
+       "onmi": 0.2502,
+       "omega": 0.2986,
+       "coverage": 0.714,
+       "K_hat": 19.0,
+       "mean_memberships": 1.3059,
+       "f1": 0.3616,
+       "precision": 0.249,
+       "recall": 0.6628,
+       "jaccard": 0.4374,
+       "best_f1": 0.5444
+      }
+     }
+    }
+   },
+   "fb_1912": {
+    "A0": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2232,
+      "retention": 1.0,
+      "matched": 38.3,
+      "false": 16.7,
+      "real": 58.7,
+      "between_kept": 1.0,
+      "recovery": 0.1966,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.1873,
+      "retention": 0.9043,
+      "matched": 34.7,
+      "false": 12.0,
+      "real": 52.3,
+      "between_kept": 0.614,
+      "recovery": 0.1778,
+      "retention_by_size": [
+       1.0,
+       0.706,
+       1.0,
+       0.914
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.837
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.21,
+      "retention": 0.9913,
+      "matched": 38.0,
+      "false": 15.3,
+      "real": 58.3,
+      "between_kept": 0.914,
+      "recovery": 0.1949,
+      "retention_by_size": [
+       1.0,
+       0.941,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       0.667,
+       0.5,
+       0.5,
+       0.977
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2604,
+      "retention": 0.9652,
+      "matched": 37.0,
+      "false": 18.0,
+      "real": 51.0,
+      "between_kept": 0.909,
+      "recovery": 0.1897,
+      "retention_by_size": [
+       0.923,
+       1.059,
+       1.0,
+       0.943
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       1.256
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.1076,
+      "retention": 0.913,
+      "matched": 35.0,
+      "false": 5.0,
+      "real": 42.0,
+      "between_kept": 0.455,
+      "recovery": 0.1795,
+      "retention_by_size": [
+       0.923,
+       0.706,
+       1.0,
+       0.943
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.349
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.0937,
+      "retention": 1.2,
+      "matched": 46.0,
+      "false": 5.0,
+      "real": 49.0,
+      "between_kept": 1.0,
+      "recovery": 0.2359,
+      "retention_by_size": [
+       2.538,
+       2.118,
+       1.0,
+       0.771
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.349
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.073,
+      "retention": 1.2783,
+      "matched": 49.0,
+      "false": 4.0,
+      "real": 50.0,
+      "between_kept": 1.0,
+      "recovery": 0.2513,
+      "retention_by_size": [
+       2.769,
+       2.647,
+       1.0,
+       0.729
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.279
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.2902,
+       "omega": 0.244,
+       "coverage": 0.7404,
+       "K_hat": 20.4,
+       "mean_memberships": 1.5119,
+       "f1": 0.381,
+       "precision": 0.28,
+       "recall": 0.5985,
+       "jaccard": 0.3054,
+       "best_f1": 0.3924
+      },
+      "seed": {
+       "onmi": 0.301,
+       "omega": 0.2428,
+       "coverage": 0.7276,
+       "K_hat": 15.2,
+       "mean_memberships": 1.3924,
+       "f1": 0.3886,
+       "precision": 0.2946,
+       "recall": 0.5755,
+       "jaccard": 0.3151,
+       "best_f1": 0.4005
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 5,
+      "fdr": 0.2335,
+      "retention": 1.0,
+      "matched": 39.7,
+      "false": 18.0,
+      "real": 59.7,
+      "between_kept": 1.0,
+      "recovery": 0.2034,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       null,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 5,
+      "fdr": 0.2314,
+      "retention": 0.9244,
+      "matched": 36.7,
+      "false": 15.7,
+      "real": 52.7,
+      "between_kept": 0.579,
+      "recovery": 0.188,
+      "retention_by_size": [
+       1.0,
+       0.75,
+       1.0,
+       0.943
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.904
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 5,
+      "fdr": 0.224,
+      "retention": 0.9916,
+      "matched": 39.3,
+      "false": 16.7,
+      "real": 58.0,
+      "between_kept": 0.912,
+      "recovery": 0.2017,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       0.986
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.962
+      ]
+     },
+     "poisson": {
+      "graphs": 5,
+      "fdr": 0.2329,
+      "retention": 0.9832,
+      "matched": 39.0,
+      "false": 17.0,
+      "real": 55.0,
+      "between_kept": 0.947,
+      "recovery": 0.2,
+      "retention_by_size": [
+       0.643,
+       1.05,
+       1.0,
+       1.029
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       3.0,
+       0.923
+      ]
+     },
+     "test": {
+      "graphs": 5,
+      "fdr": 0.115,
+      "retention": 0.8571,
+      "matched": 34.0,
+      "false": 5.0,
+      "real": 39.0,
+      "between_kept": 0.632,
+      "recovery": 0.1744,
+      "retention_by_size": [
+       0.643,
+       0.3,
+       1.0,
+       1.029
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.288
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 5,
+      "fdr": 0.1348,
+      "retention": 1.2857,
+      "matched": 51.0,
+      "false": 8.0,
+      "real": 51.0,
+      "between_kept": 1.0,
+      "recovery": 0.2615,
+      "retention_by_size": [
+       2.357,
+       2.25,
+       1.0,
+       0.857
+      ],
+      "false_kept_by_size": [
+       9.0,
+       null,
+       0.0,
+       0.288
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 5,
+      "fdr": 0.0702,
+      "retention": 1.2605,
+      "matched": 50.0,
+      "false": 4.0,
+      "real": 52.0,
+      "between_kept": 1.0,
+      "recovery": 0.2564,
+      "retention_by_size": [
+       3.0,
+       2.1,
+       1.0,
+       0.729
+      ],
+      "false_kept_by_size": [
+       0.0,
+       null,
+       0.0,
+       0.231
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.288,
+       "omega": 0.2345,
+       "coverage": 0.7462,
+       "K_hat": 19.6,
+       "mean_memberships": 1.5197,
+       "f1": 0.373,
+       "precision": 0.2733,
+       "recall": 0.5886,
+       "jaccard": 0.3055,
+       "best_f1": 0.389
+      },
+      "seed": {
+       "onmi": 0.3079,
+       "omega": 0.2348,
+       "coverage": 0.7356,
+       "K_hat": 15.2,
+       "mean_memberships": 1.4403,
+       "f1": 0.3812,
+       "precision": 0.2846,
+       "recall": 0.5796,
+       "jaccard": 0.3344,
+       "best_f1": 0.418
+      }
+     }
+    }
+   },
+   "amazon": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5076,
+      "retention": 1.0,
+      "matched": 243.3,
+      "false": 155.0,
+      "real": 158.3,
+      "between_kept": 1.0,
+      "recovery": 0.3012,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0167,
+      "retention": 0.4164,
+      "matched": 101.3,
+      "false": 0.3,
+      "real": 52.7,
+      "between_kept": 0.018,
+      "recovery": 0.1254,
+      "retention_by_size": [
+       0.103,
+       0.05,
+       0.359,
+       0.82
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.002
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.4288,
+      "matched": 104.3,
+      "false": 0.0,
+      "real": 55.3,
+      "between_kept": 0.016,
+      "recovery": 0.1291,
+      "retention_by_size": [
+       0.103,
+       0.079,
+       0.376,
+       0.815
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.1056,
+      "retention": 0.8795,
+      "matched": 214.0,
+      "false": 15.0,
+      "real": 142.0,
+      "between_kept": 0.824,
+      "recovery": 0.2649,
+      "retention_by_size": [
+       1.034,
+       0.885,
+       0.82,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.103
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.0711,
+      "retention": 0.8384,
+      "matched": 204.0,
+      "false": 6.0,
+      "real": 125.0,
+      "between_kept": 0.71,
+      "recovery": 0.2525,
+      "retention_by_size": [
+       0.828,
+       0.842,
+       0.771,
+       0.96
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.041
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.0083,
+      "retention": 2.8479,
+      "matched": 693.0,
+      "false": 5.0,
+      "real": 564.0,
+      "between_kept": 1.0,
+      "recovery": 0.8577,
+      "retention_by_size": [
+       29.276,
+       4.23,
+       1.21,
+       1.02
+      ],
+      "false_kept_by_size": [
+       1.0,
+       0.0,
+       0.158,
+       0.014
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.017,
+      "retention": 2.9795,
+      "matched": 725.0,
+      "false": 10.0,
+      "real": 602.0,
+      "between_kept": 1.0,
+      "recovery": 0.8973,
+      "retention_by_size": [
+       31.966,
+       4.295,
+       1.218,
+       1.05
+      ],
+      "false_kept_by_size": [
+       3.0,
+       4.0,
+       0.0,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1417,
+       "omega": 0.0821,
+       "coverage": 0.9999,
+       "K_hat": 47.4,
+       "mean_memberships": 1.6844,
+       "f1": 0.2632,
+       "precision": 0.1829,
+       "recall": 0.4808,
+       "jaccard": 0.2651,
+       "best_f1": 0.3694
+      },
+      "seed": {
+       "onmi": 0.154,
+       "omega": 0.2688,
+       "coverage": 0.1331,
+       "K_hat": 5.2,
+       "mean_memberships": 0.1341,
+       "f1": 0.229,
+       "precision": 0.6664,
+       "recall": 0.1436,
+       "jaccard": 0.3542,
+       "best_f1": 0.4178
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.4718,
+      "retention": 1.0,
+      "matched": 228.0,
+      "false": 126.0,
+      "real": 152.0,
+      "between_kept": 1.0,
+      "recovery": 0.2822,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.4152,
+      "matched": 94.7,
+      "false": 0.0,
+      "real": 51.7,
+      "between_kept": 0.003,
+      "recovery": 0.1172,
+      "retention_by_size": [
+       0.0,
+       0.056,
+       0.38,
+       0.724
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.4225,
+      "matched": 96.3,
+      "false": 0.0,
+      "real": 53.0,
+      "between_kept": 0.008,
+      "recovery": 0.1192,
+      "retention_by_size": [
+       0.0,
+       0.071,
+       0.359,
+       0.771
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.4209,
+      "retention": 0.943,
+      "matched": 215.0,
+      "false": 98.0,
+      "real": 143.0,
+      "between_kept": 0.931,
+      "recovery": 0.2661,
+      "retention_by_size": [
+       1.105,
+       0.619,
+       1.04,
+       0.971
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.6,
+       0.75,
+       0.785
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.386,
+      "retention": 0.8772,
+      "matched": 200.0,
+      "false": 73.0,
+      "real": 123.0,
+      "between_kept": 0.792,
+      "recovery": 0.2475,
+      "retention_by_size": [
+       0.789,
+       0.452,
+       1.003,
+       0.943
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.603
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.2695,
+      "retention": 2.5,
+      "matched": 570.0,
+      "false": 166.0,
+      "real": 455.0,
+      "between_kept": 1.0,
+      "recovery": 0.7054,
+      "retention_by_size": [
+       30.158,
+       3.952,
+       1.313,
+       0.986
+      ],
+      "false_kept_by_size": [
+       100.5,
+       7.8,
+       13.875,
+       0.405
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.3567,
+      "retention": 2.9518,
+      "matched": 673.0,
+      "false": 305.0,
+      "real": 554.0,
+      "between_kept": 1.0,
+      "recovery": 0.8329,
+      "retention_by_size": [
+       41.526,
+       4.714,
+       1.313,
+       0.971
+      ],
+      "false_kept_by_size": [
+       79.5,
+       84.0,
+       39.0,
+       0.066
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.1499,
+       "omega": 0.0976,
+       "coverage": 0.9913,
+       "K_hat": 48.0,
+       "mean_memberships": 1.5951,
+       "f1": 0.2908,
+       "precision": 0.2057,
+       "recall": 0.5099,
+       "jaccard": 0.2684,
+       "best_f1": 0.378
+      },
+      "seed": {
+       "onmi": 0.1451,
+       "omega": 0.2356,
+       "coverage": 0.1302,
+       "K_hat": 4.9,
+       "mean_memberships": 0.1326,
+       "f1": 0.2171,
+       "precision": 0.67,
+       "recall": 0.1364,
+       "jaccard": 0.3613,
+       "best_f1": 0.4197
+      }
+     }
+    }
+   },
+   "dblp": {
+    "A0": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5363,
+      "retention": 1.0,
+      "matched": 137.3,
+      "false": 143.7,
+      "real": 131.3,
+      "between_kept": 1.0,
+      "recovery": 0.1326,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.2306,
+      "matched": 31.7,
+      "false": 0.0,
+      "real": 28.0,
+      "between_kept": 0.105,
+      "recovery": 0.0306,
+      "retention_by_size": [
+       0.031,
+       0.212,
+       0.349,
+       0.269
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0333,
+      "retention": 0.2937,
+      "matched": 40.3,
+      "false": 1.3,
+      "real": 36.0,
+      "between_kept": 0.16,
+      "recovery": 0.0389,
+      "retention_by_size": [
+       0.141,
+       0.275,
+       0.411,
+       0.231
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.01
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.3066,
+      "retention": 0.5534,
+      "matched": 76.0,
+      "false": 33.0,
+      "real": 77.0,
+      "between_kept": 0.967,
+      "recovery": 0.0734,
+      "retention_by_size": [
+       0.281,
+       0.482,
+       0.721,
+       0.923
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.246
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.1447,
+      "retention": 0.4951,
+      "matched": 68.0,
+      "false": 10.0,
+      "real": 66.0,
+      "between_kept": 0.866,
+      "recovery": 0.0656,
+      "retention_by_size": [
+       0.281,
+       0.389,
+       0.698,
+       0.808
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.074
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.0111,
+      "retention": 5.7233,
+      "matched": 786.0,
+      "false": 8.0,
+      "real": 705.0,
+      "between_kept": 1.0,
+      "recovery": 0.7587,
+      "retention_by_size": [
+       19.453,
+       4.632,
+       1.512,
+       0.923
+      ],
+      "false_kept_by_size": [
+       0.75,
+       0.0,
+       0.0,
+       0.045
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.0166,
+      "retention": 6.6772,
+      "matched": 917.0,
+      "false": 14.0,
+      "real": 800.0,
+      "between_kept": 1.0,
+      "recovery": 0.8851,
+      "retention_by_size": [
+       23.016,
+       5.378,
+       1.698,
+       0.808
+      ],
+      "false_kept_by_size": [
+       3.0,
+       1.0,
+       0.818,
+       0.0
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0545,
+       "omega": 0.0664,
+       "coverage": 0.9991,
+       "K_hat": 47.8,
+       "mean_memberships": 1.6808,
+       "f1": 0.223,
+       "precision": 0.1507,
+       "recall": 0.4299,
+       "jaccard": 0.2301,
+       "best_f1": 0.3489
+      },
+      "seed": {
+       "onmi": 0.0304,
+       "omega": 0.1801,
+       "coverage": 0.107,
+       "K_hat": 4.9,
+       "mean_memberships": 0.1113,
+       "f1": 0.1228,
+       "precision": 0.3646,
+       "recall": 0.0747,
+       "jaccard": 0.2043,
+       "best_f1": 0.2864
+      }
+     }
+    },
+    "A1": {
+     "none": {
+      "graphs": 10,
+      "fdr": 0.5565,
+      "retention": 1.0,
+      "matched": 124.0,
+      "false": 141.3,
+      "real": 116.7,
+      "between_kept": 1.0,
+      "recovery": 0.1197,
+      "retention_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "false_kept_by_size": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "seed": {
+      "graphs": 10,
+      "fdr": 0.0,
+      "retention": 0.2204,
+      "matched": 27.3,
+      "false": 0.0,
+      "real": 24.3,
+      "between_kept": 0.041,
+      "recovery": 0.0264,
+      "retention_by_size": [
+       0.047,
+       0.14,
+       0.38,
+       0.364
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "seed_own_cutoff": {
+      "graphs": 10,
+      "fdr": 0.0222,
+      "retention": 0.2392,
+      "matched": 29.7,
+      "false": 0.7,
+      "real": 26.7,
+      "between_kept": 0.099,
+      "recovery": 0.0286,
+      "retention_by_size": [
+       0.047,
+       0.151,
+       0.421,
+       0.364
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.005
+      ]
+     },
+     "poisson": {
+      "graphs": 10,
+      "fdr": 0.5639,
+      "retention": 0.7903,
+      "matched": 98.0,
+      "false": 120.0,
+      "real": 96.0,
+      "between_kept": 0.992,
+      "recovery": 0.0946,
+      "retention_by_size": [
+       0.907,
+       0.694,
+       0.917,
+       0.682
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.2,
+       0.897
+      ]
+     },
+     "test": {
+      "graphs": 10,
+      "fdr": 0.514,
+      "retention": 0.75,
+      "matched": 93.0,
+      "false": 85.0,
+      "real": 84.0,
+      "between_kept": 0.911,
+      "recovery": 0.0898,
+      "retention_by_size": [
+       0.837,
+       0.677,
+       0.843,
+       0.682
+      ],
+      "false_kept_by_size": [
+       0.0,
+       0.0,
+       0.0,
+       0.641
+      ]
+     },
+     "oslom_hint": {
+      "graphs": 10,
+      "fdr": 0.1948,
+      "retention": 5.7339,
+      "matched": 711.0,
+      "false": 146.0,
+      "real": 620.0,
+      "between_kept": 1.0,
+      "recovery": 0.6863,
+      "retention_by_size": [
+       25.674,
+       4.435,
+       1.512,
+       0.955
+      ],
+      "false_kept_by_size": [
+       32.4,
+       7.5,
+       4.0,
+       0.43
+      ]
+     },
+     "oslom_alone": {
+      "graphs": 10,
+      "fdr": 0.2843,
+      "retention": 7.1613,
+      "matched": 888.0,
+      "false": 305.0,
+      "real": 771.0,
+      "between_kept": 1.0,
+      "recovery": 0.8571,
+      "retention_by_size": [
+       33.14,
+       5.403,
+       1.76,
+       0.955
+      ],
+      "false_kept_by_size": [
+       33.6,
+       52.5,
+       26.4,
+       0.09
+      ]
+     },
+     "quality": {
+      "none": {
+       "onmi": 0.0495,
+       "omega": 0.0805,
+       "coverage": 0.9923,
+       "K_hat": 48.0,
+       "mean_memberships": 1.5932,
+       "f1": 0.231,
+       "precision": 0.1582,
+       "recall": 0.4285,
+       "jaccard": 0.2139,
+       "best_f1": 0.3302
+      },
+      "seed": {
+       "onmi": 0.0274,
+       "omega": 0.145,
+       "coverage": 0.0751,
+       "K_hat": 3.3,
+       "mean_memberships": 0.0774,
+       "f1": 0.0963,
+       "precision": 0.4113,
+       "recall": 0.0558,
+       "jaccard": 0.2118,
+       "best_f1": 0.2974
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "fb_348": {
+    "difference": 0.0274,
+    "pairs": 93,
+    "kept": 328,
+    "reported": 374,
+    "quality": {
+     "none": {
+      "onmi": 0.2723,
+      "omega": 0.1995,
+      "coverage": 0.9411,
+      "K_hat": 24.4,
+      "mean_memberships": 2.0848,
+      "f1": 0.4141,
+      "precision": 0.3167,
+      "recall": 0.5984,
+      "jaccard": 0.4523,
+      "best_f1": 0.5744
+     },
+     "seed": {
+      "onmi": 0.286,
+      "omega": 0.197,
+      "coverage": 0.9045,
+      "K_hat": 21.0,
+      "mean_memberships": 1.9455,
+      "f1": 0.4242,
+      "precision": 0.3326,
+      "recall": 0.5862,
+      "jaccard": 0.4546,
+      "best_f1": 0.5752
+     }
+    }
+   },
+   "fb_414": {
+    "difference": -0.035,
+    "pairs": 7,
+    "kept": 144,
+    "reported": 162,
+    "quality": {
+     "none": {
+      "onmi": 0.4745,
+      "omega": 0.5236,
+      "coverage": 0.948,
+      "K_hat": 10.4,
+      "mean_memberships": 1.6373,
+      "f1": 0.6565,
+      "precision": 0.557,
+      "recall": 0.8012,
+      "jaccard": 0.5362,
+      "best_f1": 0.639
+     },
+     "seed": {
+      "onmi": 0.4876,
+      "omega": 0.5243,
+      "coverage": 0.94,
+      "K_hat": 9.6,
+      "mean_memberships": 1.608,
+      "f1": 0.6635,
+      "precision": 0.5673,
+      "recall": 0.8012,
+      "jaccard": 0.5543,
+      "best_f1": 0.6579
+     }
+    }
+   },
+   "fb_686": {
+    "difference": 0.3048,
+    "pairs": 24,
+    "kept": 194,
+    "reported": 217,
+    "quality": {
+     "none": {
+      "onmi": 0.2042,
+      "omega": 0.179,
+      "coverage": 0.9464,
+      "K_hat": 15.0,
+      "mean_memberships": 1.7345,
+      "f1": 0.4868,
+      "precision": 0.5705,
+      "recall": 0.4283,
+      "jaccard": 0.3871,
+      "best_f1": 0.5229
+     },
+     "seed": {
+      "onmi": 0.2099,
+      "omega": 0.1816,
+      "coverage": 0.931,
+      "K_hat": 13.0,
+      "mean_memberships": 1.6321,
+      "f1": 0.4946,
+      "precision": 0.5963,
+      "recall": 0.4247,
+      "jaccard": 0.4023,
+      "best_f1": 0.54
+     }
+    }
+   },
+   "fb_698": {
+    "difference": 0.5834,
+    "pairs": 2,
+    "kept": 149,
+    "reported": 151,
+    "quality": {
+     "none": {
+      "onmi": 0.5123,
+      "omega": 0.4906,
+      "coverage": 0.9803,
+      "K_hat": 10.2,
+      "mean_memberships": 1.6033,
+      "f1": 0.6571,
+      "precision": 0.5959,
+      "recall": 0.7595,
+      "jaccard": 0.6394,
+      "best_f1": 0.7473
+     },
+     "seed": {
+      "onmi": 0.5148,
+      "omega": 0.4895,
+      "coverage": 0.9803,
+      "K_hat": 10.0,
+      "mean_memberships": 1.5934,
+      "f1": 0.6598,
+      "precision": 0.601,
+      "recall": 0.7595,
+      "jaccard": 0.6421,
+      "best_f1": 0.7494
+     }
+    }
+   },
+   "fb_1684": {
+    "difference": 0.1327,
+    "pairs": 136,
+    "kept": 413,
+    "reported": 485,
+    "quality": {
+     "none": {
+      "onmi": 0.294,
+      "omega": 0.4186,
+      "coverage": 0.9573,
+      "K_hat": 35.0,
+      "mean_memberships": 1.8939,
+      "f1": 0.4078,
+      "precision": 0.3098,
+      "recall": 0.5982,
+      "jaccard": 0.4994,
+      "best_f1": 0.6265
+     },
+     "seed": {
+      "onmi": 0.3022,
+      "omega": 0.4162,
+      "coverage": 0.9328,
+      "K_hat": 29.6,
+      "mean_memberships": 1.7992,
+      "f1": 0.4108,
+      "precision": 0.3178,
+      "recall": 0.5825,
+      "jaccard": 0.4794,
+      "best_f1": 0.6063
+     }
+    }
+   },
+   "fb_1912": {
+    "difference": 0.0692,
+    "pairs": 65,
+    "kept": 349,
+    "reported": 397,
+    "quality": {
+     "none": {
+      "onmi": 0.3867,
+      "omega": 0.3852,
+      "coverage": 0.9395,
+      "K_hat": 24.6,
+      "mean_memberships": 2.2918,
+      "f1": 0.46,
+      "precision": 0.3783,
+      "recall": 0.5985,
+      "jaccard": 0.349,
+      "best_f1": 0.4428
+     },
+     "seed": {
+      "onmi": 0.3985,
+      "omega": 0.3891,
+      "coverage": 0.9344,
+      "K_hat": 22.4,
+      "mean_memberships": 2.2412,
+      "f1": 0.4638,
+      "precision": 0.3853,
+      "recall": 0.5947,
+      "jaccard": 0.3584,
+      "best_f1": 0.4502
+     }
+    }
+   },
+   "amazon": {
+    "difference": 0.2637,
+    "pairs": 562,
+    "kept": 605,
+    "reported": 1381,
+    "quality": {
+     "none": {
+      "onmi": 0.4969,
+      "omega": 0.4736,
+      "coverage": 1.0,
+      "K_hat": 46.1,
+      "mean_memberships": 1.1574,
+      "f1": 0.559,
+      "precision": 0.5957,
+      "recall": 0.5357,
+      "jaccard": 0.5285,
+      "best_f1": 0.6466
+     },
+     "seed": {
+      "onmi": 0.3596,
+      "omega": 0.4777,
+      "coverage": 0.5252,
+      "K_hat": 20.3,
+      "mean_memberships": 0.5637,
+      "f1": 0.4691,
+      "precision": 0.7983,
+      "recall": 0.3395,
+      "jaccard": 0.5119,
+      "best_f1": 0.5811
+     }
+    }
+   },
+   "dblp": {
+    "difference": 0.0834,
+    "pairs": 680,
+    "kept": 698,
+    "reported": 1392,
+    "quality": {
+     "none": {
+      "onmi": 0.3426,
+      "omega": 0.5065,
+      "coverage": 1.0,
+      "K_hat": 46.5,
+      "mean_memberships": 1.1295,
+      "f1": 0.4983,
+      "precision": 0.509,
+      "recall": 0.4886,
+      "jaccard": 0.4481,
+      "best_f1": 0.5946
+     },
+     "seed": {
+      "onmi": 0.2074,
+      "omega": 0.4292,
+      "coverage": 0.5505,
+      "K_hat": 23.4,
+      "mean_memberships": 0.5983,
+      "f1": 0.3708,
+      "precision": 0.5594,
+      "recall": 0.2804,
+      "jaccard": 0.385,
+      "best_f1": 0.4976
+     }
+    }
+   }
+  },
+  "C": {
+   "fb_348": {
+    "share_with_any": 0.8,
+    "mean_kept": 2.8,
+    "own_cutoff": 0.847
+   },
+   "fb_414": {
+    "share_with_any": 1.0,
+    "mean_kept": 4.2,
+    "own_cutoff": 0.884
+   },
+   "fb_686": {
+    "share_with_any": 1.0,
+    "mean_kept": 4.67,
+    "own_cutoff": 0.879
+   },
+   "fb_698": {
+    "share_with_any": 1.0,
+    "mean_kept": 12.73,
+    "own_cutoff": 0.978
+   },
+   "fb_1684": {
+    "share_with_any": 0.267,
+    "mean_kept": 0.27,
+    "own_cutoff": 0.67
+   },
+   "fb_1912": {
+    "share_with_any": 0.0,
+    "mean_kept": 0.0,
+    "own_cutoff": 0.273
+   },
+   "amazon": {
+    "share_with_any": 0.4,
+    "mean_kept": 0.6,
+    "own_cutoff": 0.709
+   },
+   "dblp": {
+    "share_with_any": 0.167,
+    "mean_kept": 0.27,
+    "own_cutoff": 0.664
+   }
+  }
+ }
+}

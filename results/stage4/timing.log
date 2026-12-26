@@ -1,0 +1,20 @@
+jobs 18 already done 0 {'config_hash': '4660e5d1d9a95d7b', 'code_version': 'fb02521e16ff724f'}
+1 rules main 902 nocd 364.8 minutes 6.1
+2 rules main 901 nocd 368.9 minutes 6.2
+3 rules main 900 nocd 388.5 minutes 6.5
+4 qs main 900 nocd 416.7 minutes 7.0
+5 qs main 901 nocd 433.3 minutes 7.2
+6 qs main 900 ucode 75.9 minutes 8.5
+7 rules main 900 ucode 152.1 minutes 8.7
+8 rules main 901 ucode 162.4 minutes 9.2
+9 qs main 901 ucode 77.2 minutes 9.8
+10 rules main 902 ucode 172.9 minutes 9.8
+11 qs main 902 ucode 71.5 minutes 9.9
+12 qs main 900 dsfocd 133.1 minutes 12.1
+13 rules main 900 dsfocd 178.0 minutes 12.2
+14 rules main 901 dsfocd 196.0 minutes 13.0
+15 rules main 902 dsfocd 202.7 minutes 13.2
+16 qs main 902 nocd 476.2 minutes 14.0
+17 qs main 902 dsfocd 112.3 minutes 14.0
+18 qs main 901 dsfocd 130.0 minutes 14.3
+done minutes 14.3

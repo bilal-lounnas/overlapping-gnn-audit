@@ -1,0 +1,29 @@
+# Environment and caches
+.venv/
+.claude/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+checkpoints/
+
+# Manuscript and internal working documents
+paper/
+docs/01_*
+docs/02_*
+docs/18_*
+docs/research_log.md
+docs/README_internal_status.md
+results/pilot/triangle_pilot_first_attempt.txt
+
+# Raw downloads: fetched by data/download.py (checksums in data/raw/manifest.json)
+data/raw/nocd/
+data/raw/snap/
+
+# Third-party code that is not redistributed (see third_party/README.md)
+third_party/ucode_repo_reference_only/
+third_party/oslom_download/
+third_party/oslom_src/
+third_party/oslom_build/*.exe
+third_party/oslom_build/*.pdb

@@ -1,0 +1,391 @@
+{'runs': 700, 'versions': [('cea1dd815a99985c', '7dd9e3a5d7038d6c')], 'same_graphs': True, 'same_splits': True}
+
+nocd: not supported
+ fb_348   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.419 retention 1.0 matched 33.7 false 31.3 between kept 1.0
+    A0 seed             FDR 0.332 retention 0.9505 matched 32.0 false 20.0 between kept 0.7
+    A0 seed_own_cutoff  FDR 0.093 retention 0.7426 matched 25.0 false 3.3 between kept 0.458
+    A0 poisson          FDR 0.255 retention 0.9208 matched 31.0 false 14.0 between kept 0.638
+    A0 test             FDR 0.169 retention 0.7723 matched 26.0 false 6.0 between kept 0.468
+    A0 oslom_hint       FDR 0.040 retention 0.5644 matched 19.0 false 1.0 between kept 1.0
+    A0 oslom_alone      FDR 0.119 retention 0.8317 matched 28.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.381 retention 1.0 matched 33.3 false 24.3 between kept 1.0
+    A1 seed             FDR 0.171 retention 0.98 matched 32.7 false 7.7 between kept 0.684
+    A1 seed_own_cutoff  FDR 0.105 retention 0.84 matched 28.0 false 4.0 between kept 0.465
+    A1 poisson          FDR 0.329 retention 1.02 matched 34.0 false 21.0 between kept 0.625
+    A1 test             FDR 0.258 retention 0.87 matched 29.0 false 11.0 between kept 0.4
+    A1 oslom_hint       FDR 0.135 retention 0.78 matched 26.0 false 4.0 between kept 1.0
+    A1 oslom_alone      FDR 0.162 retention 0.78 matched 26.0 false 5.0 between kept 1.0
+ fb_414   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.420 retention 1.0 matched 24.7 false 25.7 between kept 1.0
+    A0 seed             FDR 0.261 retention 0.9865 matched 24.3 false 12.3 between kept 0.84
+    A0 seed_own_cutoff  FDR 0.038 retention 0.7162 matched 17.7 false 1.7 between kept 0.0
+    A0 poisson          FDR 0.391 retention 0.8514 matched 21.0 false 18.0 between kept 0.444
+    A0 test             FDR 0.040 retention 0.8108 matched 20.0 false 1.0 between kept 0.556
+    A0 oslom_hint       FDR 0.200 retention 0.8108 matched 20.0 false 5.0 between kept 0.0
+    A0 oslom_alone      FDR 0.210 retention 0.7703 matched 19.0 false 5.0 between kept 0.0
+    A1 none             FDR 0.517 retention 1.0 matched 25.0 false 35.3 between kept 1.0
+    A1 seed             FDR 0.410 retention 0.9867 matched 24.7 false 23.0 between kept 0.606
+    A1 seed_own_cutoff  FDR 0.021 retention 0.72 matched 18.0 false 0.7 between kept 0.121
+    A1 poisson          FDR 0.434 retention 0.92 matched 23.0 false 23.0 between kept 0.455
+    A1 test             FDR 0.107 retention 0.88 matched 22.0 false 3.0 between kept 0.455
+    A1 oslom_hint       FDR 0.120 retention 0.72 matched 18.0 false 3.0 between kept 0.0
+    A1 oslom_alone      FDR 0.200 retention 0.8 matched 20.0 false 5.0 between kept 0.0
+ fb_686   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.499 retention 1.0 matched 35.7 false 33.3 between kept 1.0
+    A0 seed             FDR 0.373 retention 0.9907 matched 35.3 false 20.0 between kept 0.756
+    A0 seed_own_cutoff  FDR 0.000 retention 0.7944 matched 28.3 false 0.0 between kept 0.14
+    A0 poisson          FDR 0.359 retention 0.9252 matched 33.0 false 18.0 between kept 0.542
+    A0 test             FDR 0.208 retention 0.8972 matched 32.0 false 8.0 between kept 0.375
+    A0 oslom_hint       FDR 0.148 retention 0.9813 matched 35.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.157 retention 0.8972 matched 32.0 false 5.0 between kept 1.0
+    A1 none             FDR 0.513 retention 1.0 matched 35.0 false 36.7 between kept 1.0
+    A1 seed             FDR 0.398 retention 1.0 matched 35.0 false 23.0 between kept 0.671
+    A1 seed_own_cutoff  FDR 0.036 retention 0.6762 matched 23.7 false 1.3 between kept 0.171
+    A1 poisson          FDR 0.458 retention 0.9143 matched 32.0 false 25.0 between kept 0.333
+    A1 test             FDR 0.282 retention 0.8857 matched 31.0 false 11.0 between kept 0.267
+    A1 oslom_hint       FDR 0.174 retention 0.9714 matched 34.0 false 5.0 between kept 1.0
+    A1 oslom_alone      FDR 0.167 retention 0.8571 matched 30.0 false 5.0 between kept 1.0
+ fb_698   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.635 retention 1.0 matched 38.7 false 50.3 between kept 1.0
+    A0 seed             FDR 0.584 retention 1.0 matched 38.7 false 41.0 between kept 0.857
+    A0 seed_own_cutoff  FDR 0.000 retention 0.0 matched 0.0 false 0.0 between kept 0.0
+    A0 poisson          FDR 0.000 retention 0.7241 matched 28.0 false 0.0 between kept 0.0
+    A0 test             FDR 0.000 retention 0.7759 matched 30.0 false 0.0 between kept 0.444
+    A0 oslom_hint       FDR 0.029 retention 0.75 matched 29.0 false 1.0 between kept 1.0
+    A0 oslom_alone      FDR 0.090 retention 0.8534 matched 33.0 false 3.0 between kept 1.0
+    A1 none             FDR 0.634 retention 1.0 matched 40.0 false 51.0 between kept 1.0
+    A1 seed             FDR 0.595 retention 1.0 matched 40.0 false 43.3 between kept 0.931
+    A1 seed_own_cutoff  FDR 0.000 retention 0.0 matched 0.0 false 0.0 between kept 0.0
+    A1 poisson          FDR 0.050 retention 0.7 matched 28.0 false 1.0 between kept 0.0
+    A1 test             FDR 0.080 retention 0.75 matched 30.0 false 2.0 between kept 0.05
+    A1 oslom_hint       FDR 0.000 retention 0.775 matched 31.0 false 0.0 between kept 1.0
+    A1 oslom_alone      FDR 0.129 retention 0.975 matched 39.0 false 4.0 between kept 1.0
+ fb_1684  fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.197 retention 1.0 matched 55.7 false 19.3 between kept 1.0
+    A0 seed             FDR 0.185 retention 0.9461 matched 52.7 false 16.3 between kept 0.541
+    A0 seed_own_cutoff  FDR 0.154 retention 0.8802 matched 49.0 false 12.7 between kept 0.431
+    A0 poisson          FDR 0.129 retention 0.9162 matched 51.0 false 11.0 between kept 0.961
+    A0 test             FDR 0.077 retention 0.8982 matched 50.0 false 5.0 between kept 0.529
+    A0 oslom_hint       FDR 0.000 retention 0.8084 matched 45.0 false 0.0 between kept 1.0
+    A0 oslom_alone      FDR 0.000 retention 0.8443 matched 47.0 false 0.0 between kept 1.0
+    A1 none             FDR 0.176 retention 1.0 matched 55.7 false 17.0 between kept 1.0
+    A1 seed             FDR 0.114 retention 0.8503 matched 47.3 false 8.7 between kept 0.573
+    A1 seed_own_cutoff  FDR 0.118 retention 0.7904 matched 44.0 false 8.3 between kept 0.395
+    A1 poisson          FDR 0.168 retention 0.9162 matched 51.0 false 16.0 between kept 0.929
+    A1 test             FDR 0.085 retention 0.8982 matched 50.0 false 6.0 between kept 0.524
+    A1 oslom_hint       FDR 0.096 retention 0.8443 matched 47.0 false 6.0 between kept 1.0
+    A1 oslom_alone      FDR 0.092 retention 0.8443 matched 47.0 false 5.0 between kept 1.0
+ fb_1912  fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.225 retention 1.0 matched 38.7 false 18.0 between kept 1.0
+    A0 seed             FDR 0.169 retention 0.9828 matched 38.0 false 12.0 between kept 0.653
+    A0 seed_own_cutoff  FDR 0.052 retention 0.8793 matched 34.0 false 3.0 between kept 0.213
+    A0 poisson          FDR 0.178 retention 1.0086 matched 39.0 false 13.0 between kept 1.0
+    A0 test             FDR 0.093 retention 0.9828 matched 38.0 false 5.0 between kept 0.706
+    A0 oslom_hint       FDR 0.090 retention 1.2672 matched 49.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.073 retention 1.2672 matched 49.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.216 retention 1.0 matched 39.3 false 17.0 between kept 1.0
+    A1 seed             FDR 0.171 retention 0.9576 matched 37.7 false 12.3 between kept 0.667
+    A1 seed_own_cutoff  FDR 0.108 retention 0.839 matched 33.0 false 6.3 between kept 0.292
+    A1 poisson          FDR 0.152 retention 1.0169 matched 40.0 false 11.0 between kept 0.947
+    A1 test             FDR 0.107 retention 0.9661 matched 38.0 false 6.0 between kept 0.579
+    A1 oslom_hint       FDR 0.141 retention 1.2458 matched 49.0 false 8.0 between kept 1.0
+    A1 oslom_alone      FDR 0.070 retention 1.2712 matched 50.0 false 4.0 between kept 1.0
+ amazon   fail          ['A0 retention', 'A1 retention']
+    A0 none             FDR 0.571 retention 1.0 matched 217.3 false 185.3 between kept 1.0
+    A0 seed             FDR 0.009 retention 0.4095 matched 89.0 false 1.0 between kept 0.0
+    A0 seed_own_cutoff  FDR 0.000 retention 0.3681 matched 80.0 false 0.0 between kept 0.0
+    A0 poisson          FDR 0.323 retention 0.7132 matched 155.0 false 44.0 between kept 0.95
+    A0 test             FDR 0.057 retention 0.6672 matched 145.0 false 4.0 between kept 0.46
+    A0 oslom_hint       FDR 0.004 retention 2.8344 matched 616.0 false 2.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 3.3359 matched 725.0 false 10.0 between kept 1.0
+    A1 none             FDR 0.570 retention 1.0 matched 183.7 false 147.7 between kept 1.0
+    A1 seed             FDR 0.000 retention 0.4465 matched 82.0 false 0.0 between kept 0.004
+    A1 seed_own_cutoff  FDR 0.000 retention 0.4229 matched 77.7 false 0.0 between kept 0.0
+    A1 poisson          FDR 0.606 retention 0.6479 matched 119.0 false 126.0 between kept 0.991
+    A1 test             FDR 0.230 retention 0.5989 matched 110.0 false 15.0 between kept 0.441
+    A1 oslom_hint       FDR 0.259 retention 2.6243 matched 482.0 false 129.0 between kept 1.0
+    A1 oslom_alone      FDR 0.357 retention 3.6642 matched 673.0 false 305.0 between kept 1.0
+ dblp     fail          ['A0 retention', 'A1 retention']
+    A0 none             FDR 0.615 retention 1.0 matched 116.3 false 168.7 between kept 1.0
+    A0 seed             FDR 0.000 retention 0.3152 matched 36.7 false 0.0 between kept 0.111
+    A0 seed_own_cutoff  FDR 0.000 retention 0.2865 matched 33.3 false 0.0 between kept 0.139
+    A0 poisson          FDR 0.501 retention 0.404 matched 47.0 false 54.0 between kept 1.0
+    A0 test             FDR 0.193 retention 0.3524 matched 41.0 false 9.0 between kept 0.709
+    A0 oslom_hint       FDR 0.014 retention 7.0745 matched 823.0 false 10.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 7.8825 matched 917.0 false 14.0 between kept 1.0
+    A1 none             FDR 0.636 retention 1.0 matched 104.7 false 173.0 between kept 1.0
+    A1 seed             FDR 0.000 retention 0.3025 matched 31.7 false 0.0 between kept 0.083
+    A1 seed_own_cutoff  FDR 0.000 retention 0.2707 matched 28.3 false 0.0 between kept 0.088
+    A1 poisson          FDR 0.769 retention 0.3535 matched 37.0 false 135.0 between kept 0.988
+    A1 test             FDR 0.493 retention 0.3439 matched 36.0 false 33.0 between kept 0.664
+    A1 oslom_hint       FDR 0.177 retention 6.8217 matched 714.0 false 132.0 between kept 1.0
+    A1 oslom_alone      FDR 0.284 retention 8.4841 matched 888.0 false 305.0 between kept 1.0
+  B fb_348 {'difference': -0.0637, 'pairs': 79, 'kept': 306, 'reported': 366} C {'share_with_any': 1.0, 'mean_kept': 2.87, 'own_cutoff': 0.865}
+  B fb_414 {'difference': 0.0455, 'pairs': 34, 'kept': 171, 'reported': 194} C {'share_with_any': 1.0, 'mean_kept': 7.2, 'own_cutoff': 0.939}
+  B fb_686 {'difference': 0.1576, 'pairs': 24, 'kept': 218, 'reported': 233} C {'share_with_any': 1.0, 'mean_kept': 8.47, 'own_cutoff': 0.945}
+  B fb_698 {'difference': 0.339, 'pairs': 23, 'kept': 158, 'reported': 169} C {'share_with_any': 1.0, 'mean_kept': 16.27, 'own_cutoff': 1.0}
+  B fb_1684 {'difference': 0.3609, 'pairs': 141, 'kept': 368, 'reported': 434} C {'share_with_any': 0.533, 'mean_kept': 0.53, 'own_cutoff': 0.758}
+  B fb_1912 {'difference': 0.283, 'pairs': 55, 'kept': 304, 'reported': 348} C {'share_with_any': 1.0, 'mean_kept': 1.93, 'own_cutoff': 0.942}
+  B amazon {'difference': 0.2582, 'pairs': 664, 'kept': 751, 'reported': 1385} C {'share_with_any': 0.5, 'mean_kept': 0.7, 'own_cutoff': 0.723}
+  B dblp {'difference': 0.0642, 'pairs': 743, 'kept': 779, 'reported': 1358} C {'share_with_any': 0.3, 'mean_kept': 0.63, 'own_cutoff': 0.704}
+
+ucode: not supported
+ fb_348   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.495 retention 1.0 matched 17.7 false 67.7 between kept 1.0
+    A0 seed             FDR 0.498 retention 0.9623 matched 17.0 false 65.3 between kept 0.925
+    A0 seed_own_cutoff  FDR 0.521 retention 0.9245 matched 16.3 false 65.3 between kept 0.898
+    A0 poisson          FDR 0.472 retention 0.9623 matched 17.0 false 67.0 between kept 0.944
+    A0 test             FDR 0.433 retention 0.283 matched 5.0 false 4.0 between kept 0.097
+    A0 oslom_hint       FDR 0.154 retention 1.6415 matched 29.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.119 retention 1.5849 matched 28.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.496 retention 1.0 matched 17.0 false 68.7 between kept 1.0
+    A1 seed             FDR 0.503 retention 0.9608 matched 16.3 false 67.3 between kept 0.935
+    A1 seed_own_cutoff  FDR 0.522 retention 0.902 matched 15.3 false 66.7 between kept 0.916
+    A1 poisson          FDR 0.470 retention 1.2941 matched 22.0 false 70.0 between kept 0.944
+    A1 test             FDR 0.447 retention 0.5294 matched 9.0 false 6.0 between kept 0.07
+    A1 oslom_hint       FDR 0.171 retention 1.4706 matched 25.0 false 5.0 between kept 1.0
+    A1 oslom_alone      FDR 0.162 retention 1.5294 matched 26.0 false 5.0 between kept 1.0
+ fb_414   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.285 retention 1.0 matched 15.0 false 25.7 between kept 0.0
+    A0 seed             FDR 0.283 retention 1.0 matched 15.0 false 25.3 between kept 0.0
+    A0 seed_own_cutoff  FDR 0.283 retention 1.0 matched 15.0 false 25.3 between kept 0.0
+    A0 poisson          FDR 0.281 retention 1.0 matched 15.0 false 25.0 between kept 0.0
+    A0 test             FDR 0.367 retention 0.6667 matched 10.0 false 5.0 between kept 0.0
+    A0 oslom_hint       FDR 0.210 retention 1.2667 matched 19.0 false 5.0 between kept 0.0
+    A0 oslom_alone      FDR 0.210 retention 1.2667 matched 19.0 false 5.0 between kept 0.0
+    A1 none             FDR 0.294 retention 1.0 matched 15.0 false 26.3 between kept 1.0
+    A1 seed             FDR 0.286 retention 1.0 matched 15.0 false 25.3 between kept 0.0
+    A1 seed_own_cutoff  FDR 0.286 retention 1.0 matched 15.0 false 25.3 between kept 0.0
+    A1 poisson          FDR 0.293 retention 1.0 matched 15.0 false 27.0 between kept 0.0
+    A1 test             FDR 0.173 retention 0.7333 matched 11.0 false 3.0 between kept 0.0
+    A1 oslom_hint       FDR 0.200 retention 1.3333 matched 20.0 false 5.0 between kept 0.0
+    A1 oslom_alone      FDR 0.200 retention 1.3333 matched 20.0 false 5.0 between kept 0.0
+ fb_686   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.370 retention 1.0 matched 38.7 false 27.3 between kept 1.0
+    A0 seed             FDR 0.377 retention 0.9741 matched 37.7 false 27.0 between kept 0.654
+    A0 seed_own_cutoff  FDR 0.399 retention 0.9483 matched 36.7 false 26.7 between kept 0.538
+    A0 poisson          FDR 0.392 retention 0.8793 matched 34.0 false 27.0 between kept 0.833
+    A0 test             FDR 0.307 retention 0.6983 matched 27.0 false 5.0 between kept 0.167
+    A0 oslom_hint       FDR 0.171 retention 0.8276 matched 32.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.157 retention 0.8276 matched 32.0 false 5.0 between kept 1.0
+    A1 none             FDR 0.369 retention 1.0 matched 37.0 false 27.7 between kept 1.0
+    A1 seed             FDR 0.381 retention 0.964 matched 35.7 false 27.3 between kept 0.389
+    A1 seed_own_cutoff  FDR 0.396 retention 0.955 matched 35.3 false 27.3 between kept 0.278
+    A1 poisson          FDR 0.396 retention 0.8649 matched 32.0 false 27.0 between kept 1.0
+    A1 test             FDR 0.197 retention 0.8108 matched 30.0 false 5.0 between kept 0.286
+    A1 oslom_hint       FDR 0.179 retention 0.9189 matched 34.0 false 5.0 between kept 1.0
+    A1 oslom_alone      FDR 0.167 retention 0.8108 matched 30.0 false 5.0 between kept 1.0
+ fb_698   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.309 retention 1.0 matched 33.0 false 29.0 between kept 1.0
+    A0 seed             FDR 0.300 retention 0.9596 matched 31.7 false 27.3 between kept 0.0
+    A0 seed_own_cutoff  FDR 0.016 retention 0.5152 matched 17.0 false 1.0 between kept 0.0
+    A0 poisson          FDR 0.135 retention 0.9091 matched 30.0 false 10.0 between kept 0.0
+    A0 test             FDR 0.000 retention 0.5152 matched 17.0 false 0.0 between kept 0.0
+    A0 oslom_hint       FDR 0.171 retention 1.0909 matched 36.0 false 5.0 between kept 0.0
+    A0 oslom_alone      FDR 0.090 retention 1.0 matched 33.0 false 3.0 between kept 1.0
+    A1 none             FDR 0.313 retention 1.0 matched 32.3 false 30.0 between kept 1.0
+    A1 seed             FDR 0.304 retention 0.9485 matched 30.7 false 28.0 between kept 0.25
+    A1 seed_own_cutoff  FDR 0.052 retention 0.5155 matched 16.7 false 3.7 between kept 0.0
+    A1 poisson          FDR 0.183 retention 0.9588 matched 31.0 false 13.0 between kept 0.0
+    A1 test             FDR 0.000 retention 0.2474 matched 8.0 false 0.0 between kept 0.0
+    A1 oslom_hint       FDR 0.100 retention 1.1134 matched 36.0 false 3.0 between kept 1.0
+    A1 oslom_alone      FDR 0.129 retention 1.2062 matched 39.0 false 4.0 between kept 1.0
+ fb_1684  fail          ['A0 error', 'A1 error', 'A0 retention']
+    A0 none             FDR 0.324 retention 1.0 matched 26.0 false 64.3 between kept 1.0
+    A0 seed             FDR 0.336 retention 0.7949 matched 20.7 false 63.3 between kept 0.892
+    A0 seed_own_cutoff  FDR 0.326 retention 0.9231 matched 24.0 false 63.3 between kept 0.919
+    A0 poisson          FDR 0.336 retention 0.9231 matched 24.0 false 64.0 between kept 0.932
+    A0 test             FDR 0.184 retention 0.7692 matched 20.0 false 5.0 between kept 0.364
+    A0 oslom_hint       FDR 0.032 retention 1.8077 matched 47.0 false 2.0 between kept 1.0
+    A0 oslom_alone      FDR 0.000 retention 1.8077 matched 47.0 false 0.0 between kept 1.0
+    A1 none             FDR 0.334 retention 1.0 matched 24.3 false 65.7 between kept 1.0
+    A1 seed             FDR 0.342 retention 0.8767 matched 21.3 false 65.3 between kept 0.823
+    A1 seed_own_cutoff  FDR 0.337 retention 0.9315 matched 22.7 false 65.7 between kept 0.858
+    A1 poisson          FDR 0.319 retention 1.0274 matched 25.0 false 64.0 between kept 1.0
+    A1 test             FDR 0.143 retention 0.9041 matched 22.0 false 5.0 between kept 0.412
+    A1 oslom_hint       FDR 0.058 retention 1.9315 matched 47.0 false 3.0 between kept 1.0
+    A1 oslom_alone      FDR 0.092 retention 1.9315 matched 47.0 false 5.0 between kept 1.0
+ fb_1912  fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.264 retention 1.0 matched 24.7 false 62.0 between kept 1.0
+    A0 seed             FDR 0.267 retention 0.8919 matched 22.0 false 61.7 between kept 0.0
+    A0 seed_own_cutoff  FDR 0.264 retention 0.9595 matched 23.7 false 61.7 between kept 0.0
+    A0 poisson          FDR 0.270 retention 0.973 matched 24.0 false 62.0 between kept 0.0
+    A0 test             FDR 0.120 retention 0.9324 matched 23.0 false 5.0 between kept 0.0
+    A0 oslom_hint       FDR 0.066 retention 2.1892 matched 54.0 false 4.0 between kept 1.0
+    A0 oslom_alone      FDR 0.073 retention 1.9865 matched 49.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.275 retention 1.0 matched 24.7 false 63.3 between kept 1.0
+    A1 seed             FDR 0.280 retention 0.8378 matched 20.7 false 63.0 between kept 0.0
+    A1 seed_own_cutoff  FDR 0.275 retention 0.9459 matched 23.3 false 63.0 between kept 1.0
+    A1 poisson          FDR 0.264 retention 0.9324 matched 23.0 false 61.0 between kept 1.0
+    A1 test             FDR 0.140 retention 0.8919 matched 22.0 false 6.0 between kept 0.0
+    A1 oslom_hint       FDR 0.086 retention 2.1486 matched 53.0 false 5.0 between kept 1.0
+    A1 oslom_alone      FDR 0.070 retention 2.027 matched 50.0 false 4.0 between kept 1.0
+ amazon   fail          ['A1 retention']
+    A0 none             FDR 0.560 retention 1.0 matched 142.7 false 155.0 between kept 1.0
+    A0 seed             FDR 0.004 retention 0.8388 matched 119.7 false 0.3 between kept 0.043
+    A0 seed_own_cutoff  FDR 0.003 retention 0.7734 matched 110.3 false 0.3 between kept 0.044
+    A0 poisson          FDR 0.286 retention 0.9673 matched 138.0 false 47.0 between kept 0.937
+    A0 test             FDR 0.161 retention 0.8271 matched 118.0 false 14.0 between kept 0.747
+    A0 oslom_hint       FDR 0.016 retention 4.0093 matched 572.0 false 7.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 5.0818 matched 725.0 false 10.0 between kept 1.0
+    A1 none             FDR 0.545 retention 1.0 matched 143.0 false 137.3 between kept 1.0
+    A1 seed             FDR 0.034 retention 0.7622 matched 109.0 false 3.0 between kept 0.049
+    A1 seed_own_cutoff  FDR 0.021 retention 0.711 matched 101.7 false 1.7 between kept 0.041
+    A1 poisson          FDR 0.525 retention 1.007 matched 144.0 false 122.0 between kept 0.988
+    A1 test             FDR 0.485 retention 0.7972 matched 114.0 false 69.0 between kept 0.888
+    A1 oslom_hint       FDR 0.269 retention 3.0909 matched 442.0 false 123.0 between kept 1.0
+    A1 oslom_alone      FDR 0.357 retention 4.7063 matched 673.0 false 305.0 between kept 1.0
+ dblp     fail          ['A1 error', 'A0 retention', 'A1 retention']
+    A0 none             FDR 0.803 retention 1.0 matched 25.7 false 148.3 between kept 1.0
+    A0 seed             FDR 0.033 retention 0.6883 matched 17.7 false 1.7 between kept 0.27
+    A0 seed_own_cutoff  FDR 0.043 retention 0.6234 matched 16.0 false 1.0 between kept 0.244
+    A0 poisson          FDR 0.776 retention 0.8571 matched 22.0 false 101.0 between kept 0.997
+    A0 test             FDR 0.485 retention 0.7013 matched 18.0 false 18.0 between kept 0.822
+    A0 oslom_hint       FDR 0.029 retention 29.6883 matched 762.0 false 19.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 35.7273 matched 917.0 false 14.0 between kept 1.0
+    A1 none             FDR 0.799 retention 1.0 matched 29.0 false 157.3 between kept 1.0
+    A1 seed             FDR 0.200 retention 0.6782 matched 19.7 false 3.3 between kept 0.221
+    A1 seed_own_cutoff  FDR 0.117 retention 0.6322 matched 18.3 false 1.7 between kept 0.185
+    A1 poisson          FDR 0.805 retention 0.8966 matched 26.0 false 150.0 between kept 1.0
+    A1 test             FDR 0.804 retention 0.6897 matched 20.0 false 83.0 between kept 0.899
+    A1 oslom_hint       FDR 0.158 retention 20.5517 matched 596.0 false 96.0 between kept 1.0
+    A1 oslom_alone      FDR 0.284 retention 30.6207 matched 888.0 false 305.0 between kept 1.0
+  B fb_348 {'difference': 0.2388, 'pairs': 116, 'kept': 640, 'reported': 681} C {'share_with_any': 1.0, 'mean_kept': 5.73, 'own_cutoff': 0.802}
+  B fb_414 {'difference': 0.383, 'pairs': 5, 'kept': 225, 'reported': 233} C {'share_with_any': 0.933, 'mean_kept': 2.8, 'own_cutoff': 0.783}
+  B fb_686 {'difference': 0.2758, 'pairs': 17, 'kept': 245, 'reported': 261} C {'share_with_any': 0.933, 'mean_kept': 3.27, 'own_cutoff': 0.814}
+  B fb_698 {'difference': 0.2066, 'pairs': 7, 'kept': 279, 'reported': 284} C {'share_with_any': 1.0, 'mean_kept': 12.87, 'own_cutoff': 0.976}
+  B fb_1684 {'difference': 0.2726, 'pairs': 90, 'kept': 668, 'reported': 723} C {'share_with_any': 0.0, 'mean_kept': 0.0, 'own_cutoff': 0.585}
+  B fb_1912 {'difference': 0.356, 'pairs': 18, 'kept': 650, 'reported': 667} C {'share_with_any': 0.0, 'mean_kept': 0.0, 'own_cutoff': 0.434}
+  B amazon {'difference': 0.3191, 'pairs': 747, 'kept': 782, 'reported': 1500} C {'share_with_any': 0.467, 'mean_kept': 0.73, 'own_cutoff': 0.731}
+  B dblp {'difference': 0.0965, 'pairs': 823, 'kept': 859, 'reported': 1500} C {'share_with_any': 0.633, 'mean_kept': 0.77, 'own_cutoff': 0.733}
+
+dsfocd: not supported
+ fb_348   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.332 retention 1.0 matched 33.3 false 22.3 between kept 1.0
+    A0 seed             FDR 0.289 retention 0.93 matched 31.0 false 16.7 between kept 0.803
+    A0 seed_own_cutoff  FDR 0.168 retention 0.67 matched 22.3 false 8.3 between kept 0.453
+    A0 poisson          FDR 0.308 retention 0.9 matched 30.0 false 17.0 between kept 0.649
+    A0 test             FDR 0.158 retention 0.78 matched 26.0 false 5.0 between kept 0.486
+    A0 oslom_hint       FDR 0.067 retention 0.72 matched 24.0 false 1.0 between kept 1.0
+    A0 oslom_alone      FDR 0.119 retention 0.84 matched 28.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.304 retention 1.0 matched 33.3 false 20.0 between kept 1.0
+    A1 seed             FDR 0.306 retention 0.92 matched 30.7 false 17.3 between kept 0.779
+    A1 seed_own_cutoff  FDR 0.197 retention 0.61 matched 20.3 false 10.0 between kept 0.504
+    A1 poisson          FDR 0.301 retention 0.96 matched 32.0 false 19.0 between kept 0.613
+    A1 test             FDR 0.201 retention 0.93 matched 31.0 false 9.0 between kept 0.452
+    A1 oslom_hint       FDR 0.153 retention 0.69 matched 23.0 false 4.0 between kept 1.0
+    A1 oslom_alone      FDR 0.162 retention 0.78 matched 26.0 false 5.0 between kept 1.0
+ fb_414   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.392 retention 1.0 matched 24.7 false 20.7 between kept 1.0
+    A0 seed             FDR 0.290 retention 1.0 matched 24.7 false 12.7 between kept 0.739
+    A0 seed_own_cutoff  FDR 0.133 retention 0.7838 matched 19.3 false 4.7 between kept 0.435
+    A0 poisson          FDR 0.357 retention 0.7703 matched 19.0 false 14.0 between kept 0.615
+    A0 test             FDR 0.040 retention 0.7297 matched 18.0 false 1.0 between kept 0.231
+    A0 oslom_hint       FDR 0.230 retention 0.6892 matched 17.0 false 5.0 between kept 0.0
+    A0 oslom_alone      FDR 0.210 retention 0.7703 matched 19.0 false 5.0 between kept 0.0
+    A1 none             FDR 0.442 retention 1.0 matched 25.0 false 25.7 between kept 1.0
+    A1 seed             FDR 0.300 retention 1.0 matched 25.0 false 14.0 between kept 0.437
+    A1 seed_own_cutoff  FDR 0.144 retention 0.7867 matched 19.7 false 5.3 between kept 0.094
+    A1 poisson          FDR 0.361 retention 0.8 matched 20.0 false 17.0 between kept 0.7
+    A1 test             FDR 0.123 retention 0.8 matched 20.0 false 4.0 between kept 0.4
+    A1 oslom_hint       FDR 0.200 retention 0.8 matched 20.0 false 5.0 between kept 0.0
+    A1 oslom_alone      FDR 0.200 retention 0.8 matched 20.0 false 5.0 between kept 0.0
+ fb_686   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.424 retention 1.0 matched 34.7 false 26.0 between kept 1.0
+    A0 seed             FDR 0.290 retention 0.9519 matched 33.0 false 14.0 between kept 0.597
+    A0 seed_own_cutoff  FDR 0.151 retention 0.8077 matched 28.0 false 5.0 between kept 0.264
+    A0 poisson          FDR 0.327 retention 0.9519 matched 33.0 false 15.0 between kept 0.333
+    A0 test             FDR 0.226 retention 0.9519 matched 33.0 false 8.0 between kept 0.25
+    A0 oslom_hint       FDR 0.167 retention 0.9231 matched 32.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.157 retention 0.9231 matched 32.0 false 5.0 between kept 1.0
+    A1 none             FDR 0.409 retention 1.0 matched 34.7 false 25.0 between kept 1.0
+    A1 seed             FDR 0.301 retention 0.9808 matched 34.0 false 15.0 between kept 0.471
+    A1 seed_own_cutoff  FDR 0.074 retention 0.7596 matched 26.3 false 2.7 between kept 0.294
+    A1 poisson          FDR 0.378 retention 0.8942 matched 31.0 false 18.0 between kept 0.414
+    A1 test             FDR 0.312 retention 0.7788 matched 27.0 false 10.0 between kept 0.207
+    A1 oslom_hint       FDR 0.164 retention 0.9808 matched 34.0 false 5.0 between kept 1.0
+    A1 oslom_alone      FDR 0.167 retention 0.8654 matched 30.0 false 5.0 between kept 1.0
+ fb_698   fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.564 retention 1.0 matched 39.7 false 39.0 between kept 1.0
+    A0 seed             FDR 0.427 retention 1.0 matched 39.7 false 22.3 between kept 0.71
+    A0 seed_own_cutoff  FDR 0.000 retention 0.4118 matched 16.3 false 0.0 between kept 0.0
+    A0 poisson          FDR 0.033 retention 0.7563 matched 30.0 false 1.0 between kept 0.091
+    A0 test             FDR 0.040 retention 0.7563 matched 30.0 false 1.0 between kept 0.091
+    A0 oslom_hint       FDR 0.029 retention 0.8067 matched 32.0 false 1.0 between kept 1.0
+    A0 oslom_alone      FDR 0.090 retention 0.8319 matched 33.0 false 3.0 between kept 1.0
+    A1 none             FDR 0.591 retention 1.0 matched 40.0 false 44.0 between kept 1.0
+    A1 seed             FDR 0.530 retention 1.0 matched 40.0 false 34.3 between kept 0.917
+    A1 seed_own_cutoff  FDR 0.061 retention 0.4167 matched 16.7 false 1.3 between kept 0.083
+    A1 poisson          FDR 0.040 retention 0.7 matched 28.0 false 1.0 between kept 0.0
+    A1 test             FDR 0.080 retention 0.75 matched 30.0 false 2.0 between kept 0.083
+    A1 oslom_hint       FDR 0.000 retention 0.675 matched 27.0 false 0.0 between kept 1.0
+    A1 oslom_alone      FDR 0.129 retention 0.975 matched 39.0 false 4.0 between kept 1.0
+ fb_1684  fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.219 retention 1.0 matched 55.3 false 21.7 between kept 1.0
+    A0 seed             FDR 0.188 retention 0.9157 matched 50.7 false 16.0 between kept 0.643
+    A0 seed_own_cutoff  FDR 0.183 retention 0.9398 matched 52.0 false 16.0 between kept 0.7
+    A0 poisson          FDR 0.231 retention 0.9759 matched 54.0 false 21.0 between kept 0.931
+    A0 test             FDR 0.078 retention 0.9217 matched 51.0 false 5.0 between kept 0.621
+    A0 oslom_hint       FDR 0.000 retention 0.8133 matched 45.0 false 0.0 between kept 1.0
+    A0 oslom_alone      FDR 0.000 retention 0.8494 matched 47.0 false 0.0 between kept 1.0
+    A1 none             FDR 0.212 retention 1.0 matched 54.7 false 21.0 between kept 1.0
+    A1 seed             FDR 0.216 retention 0.9085 matched 49.7 false 19.0 between kept 0.519
+    A1 seed_own_cutoff  FDR 0.222 retention 0.8963 matched 49.0 false 19.0 between kept 0.544
+    A1 poisson          FDR 0.224 retention 0.9878 matched 54.0 false 21.0 between kept 1.0
+    A1 test             FDR 0.098 retention 0.9695 matched 53.0 false 7.0 between kept 0.682
+    A1 oslom_hint       FDR 0.035 retention 0.7866 matched 43.0 false 2.0 between kept 1.0
+    A1 oslom_alone      FDR 0.092 retention 0.8598 matched 47.0 false 5.0 between kept 1.0
+ fb_1912  fail          ['A0 error', 'A1 error']
+    A0 none             FDR 0.223 retention 1.0 matched 38.3 false 16.7 between kept 1.0
+    A0 seed             FDR 0.187 retention 0.9043 matched 34.7 false 12.0 between kept 0.614
+    A0 seed_own_cutoff  FDR 0.210 retention 0.9913 matched 38.0 false 15.3 between kept 0.914
+    A0 poisson          FDR 0.260 retention 0.9652 matched 37.0 false 18.0 between kept 0.909
+    A0 test             FDR 0.108 retention 0.913 matched 35.0 false 5.0 between kept 0.455
+    A0 oslom_hint       FDR 0.094 retention 1.2 matched 46.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.073 retention 1.2783 matched 49.0 false 4.0 between kept 1.0
+    A1 none             FDR 0.234 retention 1.0 matched 39.7 false 18.0 between kept 1.0
+    A1 seed             FDR 0.231 retention 0.9244 matched 36.7 false 15.7 between kept 0.579
+    A1 seed_own_cutoff  FDR 0.224 retention 0.9916 matched 39.3 false 16.7 between kept 0.912
+    A1 poisson          FDR 0.233 retention 0.9832 matched 39.0 false 17.0 between kept 0.947
+    A1 test             FDR 0.115 retention 0.8571 matched 34.0 false 5.0 between kept 0.632
+    A1 oslom_hint       FDR 0.135 retention 1.2857 matched 51.0 false 8.0 between kept 1.0
+    A1 oslom_alone      FDR 0.070 retention 1.2605 matched 50.0 false 4.0 between kept 1.0
+ amazon   fail          ['A0 retention', 'A1 retention']
+    A0 none             FDR 0.508 retention 1.0 matched 243.3 false 155.0 between kept 1.0
+    A0 seed             FDR 0.017 retention 0.4164 matched 101.3 false 0.3 between kept 0.018
+    A0 seed_own_cutoff  FDR 0.000 retention 0.4288 matched 104.3 false 0.0 between kept 0.016
+    A0 poisson          FDR 0.106 retention 0.8795 matched 214.0 false 15.0 between kept 0.824
+    A0 test             FDR 0.071 retention 0.8384 matched 204.0 false 6.0 between kept 0.71
+    A0 oslom_hint       FDR 0.008 retention 2.8479 matched 693.0 false 5.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 2.9795 matched 725.0 false 10.0 between kept 1.0
+    A1 none             FDR 0.472 retention 1.0 matched 228.0 false 126.0 between kept 1.0
+    A1 seed             FDR 0.000 retention 0.4152 matched 94.7 false 0.0 between kept 0.003
+    A1 seed_own_cutoff  FDR 0.000 retention 0.4225 matched 96.3 false 0.0 between kept 0.008
+    A1 poisson          FDR 0.421 retention 0.943 matched 215.0 false 98.0 between kept 0.931
+    A1 test             FDR 0.386 retention 0.8772 matched 200.0 false 73.0 between kept 0.792
+    A1 oslom_hint       FDR 0.270 retention 2.5 matched 570.0 false 166.0 between kept 1.0
+    A1 oslom_alone      FDR 0.357 retention 2.9518 matched 673.0 false 305.0 between kept 1.0
+ dblp     fail          ['A0 retention', 'A1 retention']
+    A0 none             FDR 0.536 retention 1.0 matched 137.3 false 143.7 between kept 1.0
+    A0 seed             FDR 0.000 retention 0.2306 matched 31.7 false 0.0 between kept 0.105
+    A0 seed_own_cutoff  FDR 0.033 retention 0.2937 matched 40.3 false 1.3 between kept 0.16
+    A0 poisson          FDR 0.307 retention 0.5534 matched 76.0 false 33.0 between kept 0.967
+    A0 test             FDR 0.145 retention 0.4951 matched 68.0 false 10.0 between kept 0.866
+    A0 oslom_hint       FDR 0.011 retention 5.7233 matched 786.0 false 8.0 between kept 1.0
+    A0 oslom_alone      FDR 0.017 retention 6.6772 matched 917.0 false 14.0 between kept 1.0
+    A1 none             FDR 0.556 retention 1.0 matched 124.0 false 141.3 between kept 1.0
+    A1 seed             FDR 0.000 retention 0.2204 matched 27.3 false 0.0 between kept 0.041
+    A1 seed_own_cutoff  FDR 0.022 retention 0.2392 matched 29.7 false 0.7 between kept 0.099
+    A1 poisson          FDR 0.564 retention 0.7903 matched 98.0 false 120.0 between kept 0.992
+    A1 test             FDR 0.514 retention 0.75 matched 93.0 false 85.0 between kept 0.911
+    A1 oslom_hint       FDR 0.195 retention 5.7339 matched 711.0 false 146.0 between kept 1.0
+    A1 oslom_alone      FDR 0.284 retention 7.1613 matched 888.0 false 305.0 between kept 1.0
+  B fb_348 {'difference': 0.0274, 'pairs': 93, 'kept': 328, 'reported': 374} C {'share_with_any': 0.8, 'mean_kept': 2.8, 'own_cutoff': 0.847}
+  B fb_414 {'difference': -0.035, 'pairs': 7, 'kept': 144, 'reported': 162} C {'share_with_any': 1.0, 'mean_kept': 4.2, 'own_cutoff': 0.884}
+  B fb_686 {'difference': 0.3048, 'pairs': 24, 'kept': 194, 'reported': 217} C {'share_with_any': 1.0, 'mean_kept': 4.67, 'own_cutoff': 0.879}
+  B fb_698 {'difference': 0.5834, 'pairs': 2, 'kept': 149, 'reported': 151} C {'share_with_any': 1.0, 'mean_kept': 12.73, 'own_cutoff': 0.978}
+  B fb_1684 {'difference': 0.1327, 'pairs': 136, 'kept': 413, 'reported': 485} C {'share_with_any': 0.267, 'mean_kept': 0.27, 'own_cutoff': 0.67}
+  B fb_1912 {'difference': 0.0692, 'pairs': 65, 'kept': 349, 'reported': 397} C {'share_with_any': 0.0, 'mean_kept': 0.0, 'own_cutoff': 0.273}
+  B amazon {'difference': 0.2637, 'pairs': 562, 'kept': 605, 'reported': 1381} C {'share_with_any': 0.4, 'mean_kept': 0.6, 'own_cutoff': 0.709}
+  B dblp {'difference': 0.0834, 'pairs': 680, 'kept': 698, 'reported': 1392} C {'share_with_any': 0.167, 'mean_kept': 0.27, 'own_cutoff': 0.664}

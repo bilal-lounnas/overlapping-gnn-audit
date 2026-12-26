@@ -1,0 +1,6 @@
+{"detector": "ucode", "graph": "fb_1684", "seed": 900, "K": 17, "onmi": 0.36668113277464937, "communities": 11, "epochs": null, "seconds": 13.1}
+{"detector": "ucode", "graph": "fb_1912", "seed": 900, "K": 46, "onmi": 0.31483529684963185, "communities": 34, "epochs": null, "seconds": 25.0}
+{"detector": "dsfocd", "graph": "fb_1684", "seed": 900, "K": 17, "onmi": 0.36794450300437315, "communities": 16, "epochs": 500, "seconds": 21.6}
+{"detector": "dynaresgcn", "graph": "fb_1684", "seed": 900, "K": 17, "onmi": 0.4406728028290871, "communities": 17, "epochs": 500, "seconds": 45.3}
+{"detector": "dsfocd", "graph": "fb_1912", "seed": 900, "K": 46, "onmi": 0.3992468696895576, "communities": 26, "epochs": 500, "seconds": 46.6}
+{"detector": "dynaresgcn", "graph": "fb_1912", "seed": 900, "K": 46, "onmi": 0.38010387444975957, "communities": 23, "epochs": 500, "seconds": 77.7}

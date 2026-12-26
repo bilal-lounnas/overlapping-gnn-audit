@@ -1,0 +1,28 @@
+{
+ "frozen": "2026-12-21",
+ "code_version": "697985925a0415e8",
+ "config_hash": "65b1dcf467ca24f9",
+ "sha256": {
+  "docs/15_stage3_protocol.md": "f1641be786365973a53e4b497a7e74d3fd9d82aa2313d76fdf6599694ebe46c5",
+  "configs/stage3.json": "65b1dcf467ca24f99005dc5f8885e37ea17c76e8d4d71f1f7b063a6d5668ea33",
+  "experiments/stage3/warning_signs.py": "f1853003d44b09518d4d5c5f881120e9e4ff5ae875dac484efb3b0cfa80d892e",
+  "experiments/stage3/analyse_warning_signs.py": "7374e5452bae3b681358b50c1a1fd21a07f29dd52b54ef064bf2df875a0645a0",
+  "experiments/stage2/analyse_null_graphs.py": "3b6ad658ffd12ca478d7d4b9a716bdfa5fa3d7ef1708e01fc553de1041e0495d",
+  "experiments/triangle_gate.py": "2a13830e7504c06682a3cdc5a90f1afff626260254e8ecce70ed61e784b0116e",
+  "evaluation/signals.py": "fb144d5bf059b0d3bd34f476972ed2081d027c92e8a12ef613283fbb2d69460b",
+  "evaluation/metrics.py": "7a0de4de57b96b49f39e41c6039a7f9a79df06ec49e6bae8b9240d275c89384e",
+  "models/detectors.py": "852c984cb8d09e2222a3ebd46567324dad603d896c27a1e3ef42ca8903eb716b",
+  "models/nocd_adapter.py": "704d92bb5f36944cbc1ce4c1b8e7be73b167247a8a288104bc2fe487c62ada42",
+  "data/generators.py": "323b1e03f7da8414f98ce212786f78d75626d503ec4a7e1315e3ebbca097f690",
+  "tests/test_stage3.py": "aea9646cc26fcbd0701aa298cdfbed54f509b284a1007f65968e37156729ad51",
+  "third_party/oslom_build/oslom_undir.exe": "eb9c5e2900ce847aa03890d29e652b198f4bbcec7fb058eba8ff7095016fdb54",
+  "algorithms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "algorithms/identifiability.py": "b1b899d50a3a8cbfdc55a897a501c956bf51502746bfcec4dbe0383bb5f3abb4",
+  "algorithms/multiple_testing.py": "a088b819a89e77ca511da9ae786aa532eb249318eb299f75e448bfc16d24fa50",
+  "algorithms/splitting.py": "efe3d5469ad600f5d700249c55a7963b8be0a0321f77dda5b51ad5040da8d211",
+  "algorithms/swap_test.py": "4cd14062cba45a64892bc4a9f44f02151bceea42036c3e446ee8b41890062c30",
+  "algorithms/swap_test_fast.py": "21253b0aa6731fca1650ac7c508b16e000a505e10074e8b23a06ee7edbb1f54f",
+  "algorithms/triangle_test.py": "4248deb123a8fbbc37a3105a47c7e6609939e7d9370461c45d44ac974ae0a46b",
+  "algorithms/triangle_test_node.py": "68295b150e7de5842537b7f5553edff1965b194823d55d95d3b4d907d75e13b6"
+ }
+}

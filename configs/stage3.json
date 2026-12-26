@@ -1,0 +1,4 @@
+{"version": 1, "protocol": "docs/15_stage3_protocol.md", "master_seed": 20261227, "alpha": 0.05, "eps": 0.2, "tau": 0.1, "L_mult": 4, "min_size": 3, "K": 20, "N": 1000, "deg": 10,
+ "workers": 5, "seeds": 3, "copies": 9, "communities": 10, "overlap_nodes": 300, "effects": [1.0, 1.5, 2.0, 3.0], "margin": 0.05, "bootstrap": 10000,
+ "mixes": {"M1": {"id": 1, "reps": 100, "closure": 0}, "M2": {"id": 2, "reps": 50, "closure": 0.25}},
+ "detectors": {"nocd": {"max_epochs": 5000, "check": 50}, "ucode": {}, "dsfocd": {}, "leiden": {}, "oslom": {}}}

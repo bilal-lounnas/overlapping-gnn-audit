@@ -1,0 +1,22 @@
+10 cut 0.3 {'true': '0.037+-0.058', 'wtrue': '0.028+-0.044', 'est': '0.362+-0.053', 'plain': '0.260+-0.071', 'ucb': '0.522+-0.053'} ucb covers 1.0 est>=true 1.0
+10 cut 0.5 {'true': '0.046+-0.061', 'wtrue': '0.036+-0.051', 'est': '0.369+-0.049', 'plain': '0.228+-0.069', 'ucb': '0.508+-0.045'} ucb covers 1.0 est>=true 1.0
+10 cut 0.7 {'true': '0.066+-0.060', 'wtrue': '0.048+-0.053', 'est': '0.375+-0.050', 'plain': '0.190+-0.076', 'ucb': '0.503+-0.046'} ucb covers 1.0 est>=true 1.0
+10 cut 0.9 {'true': '0.130+-0.056', 'wtrue': '0.099+-0.053', 'est': '0.406+-0.046', 'plain': '0.212+-0.073', 'ucb': '0.524+-0.042'} ucb covers 1.0 est>=true 1.0
+10 cut 1.0 {'true': '0.185+-0.053', 'wtrue': '0.149+-0.054', 'est': '0.445+-0.045', 'plain': '0.256+-0.065', 'ucb': '0.557+-0.042'} ucb covers 1.0 est>=true 1.0
+10 select est alpha 0.05 no cut in 10 of 10  FDP>alpha in 0
+10 select ucb alpha 0.05 no cut in 10 of 10  FDP>alpha in 0
+10 select est alpha 0.1 no cut in 10 of 10  FDP>alpha in 0
+10 select ucb alpha 0.1 no cut in 10 of 10  FDP>alpha in 0
+10 select est alpha 0.2 no cut in 10 of 10  FDP>alpha in 0
+10 select ucb alpha 0.2 no cut in 10 of 10  FDP>alpha in 0
+30 cut 0.3 {'true': '0.000+-0.002', 'wtrue': '0.000+-0.000', 'est': '0.136+-0.044', 'plain': '0.044+-0.055', 'ucb': '0.234+-0.041'} ucb covers 1.0 est>=true 1.0
+30 cut 0.5 {'true': '0.000+-0.001', 'wtrue': '0.001+-0.002', 'est': '0.161+-0.035', 'plain': '0.045+-0.047', 'ucb': '0.246+-0.032'} ucb covers 1.0 est>=true 1.0
+30 cut 0.7 {'true': '0.001+-0.004', 'wtrue': '0.001+-0.003', 'est': '0.178+-0.032', 'plain': '0.045+-0.043', 'ucb': '0.256+-0.030'} ucb covers 1.0 est>=true 1.0
+30 cut 0.9 {'true': '0.003+-0.008', 'wtrue': '0.002+-0.007', 'est': '0.200+-0.028', 'plain': '0.061+-0.036', 'ucb': '0.273+-0.026'} ucb covers 1.0 est>=true 1.0
+30 cut 1.0 {'true': '0.017+-0.018', 'wtrue': '0.018+-0.021', 'est': '0.222+-0.024', 'plain': '0.083+-0.029', 'ucb': '0.291+-0.023'} ucb covers 1.0 est>=true 1.0
+30 select est alpha 0.05 no cut in 10 of 10  FDP>alpha in 0
+30 select ucb alpha 0.05 no cut in 10 of 10  FDP>alpha in 0
+30 select est alpha 0.1 no cut in 6 of 10 {'cut': 0.325, 'fdp': 0.001, 'rec': 0.322, 'onmi': 0.238, 'onmi_refit': 0.239, 'fdp_refit': 0.0, 'onmi_all': 0.913, 'onmi_full': 0.943} FDP>alpha in 0
+30 select ucb alpha 0.1 no cut in 10 of 10  FDP>alpha in 0
+30 select est alpha 0.2 no cut in 0 of 10 {'cut': 0.78, 'fdp': 0.006, 'rec': 0.769, 'onmi': 0.687, 'onmi_refit': 0.69, 'fdp_refit': 0.005, 'onmi_all': 0.921, 'onmi_full': 0.934} FDP>alpha in 0
+30 select ucb alpha 0.2 no cut in 6 of 10 {'cut': 0.375, 'fdp': 0.001, 'rec': 0.372, 'onmi': 0.283, 'onmi_refit': 0.284, 'fdp_refit': 0.0, 'onmi_all': 0.913, 'onmi_full': 0.943} FDP>alpha in 0

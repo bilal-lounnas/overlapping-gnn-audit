@@ -1,0 +1,72 @@
+{
+ "nocd/mag_cs.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/mag_cs.npz",
+  "bytes": 15171751,
+  "sha256": "08a8794767be5440ec94b3341b4297455263cd39f8f34f86f3c94b973b4c9af4"
+ },
+ "nocd/mag_eng.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/mag_eng.npz",
+  "bytes": 6626980,
+  "sha256": "ef1f26af72dfc0ea1d9f4287f47c305196c71b7f8fef74c29da48e844779caf9"
+ },
+ "nocd/mag_chem.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/mag_chem.npz",
+  "bytes": 13644938,
+  "sha256": "daf8af1fbf422c960ebe24177d51aceaa52055d53eb6775e6442987caa20ff79"
+ },
+ "nocd/mag_med.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/mag_med.npz",
+  "bytes": 33599787,
+  "sha256": "3148abba7c39bc667e6a2842d4742e304ac140c5f1e1075d0e70adc00c72c002"
+ },
+ "nocd/fb_348.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_348.npz",
+  "bytes": 73870,
+  "sha256": "97f82b9d0e69f3abca84964732ab805724d4785abf3a83655160c51de2514eb3"
+ },
+ "nocd/fb_414.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_414.npz",
+  "bytes": 42326,
+  "sha256": "57a370a6b9a78053a85e4d7a0e57aaaf68fd28d8f78119a9d2811010500c20cf"
+ },
+ "nocd/fb_686.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_686.npz",
+  "bytes": 41210,
+  "sha256": "ff6388cafdf58a518acd0e05eaeca1089988a702cecc83f94ff4200ec3b86699"
+ },
+ "nocd/fb_698.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_698.npz",
+  "bytes": 12282,
+  "sha256": "db02fb4f6b6d2cb743edcb9f04b7e2ad81ce6e2a83717da756aabed38dcd7593"
+ },
+ "nocd/fb_1684.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_1684.npz",
+  "bytes": 271346,
+  "sha256": "3f1cda8ff1c4e233075d9b4582f9219ef6082211bc5a77a77bad6bc9b4664ad6"
+ },
+ "nocd/fb_1912.npz": {
+  "url": "https://raw.githubusercontent.com/shchur/overlapping-community-detection/master/data/facebook_ego/fb_1912.npz",
+  "bytes": 534062,
+  "sha256": "8d6c9b4debb1cf04158e67ae4e34a6c1f44890f4a8e0e384138293d0841c5503"
+ },
+ "snap/com-dblp.ungraph.txt.gz": {
+  "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.ungraph.txt.gz",
+  "bytes": 4138463,
+  "sha256": "9eb0bd30312ddd04e2624f7c36c0983a2e99b116f0385be5a7fce6d6170f4cb3"
+ },
+ "snap/com-dblp.top5000.cmty.txt.gz": {
+  "url": "https://snap.stanford.edu/data/bigdata/communities/com-dblp.top5000.cmty.txt.gz",
+  "bytes": 320139,
+  "sha256": "6b23675b3c0ef35c7ba2520e967d3dba3a7cec771ae16a2ef6a95426efb30b7a"
+ },
+ "snap/com-amazon.ungraph.txt.gz": {
+  "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.ungraph.txt.gz",
+  "bytes": 4501435,
+  "sha256": "bb4b9fcf549c9174049e885e9a0a4057c9724846e7297c4a1ea299b8e92eec34"
+ },
+ "snap/com-amazon.top5000.cmty.txt.gz": {
+  "url": "https://snap.stanford.edu/data/bigdata/communities/com-amazon.top5000.cmty.txt.gz",
+  "bytes": 146988,
+  "sha256": "aac89803da5cadb3a2ac9ee72b5e85fcbec05e388252af3aad3356bb22b2d437"
+ }
+}

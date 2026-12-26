@@ -1,0 +1,4 @@
+synthetic done 20 runs, minutes 27.6 {'config_hash': 'd1c53a4da95eb77c', 'code_version': 'd6d64fd4693520b8'}
+null done 120 runs, minutes 34.7 {'config_hash': 'd1c53a4da95eb77c', 'code_version': 'd6d64fd4693520b8'}
+real done 60 runs, minutes 94.1 {'config_hash': 'd1c53a4da95eb77c', 'code_version': 'd6d64fd4693520b8'}
+mag done 8 runs, minutes 164.3 {'config_hash': 'd1c53a4da95eb77c', 'code_version': 'd6d64fd4693520b8'}

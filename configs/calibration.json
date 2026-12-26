@@ -1,0 +1,313 @@
+{
+ "version": 1,
+ "alpha": 0.05,
+ "alpha_sensitivity": [
+  0.01,
+  0.1,
+  0.2
+ ],
+ "eps": 0.2,
+ "tau": 0.1,
+ "L_mult": 4,
+ "master_seed": 20261220,
+ "workers": 5,
+ "cells": {
+  "cm_N500_d10": {
+   "id": 1,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 10,
+   "reps": 1000
+  },
+  "er_N500_d10": {
+   "id": 2,
+   "stage": "global",
+   "family": "null",
+   "degrees": "er",
+   "N": 500,
+   "deg": 10,
+   "reps": 1000
+  },
+  "cm_N500_d5": {
+   "id": 3,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 5,
+   "reps": 1000
+  },
+  "cm_N500_d30": {
+   "id": 4,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 30,
+   "reps": 400
+  },
+  "cm_N1000_d10": {
+   "id": 5,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "reps": 500
+  },
+  "cm_N5000_d10": {
+   "id": 6,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 5000,
+   "deg": 10,
+   "reps": 60
+  },
+  "cm_N500_d10_fineR": {
+   "id": 7,
+   "stage": "global",
+   "family": "null",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 10,
+   "reps": 300,
+   "R_min": 1469
+  },
+  "base_d10": {
+   "id": 8,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "reps": 500
+  },
+  "base_d30": {
+   "id": 9,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 30,
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "reps": 100
+  },
+  "base_weak": {
+   "id": 10,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "eta": 0.7,
+   "reps": 200
+  },
+  "many_memberships": {
+   "id": 11,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "many",
+   "q": 8,
+   "size": 80,
+   "on": 0.5,
+   "om": 4,
+   "reps": 150
+  },
+  "nested": {
+   "id": 12,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "nested",
+   "reps": 300
+  },
+  "high_overlap": {
+   "id": 13,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "high_overlap",
+   "reps": 200
+  },
+  "sizes": {
+   "id": 14,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "sizes",
+   "reps": 300
+  },
+  "two_block": {
+   "id": 15,
+   "stage": "planted",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "two_block",
+   "reps": 300
+  },
+  "missing_community": {
+   "id": 16,
+   "stage": "stress",
+   "family": "planted",
+   "degrees": "cm",
+   "N": 1000,
+   "deg": 10,
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "omit": "true0",
+   "reps": 200
+  },
+  "triangles_10": {
+   "id": 17,
+   "stage": "stress",
+   "family": "triangles",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 10,
+   "closure": 0.1,
+   "reps": 150
+  },
+  "triangles_25": {
+   "id": 18,
+   "stage": "stress",
+   "family": "triangles",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 10,
+   "closure": 0.25,
+   "reps": 150
+  },
+  "triangles_50": {
+   "id": 19,
+   "stage": "stress",
+   "family": "triangles",
+   "degrees": "cm",
+   "N": 500,
+   "deg": 10,
+   "closure": 0.5,
+   "reps": 150
+  },
+  "rand_fb_348": {
+   "id": 20,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_348",
+   "reps": 50
+  },
+  "rand_fb_414": {
+   "id": 21,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_414",
+   "reps": 50
+  },
+  "rand_fb_686": {
+   "id": 22,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_686",
+   "reps": 50
+  },
+  "rand_fb_698": {
+   "id": 23,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_698",
+   "reps": 50
+  },
+  "rand_fb_1684": {
+   "id": 24,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_1684",
+   "reps": 50
+  },
+  "rand_fb_1912": {
+   "id": 25,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "fb_1912",
+   "reps": 25
+  },
+  "rand_mag_eng": {
+   "id": 26,
+   "stage": "stress",
+   "family": "real_randomised",
+   "dataset": "mag_eng",
+   "reps": 20
+  },
+  "labels_fb_348": {
+   "id": 27,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "fb_348",
+   "reps": 3
+  },
+  "labels_fb_414": {
+   "id": 28,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "fb_414",
+   "reps": 3
+  },
+  "labels_fb_686": {
+   "id": 29,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "fb_686",
+   "reps": 3
+  },
+  "labels_fb_698": {
+   "id": 30,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "fb_698",
+   "reps": 3
+  },
+  "labels_fb_1684": {
+   "id": 31,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "fb_1684",
+   "reps": 3
+  },
+  "labels_mag_eng": {
+   "id": 32,
+   "stage": "labels",
+   "family": "real_labels",
+   "dataset": "mag_eng",
+   "reps": 3
+  }
+ }
+}

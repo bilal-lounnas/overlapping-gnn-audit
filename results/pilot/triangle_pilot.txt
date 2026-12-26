@@ -1,0 +1,40 @@
+runs 114 wall seconds 90 {}
+null_tri25 n 40 transitivity 0.104
+  current    any 0.28 accept 0.595 return 1.0 sec 0.1
+  laminf_L4  any 0.00 accept 0.097 return 1.0 sec 0.0
+  lam4_L4    any 0.05 accept 0.108 return 0.952 sec 0.0
+  lam2_L4    any 0.07 accept 0.174 return 0.698 sec 0.1
+  lam1_L4    any 0.15 accept 0.29 return 0.363 sec 0.1
+  lam2_L16   any 0.17 accept 0.192 return 0.721 sec 0.2
+null_tri50 n 40 transitivity 0.148
+  current    any 0.80 accept 0.578 return 1.0 sec 0.1
+  laminf_L4  any 0.03 accept 0.038 return 1.0 sec 0.0
+  lam4_L4    any 0.07 accept 0.044 return 0.939 sec 0.0
+  lam2_L4    any 0.15 accept 0.086 return 0.605 sec 0.1
+  lam1_L4    walk failed on 5 graphs
+  lam2_L16   any 0.30 accept 0.116 return 0.638 sec 0.3
+weak_d10 n 15 transitivity 0.043
+  current    any 0.93 power 0.53 false/graph 0.00 accept 0.444 return 1.0 sec 1.1
+  laminf_L4  any 0.80 power 0.41 false/graph 0.00 accept 0.163 return 1.0 sec 0.6
+  lam4_L4    any 0.67 power 0.33 false/graph 0.00 accept 0.17 return 0.964 sec 0.7
+  lam2_L4    any 0.87 power 0.51 false/graph 0.00 accept 0.212 return 0.761 sec 1.0
+  lam1_L4    any 0.93 power 0.53 false/graph 0.00 accept 0.282 return 0.462 sec 1.6
+  lam2_L16   any 0.93 power 0.55 false/graph 0.00 accept 0.212 return 0.761 sec 4.0
+sizes_d10 n 15 transitivity 0.054
+  current    any 1.00 power 0.73 false/graph 0.00 accept 0.505 return 1.0 sec 0.7
+  laminf_L4  any 1.00 power 0.75 false/graph 0.07 accept 0.16 return 1.0 sec 0.4
+  lam4_L4    any 1.00 power 0.75 false/graph 0.00 accept 0.167 return 0.964 sec 0.5
+  lam2_L4    any 1.00 power 0.73 false/graph 0.00 accept 0.213 return 0.762 sec 0.6
+  lam1_L4    any 1.00 power 0.75 false/graph 0.00 accept 0.292 return 0.462 sec 1.0
+  lam2_L16   any 1.00 power 0.73 false/graph 0.00 accept 0.213 return 0.761 sec 2.3
+base_d30 n 4 transitivity 0.102
+  current    any 1.00 power 1.00 false/graph 0.00 accept 0.298 return 1.0 sec 4.6
+  laminf_L4  any 1.00 power 1.00 false/graph 0.00 accept 0.039 return 1.0 sec 2.6
+  lam4_L4    any 1.00 power 1.00 false/graph 0.00 accept 0.042 return 0.963 sec 2.8
+  lam2_L4    any 1.00 power 1.00 false/graph 0.00 accept 0.065 return 0.762 sec 3.7
+  lam1_L4    any 1.00 power 1.00 false/graph 0.00 accept 0.111 return 0.462 sec 6.3
+  lam2_L16   any 1.00 power 1.00 false/graph 0.00 accept 0.065 return 0.762 sec 14.4
+
+real	1m31.661s
+user	0m0.000s
+sys	0m0.031s

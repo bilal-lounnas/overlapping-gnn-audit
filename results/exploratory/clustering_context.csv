@@ -1,0 +1,17 @@
+graph,transitivity,transitivity_after_degree_preserving_randomisation
+stress closure 0,0.07,
+stress closure 0.1,0.082,
+stress closure 0.25,0.103,
+stress closure 0.5,0.149,
+fb_348,0.49,0.3
+fb_414,0.646,0.25
+fb_686,0.454,0.265
+fb_698,0.662,0.226
+fb_1684,0.452,0.114
+fb_1912,0.7,0.275
+mag_cs,0.183,0.001
+mag_eng,0.297,0.002
+mag_chem,0.301,0.001
+mag_med,0.283,0.003
+dblp_top5000,0.448,0.0
+amazon_top5000,0.45,0.001

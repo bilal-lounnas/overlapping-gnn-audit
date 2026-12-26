@@ -1,0 +1,388 @@
+{
+ "fb_348": {
+  "source": "NOCD repository",
+  "raw_nodes": 227,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 224,
+  "edges": 3192,
+  "attributes": 21,
+  "communities": 14,
+  "isolated_removed": 3,
+  "avg_degree": 28.5,
+  "components": 1,
+  "unlabelled_nodes": 6,
+  "overlapping_nodes": 186,
+  "overlap_share": 0.83,
+  "max_memberships": 7,
+  "community_size_min_median_max": [
+   4,
+   19.0,
+   201
+  ],
+  "sha256": "34a457c3d3cae58c3c226345af6f70b2b37d833abb9a9d26d04524d82efba553",
+  "paper_nodes_edges_attr_comm": [
+   224,
+   3200,
+   21,
+   14
+  ],
+  "matches_paper": true
+ },
+ "fb_414": {
+  "source": "NOCD repository",
+  "raw_nodes": 159,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 150,
+  "edges": 1693,
+  "attributes": 16,
+  "communities": 7,
+  "isolated_removed": 9,
+  "avg_degree": 22.57,
+  "components": 2,
+  "unlabelled_nodes": 16,
+  "overlapping_nodes": 34,
+  "overlap_share": 0.227,
+  "max_memberships": 3,
+  "community_size_min_median_max": [
+   7,
+   12.0,
+   55
+  ],
+  "sha256": "db21ce4ea53e803edc24fecfbde9466b0a4ed1e84f96d576982152640e43756f",
+  "paper_nodes_edges_attr_comm": [
+   150,
+   1700,
+   16,
+   7
+  ],
+  "matches_paper": true
+ },
+ "fb_686": {
+  "source": "NOCD repository",
+  "raw_nodes": 170,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 168,
+  "edges": 1656,
+  "attributes": 9,
+  "communities": 14,
+  "isolated_removed": 2,
+  "avg_degree": 19.71,
+  "components": 1,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 135,
+  "overlap_share": 0.804,
+  "max_memberships": 10,
+  "community_size_min_median_max": [
+   4,
+   24.0,
+   101
+  ],
+  "sha256": "6308150ef7adef28a62d7809291f56a7457c80f6bd5e69916e7def72d48cfcda",
+  "paper_nodes_edges_attr_comm": [
+   168,
+   1600,
+   9,
+   14
+  ],
+  "matches_paper": false
+ },
+ "fb_698": {
+  "source": "NOCD repository",
+  "raw_nodes": 66,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 61,
+  "edges": 270,
+  "attributes": 6,
+  "communities": 13,
+  "isolated_removed": 5,
+  "avg_degree": 8.85,
+  "components": 3,
+  "unlabelled_nodes": 10,
+  "overlapping_nodes": 22,
+  "overlap_share": 0.361,
+  "max_memberships": 5,
+  "community_size_min_median_max": [
+   0,
+   5.0,
+   15
+  ],
+  "sha256": "37821c670256b67d8264265f83da746ff0601732f1b4d44a1298a28a5edee1f7",
+  "paper_nodes_edges_attr_comm": [
+   61,
+   270,
+   6,
+   13
+  ],
+  "matches_paper": true
+ },
+ "fb_1684": {
+  "source": "NOCD repository",
+  "raw_nodes": 792,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 786,
+  "edges": 14024,
+  "attributes": 15,
+  "communities": 17,
+  "isolated_removed": 6,
+  "avg_degree": 35.68,
+  "components": 4,
+  "unlabelled_nodes": 23,
+  "overlapping_nodes": 6,
+  "overlap_share": 0.008,
+  "max_memberships": 3,
+  "community_size_min_median_max": [
+   2,
+   18.0,
+   224
+  ],
+  "sha256": "f2cd2361fa2bcd83ccf2c89efaf19dcf563d43cc11e59e20ca7d7a6e07131e31",
+  "paper_nodes_edges_attr_comm": [
+   786,
+   14000,
+   15,
+   17
+  ],
+  "matches_paper": true
+ },
+ "fb_1912": {
+  "source": "NOCD repository",
+  "raw_nodes": 755,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   1.0
+  ],
+  "nodes": 747,
+  "edges": 30025,
+  "attributes": 29,
+  "communities": 46,
+  "isolated_removed": 8,
+  "avg_degree": 80.39,
+  "components": 2,
+  "unlabelled_nodes": 41,
+  "overlapping_nodes": 259,
+  "overlap_share": 0.347,
+  "max_memberships": 6,
+  "community_size_min_median_max": [
+   1,
+   7.0,
+   232
+  ],
+  "sha256": "606a56c8f95ffff470ec0c0fb2832b9ee9aa9a3da30e54c545cf6f1586eb6e66",
+  "paper_nodes_edges_attr_comm": [
+   747,
+   30000,
+   29,
+   46
+  ],
+  "matches_paper": true
+ },
+ "mag_cs": {
+  "source": "NOCD repository",
+  "raw_nodes": 21957,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   0.0,
+   1.0
+  ],
+  "nodes": 21957,
+  "edges": 96750,
+  "attributes": 7793,
+  "communities": 18,
+  "isolated_removed": 0,
+  "avg_degree": 8.81,
+  "components": 1,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 6046,
+  "overlap_share": 0.275,
+  "max_memberships": 13,
+  "community_size_min_median_max": [
+   288,
+   1563.5,
+   4716
+  ],
+  "sha256": "df4d6cf532a135a6ac3e61ee5d2488174819bf5733cc82dea375da1681bdd91e",
+  "paper_nodes_edges_attr_comm": [
+   22000,
+   96800,
+   7800,
+   18
+  ],
+  "matches_paper": true
+ },
+ "mag_chem": {
+  "source": "NOCD repository",
+  "raw_nodes": 35409,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   0.0,
+   1.0
+  ],
+  "nodes": 35409,
+  "edges": 157358,
+  "attributes": 4877,
+  "communities": 14,
+  "isolated_removed": 0,
+  "avg_degree": 8.89,
+  "components": 1,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 8844,
+  "overlap_share": 0.25,
+  "max_memberships": 13,
+  "community_size_min_median_max": [
+   657,
+   3004.0,
+   7675
+  ],
+  "sha256": "8e7607b3c2246294e94c1efd8f7f155b405d042833ea9f8fb3acbdad7ebcaaa0",
+  "paper_nodes_edges_attr_comm": [
+   35400,
+   157400,
+   4900,
+   14
+  ],
+  "matches_paper": true
+ },
+ "mag_med": {
+  "source": "NOCD repository",
+  "raw_nodes": 63282,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   0.0,
+   1.0
+  ],
+  "nodes": 63282,
+  "edges": 810314,
+  "attributes": 5538,
+  "communities": 17,
+  "isolated_removed": 0,
+  "avg_degree": 25.61,
+  "components": 1,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 23067,
+  "overlap_share": 0.365,
+  "max_memberships": 16,
+  "community_size_min_median_max": [
+   1438,
+   5542.0,
+   11004
+  ],
+  "sha256": "c34ec7a3cc8941f52de71f8679e3183ca23c966522e3ef2d1583280666b955bd",
+  "paper_nodes_edges_attr_comm": [
+   63300,
+   810300,
+   5500,
+   17
+  ],
+  "matches_paper": true
+ },
+ "mag_eng": {
+  "source": "NOCD repository",
+  "raw_nodes": 14927,
+  "asymmetric_entries": 0,
+  "self_loops": 0,
+  "label_values": [
+   0.0,
+   1.0
+  ],
+  "nodes": 14927,
+  "edges": 49305,
+  "attributes": 4839,
+  "communities": 16,
+  "isolated_removed": 0,
+  "avg_degree": 6.61,
+  "components": 1,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 4060,
+  "overlap_share": 0.272,
+  "max_memberships": 12,
+  "community_size_min_median_max": [
+   350,
+   718.0,
+   3605
+  ],
+  "sha256": "7ca528d6d20d619579c7bf1ae76ef63c949b3a251dca47ffd4fbc529d74df96c",
+  "paper_nodes_edges_attr_comm": [
+   14900,
+   49300,
+   4800,
+   16
+  ],
+  "matches_paper": true
+ },
+ "dblp_top5000": {
+  "source": "SNAP",
+  "raw_nodes": 317080,
+  "raw_edges": 1049866,
+  "matches_source_page": true,
+  "duplicate_communities_removed": 39,
+  "self_loops": 0,
+  "min_comm": 3,
+  "nodes": 93432,
+  "edges": 335520,
+  "attributes": 0,
+  "communities": 4961,
+  "isolated_removed": 0,
+  "avg_degree": 7.18,
+  "components": 392,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 13761,
+  "overlap_share": 0.147,
+  "max_memberships": 12,
+  "community_size_min_median_max": [
+   6,
+   8.0,
+   7556
+  ],
+  "sha256": "fcfd367df46feedec3ecaf57fa2af7468bc59fa090ab27205b9df5d8c241c9af"
+ },
+ "amazon_top5000": {
+  "source": "SNAP",
+  "raw_nodes": 334863,
+  "raw_edges": 925872,
+  "matches_source_page": true,
+  "duplicate_communities_removed": 3483,
+  "self_loops": 0,
+  "min_comm": 3,
+  "nodes": 16716,
+  "edges": 48739,
+  "attributes": 0,
+  "communities": 1517,
+  "isolated_removed": 0,
+  "avg_degree": 5.83,
+  "components": 1106,
+  "unlabelled_nodes": 0,
+  "overlapping_nodes": 6285,
+  "overlap_share": 0.376,
+  "max_memberships": 6,
+  "community_size_min_median_max": [
+   3,
+   10.0,
+   328
+  ],
+  "sha256": "ca35874d07dbb9508cc2091fadedb7fe848bc689f9262a3edee7c803c14ed4d5"
+ }
+}

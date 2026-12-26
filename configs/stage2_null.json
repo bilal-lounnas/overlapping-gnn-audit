@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "protocol": "docs/12_stage2_protocol.md, section 4",
+ "master_seed": 20261226,
+ "alpha": 0.05,
+ "eps": 0.2,
+ "tau": 0.1,
+ "L_mult": 4,
+ "min_size": 3,
+ "workers": 5,
+ "K": 20,
+ "node_test": {"L_mult": 64},
+ "families": {
+  "er":      {"id": 1, "reps": 100, "N": 1000, "deg": 10, "kind": "er", "null": true, "q": true},
+  "ht":      {"id": 2, "reps": 100, "N": 1000, "deg": 10, "kind": "cm", "null": true, "q": true},
+  "rand":    {"id": 3, "reps": 100, "sources": ["fb_348", "fb_414", "fb_686", "fb_698", "fb_1684"], "null": true, "q": true},
+  "tri":     {"id": 4, "reps": 100, "N": 1000, "deg": 10, "kind": "cm", "closure": 0.25, "null": true, "q": false, "node_test": true},
+  "ht_K5":   {"id": 2, "reps": 20, "N": 1000, "deg": 10, "kind": "cm", "null": true, "q": false, "K": 5, "only_K_methods": true},
+  "ht_K50":  {"id": 2, "reps": 20, "N": 1000, "deg": 10, "kind": "cm", "null": true, "q": false, "K": 50, "only_K_methods": true},
+  "planted": {"id": 5, "reps": 20, "N": 1000, "deg": 10, "kind": "cm", "communities": 10, "overlap_nodes": 300, "eta": 3.0, "null": false, "q": false},
+  "real":    {"id": 6, "reps": 5, "sources": ["fb_348", "fb_414", "fb_686", "fb_698", "fb_1684", "fb_1912"], "null": false, "q": false}
+ },
+ "detectors": {
+  "nocd":       {"gnn": true,  "reproduced": true,  "uses_K": true, "settings": {"max_epochs": 5000, "check": 50}},
+  "ucode":      {"gnn": true,  "reproduced": true,  "uses_K": true, "settings": {}},
+  "dsfocd":     {"gnn": true,  "reproduced": true,  "uses_K": true, "settings": {}},
+  "dynaresgcn": {"gnn": true,  "reproduced": false, "uses_K": true, "settings": {"layers": 3, "threshold": 0.5}},
+  "bigclam":    {"gnn": false, "reproduced": null,  "uses_K": true, "settings": {}},
+  "slpa":       {"gnn": false, "reproduced": null,  "uses_K": false, "settings": {}},
+  "oslom":      {"gnn": false, "reproduced": null,  "uses_K": false, "settings": {}},
+  "leiden":     {"gnn": false, "reproduced": null,  "uses_K": false, "settings": {}}
+ },
+ "notes": [
+  "ht_K5 and ht_K50 reuse the first 20 graphs and splits of ht (same id), so only K changes.",
+  "rand: graph rep r is a degree-preserving reshuffle of sources[r // 20].",
+  "real: the same graph for every rep; only the split and the detector seed change. Attributes are not used (as in step B).",
+  "planted: as in the NOCD comparison: 10 communities of 100, 300 nodes in a second one, effect 3, heavy-tailed degrees."
+ ]
+}

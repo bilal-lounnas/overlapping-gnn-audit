@@ -1,0 +1,9 @@
+jobs 35 already done 0 {'config_hash': 'cea1dd815a99985c', 'code_version': '7dd9e3a5d7038d6c'}
+5 A1 dblp 900 nocd 524.1 minutes 8.7
+10 A1 fb_1912 900 nocd 677.6 minutes 11.3
+15 A1 amazon 900 ucode 126.7 minutes 15.0
+20 A1 amazon 900 dsfocd 172.3 minutes 17.9
+25 B amazon 900 ucode 24.0 minutes 18.8
+30 B amazon 900 dsfocd 42.1 minutes 19.5
+35 B fb_1684 900 dsfocd 105.8 minutes 20.6
+done minutes 20.6

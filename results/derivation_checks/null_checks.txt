@@ -1,0 +1,13 @@
+homog naive  P(p<=.05): louvain 1.000 (n=819) low-degree 0.014 hubs 0.043 | P(p<=.1) louvain 1.000
+homog hyper  P(p<=.05): louvain 0.035 (n=819) low-degree 0.071 hubs 0.043 | P(p<=.1) louvain 0.065
+homog binom  P(p<=.05): louvain 0.038 (n=819) low-degree 1.000 hubs 0.000 | P(p<=.1) louvain 0.076
+homog swap   P(p<=.05): louvain 0.023 (n=819) low-degree 0.071 hubs 0.086 | P(p<=.1) louvain 0.060
+heavy naive  P(p<=.05): louvain 1.000 (n=749) low-degree 0.000 hubs 0.000 | P(p<=.1) louvain 1.000
+heavy hyper  P(p<=.05): louvain 0.025 (n=749) low-degree 0.000 hubs 1.000 | P(p<=.1) louvain 0.048
+heavy binom  P(p<=.05): louvain 0.031 (n=749) low-degree 0.829 hubs 0.086 | P(p<=.1) louvain 0.056
+heavy swap   P(p<=.05): louvain 0.023 (n=749) low-degree 0.057 hubs 0.043 | P(p<=.1) louvain 0.055
+overlap binom P(p<=.05) = 0.871 n=70
+overlap swap P(p<=.05) = 0.900 n=70
+overlap swap_cond P(p<=.05) = 0.000 n=70
+overlap swap_S1 P(p<=.05) = 1.000 n=70
+wall 109

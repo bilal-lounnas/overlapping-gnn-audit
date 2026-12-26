@@ -1,0 +1,18 @@
+{
+ "frozen_at": "2026-12-20T10:52:12+01:00",
+ "sha256": {
+  "configs/nocd_comparison.json": "d1c53a4da95eb77c84f368adc7de527511844638450f45186f39ffba076aa7ef",
+  "experiments/nocd_comparison.py": "3ebf18a68a14413bd43ca2bff52602021da4900f5e778fefc8301cf79dd8a325",
+  "experiments/analyse_nocd_comparison.py": "03cdd8c2f590110028b7cb2607afc1f715359b447c6d31ea33870286d886b6ba",
+  "docs/06_nocd_comparison_protocol.md": "f9df9e8ddb86a1e9ad5f1cf93202702f820cab36432d8ec34d23f424e1cf7d89",
+  "models/nocd_adapter.py": "704d92bb5f36944cbc1ce4c1b8e7be73b167247a8a288104bc2fe487c62ada42",
+  "evaluation/metrics.py": "7a0de4de57b96b49f39e41c6039a7f9a79df06ec49e6bae8b9240d275c89384e",
+  "data/generators.py": "323b1e03f7da8414f98ce212786f78d75626d503ec4a7e1315e3ebbca097f690",
+  "algorithms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "algorithms/identifiability.py": "b1b899d50a3a8cbfdc55a897a501c956bf51502746bfcec4dbe0383bb5f3abb4",
+  "algorithms/multiple_testing.py": "a088b819a89e77ca511da9ae786aa532eb249318eb299f75e448bfc16d24fa50",
+  "algorithms/splitting.py": "efe3d5469ad600f5d700249c55a7963b8be0a0321f77dda5b51ad5040da8d211",
+  "algorithms/swap_test.py": "4cd14062cba45a64892bc4a9f44f02151bceea42036c3e446ee8b41890062c30",
+  "algorithms/swap_test_fast.py": "21253b0aa6731fca1650ac7c508b16e000a505e10074e8b23a06ee7edbb1f54f"
+ }
+}

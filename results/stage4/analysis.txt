@@ -1,0 +1,70 @@
+{'runs': 810, 'versions': [('4660e5d1d9a95d7b', 'cf79b259f9e14d2b')], 'same_graphs': True, 'same_covers': True}
+
+main nocd: outcome C ['R2', 'R3', 'R5', 'R6', 'R7']
+  T   FDR 0.004 [0.0, 0.0093] recovery 0.458 [0.44, 0.4767] T-rule [0.0, 0.0] AUC 0.9992 null 0.02 mid 0.029
+  R1  FDR 0.225 [0.15, 0.305] recovery 0.003 [0.0, 0.0083] T-rule [0.435, 0.475] AUC 0.684 null 0.04 mid 0.197
+  R2  FDR 0.012 [0.0, 0.034] recovery 0.415 [0.395, 0.435] T-rule [0.03, 0.0567] AUC 0.9963 null 0.04 mid 0.075
+  R3  FDR 0.000 [0.0, 0.0] recovery 0.442 [0.4217, 0.4617] T-rule [0.0083, 0.0267] AUC 0.999 null 0.0 mid 0.02
+  R4  FDR 0.015 [0.0, 0.0375] recovery 0.127 [0.105, 0.1483] T-rule [0.3017, 0.3617] AUC 0.7597 null 0.04 mid 0.002
+  R5  FDR 0.014 [0.0, 0.038] recovery 0.477 [0.4583, 0.495] T-rule [-0.04, 0.0033] AUC 0.9923 null 0.04 mid 0.026
+  R6  FDR 0.020 [0.0, 0.06] recovery 0.450 [0.4233, 0.4767] T-rule [-0.04, 0.0267] AUC 0.9899 null 0.0 mid 0.023
+  R7  FDR 0.002 [0.0, 0.006] recovery 0.522 [0.505, 0.5367] T-rule [-0.085, -0.0417] AUC None null 0.0 mid 1.0
+  R8  FDR 0.604 [0.5843, 0.6229] recovery 0.550 [0.5333, 0.5667] T-rule [-0.115, -0.07] AUC 0.9911 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.115 [0.11, 0.1217] T-rule [0.3233, 0.3633] AUC 0.7667 null 0.0 mid 0.0
+
+main ucode: outcome C ['R2', 'R3', 'R5', 'R6', 'R7']
+  T   FDR 0.000 [0.0, 0.0] recovery 0.345 [0.3183, 0.3717] T-rule [0.0, 0.0] AUC 0.6723 null 0.0 mid 0.039
+  R1  FDR 0.020 [0.0, 0.05] recovery 0.008 [0.0017, 0.015] T-rule [0.31, 0.3633] AUC 0.2704 null 0.04 mid 0.128
+  R2  FDR 0.000 [0.0, 0.0] recovery 0.440 [0.4283, 0.4517] T-rule [-0.1217, -0.0683] AUC 0.9988 null 0.04 mid 0.109
+  R3  FDR 0.000 [0.0, 0.0] recovery 0.448 [0.4367, 0.4617] T-rule [-0.13, -0.0767] AUC 0.9994 null 0.0 mid 0.085
+  R4  FDR 0.010 [0.0, 0.03] recovery 0.252 [0.225, 0.2783] T-rule [0.065, 0.1217] AUC 0.9754 null 0.04 mid 0.016
+  R5  FDR 0.018 [0.0, 0.0425] recovery 0.492 [0.4767, 0.5083] T-rule [-0.175, -0.1183] AUC 0.9963 null 0.04 mid 0.034
+  R6  FDR 0.000 [0.0, 0.0] recovery 0.490 [0.4667, 0.5133] T-rule [-0.1833, -0.1033] AUC 0.9882 null 0.05 mid 0.339
+  R7  FDR 0.000 [0.0, 0.0] recovery 0.507 [0.4883, 0.5233] T-rule [-0.1933, -0.13] AUC None null 0.0 mid 1.0
+  R8  FDR 0.271 [0.2604, 0.2814] recovery 0.547 [0.5317, 0.5617] T-rule [-0.23, -0.175] AUC 0.9945 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.205 [0.1883, 0.2217] T-rule [0.105, 0.175] AUC 0.8842 null 0.02 mid 0.004
+
+main dsfocd: outcome C ['R3', 'R5', 'R6', 'R7']
+  T   FDR 0.000 [0.0, 0.0] recovery 0.455 [0.4383, 0.4717] T-rule [0.0, 0.0] AUC 0.9942 null 0.04 mid 0.036
+  R1  FDR 0.090 [0.04, 0.15] recovery 0.000 [0.0, 0.0] T-rule [0.4383, 0.4733] AUC 0.5805 null 0.04 mid 0.11
+  R2  FDR 0.001 [0.0, 0.0043] recovery 0.332 [0.31, 0.3533] T-rule [0.105, 0.1417] AUC 0.9953 null 0.04 mid 0.066
+  R3  FDR 0.000 [0.0, 0.0] recovery 0.437 [0.42, 0.4533] T-rule [0.0083, 0.0283] AUC 0.9992 null 0.0 mid 0.03
+  R4  FDR 0.010 [0.0, 0.03] recovery 0.105 [0.085, 0.1267] T-rule [0.3233, 0.375] AUC 0.7723 null 0.04 mid 0.001
+  R5  FDR 0.000 [0.0, 0.0] recovery 0.478 [0.4583, 0.4983] T-rule [-0.0483, 0.0017] AUC 0.9967 null 0.04 mid 0.01
+  R6  FDR 0.013 [0.0, 0.0367] recovery 0.467 [0.44, 0.4967] T-rule [-0.06, 0.01] AUC 0.9915 null 0.05 mid 0.02
+  R7  FDR 0.013 [0.0, 0.035] recovery 0.517 [0.5, 0.5333] T-rule [-0.0817, -0.0417] AUC None null 0.0 mid 1.0
+  R8  FDR 0.557 [0.5399, 0.5736] recovery 0.543 [0.5217, 0.5633] T-rule [-0.115, -0.0633] AUC 0.9908 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.125 [0.1167, 0.135] T-rule [0.31, 0.35] AUC 0.7843 null 0.06 mid 0.003
+
+tri nocd: outcome no verdict []
+  T   FDR 0.641 [0.5961, 0.6823] recovery 0.367 [0.3467, 0.3867] T-rule [0.0, 0.0] AUC 0.8681 null 0.02 mid 0.658
+  R1  FDR 0.280 [0.16, 0.4] recovery 0.000 [0.0, 0.0] T-rule [0.3467, 0.3867] AUC 0.455 null 0.04 mid 0.11
+  R2  FDR 0.566 [0.4826, 0.6406] recovery 0.280 [0.2567, 0.3033] T-rule [0.06, 0.1167] AUC 0.8423 null 0.04 mid 0.45
+  R3  FDR 0.356 [0.2653, 0.4463] recovery 0.357 [0.3367, 0.3767] T-rule [0.0, 0.0233] AUC 0.9774 null 0.0 mid 0.374
+  R4  FDR 0.040 [0.0, 0.1] recovery 0.050 [0.03, 0.07] T-rule [0.2867, 0.3467] AUC 0.6511 null 0.04 mid 0.007
+  R5  FDR 0.077 [0.0257, 0.1402] recovery 0.357 [0.3433, 0.37] T-rule [-0.0133, 0.0333] AUC 0.989 null 0.04 mid 0.035
+  R7  FDR 0.475 [0.4342, 0.5135] recovery 0.430 [0.4033, 0.4567] T-rule [-0.0933, -0.0333] AUC None null 0.0 mid 1.0
+  R8  FDR 0.726 [0.6998, 0.7511] recovery 0.387 [0.3633, 0.41] T-rule [-0.0467, 0.0067] AUC 0.9852 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.037 [0.0167, 0.06] T-rule [0.3, 0.36] AUC 0.8269 null 0.0 mid 0.005
+
+tri ucode: outcome no verdict []
+  T   FDR 0.357 [0.3342, 0.3831] recovery 0.320 [0.2867, 0.3533] T-rule [0.0, 0.0] AUC 0.4654 null 0.0 mid 0.595
+  R1  FDR 0.040 [0.0, 0.1] recovery 0.000 [0.0, 0.0] T-rule [0.2867, 0.3533] AUC 0.1445 null 0.04 mid 0.145
+  R2  FDR 0.304 [0.2453, 0.351] recovery 0.373 [0.3567, 0.3933] T-rule [-0.0833, -0.0233] AUC 0.9442 null 0.04 mid 0.547
+  R3  FDR 0.330 [0.2819, 0.3616] recovery 0.383 [0.3667, 0.4] T-rule [-0.09, -0.0367] AUC 0.9975 null 0.0 mid 0.603
+  R4  FDR 0.120 [0.04, 0.2] recovery 0.203 [0.17, 0.2367] T-rule [0.0733, 0.16] AUC 0.9058 null 0.04 mid 0.056
+  R5  FDR 0.000 [0.0, 0.0] recovery 0.397 [0.38, 0.4133] T-rule [-0.11, -0.0467] AUC 0.9985 null 0.04 mid 0.045
+  R7  FDR 0.427 [0.396, 0.4576] recovery 0.463 [0.4433, 0.4833] T-rule [-0.1834, -0.1033] AUC None null 0.0 mid 1.0
+  R8  FDR 0.356 [0.3385, 0.3748] recovery 0.417 [0.3967, 0.4367] T-rule [-0.13, -0.0667] AUC 0.9963 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.117 [0.1067, 0.1267] T-rule [0.1667, 0.24] AUC 0.8306 null 0.02 mid 0.004
+
+tri dsfocd: outcome no verdict []
+  T   FDR 0.592 [0.5489, 0.6314] recovery 0.357 [0.34, 0.37] T-rule [0.0, 0.0] AUC 0.8955 null 0.04 mid 0.636
+  R1  FDR 0.120 [0.04, 0.22] recovery 0.000 [0.0, 0.0] T-rule [0.34, 0.3733] AUC 0.3734 null 0.04 mid 0.096
+  R2  FDR 0.572 [0.4733, 0.666] recovery 0.207 [0.1833, 0.23] T-rule [0.1233, 0.1767] AUC 0.8313 null 0.04 mid 0.391
+  R3  FDR 0.348 [0.2594, 0.4328] recovery 0.350 [0.3333, 0.3667] T-rule [0.0, 0.0167] AUC 0.9932 null 0.0 mid 0.434
+  R4  FDR 0.040 [0.0, 0.1] recovery 0.017 [0.0, 0.04] T-rule [0.3133, 0.3633] AUC 0.5609 null 0.04 mid 0.002
+  R5  FDR 0.031 [0.0, 0.0773] recovery 0.360 [0.3467, 0.3767] T-rule [-0.02, 0.0133] AUC 0.9961 null 0.04 mid 0.033
+  R7  FDR 0.491 [0.4633, 0.5181] recovery 0.467 [0.44, 0.4933] T-rule [-0.1367, -0.0833] AUC None null 0.0 mid 1.0
+  R8  FDR 0.690 [0.6626, 0.7153] recovery 0.390 [0.3667, 0.4133] T-rule [-0.0533, -0.0133] AUC 0.9867 null 1.0 mid 1.0
+  R9  FDR 0.000 [0.0, 0.0] recovery 0.030 [0.0133, 0.05] T-rule [0.3033, 0.35] AUC 0.7884 null 0.06 mid 0.009

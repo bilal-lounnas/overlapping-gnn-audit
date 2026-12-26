@@ -1,0 +1,173 @@
+{
+ "version": 1,
+ "master_seed": 20261222,
+ "alpha": 0.05,
+ "eps": 0.2,
+ "tau": 0.1,
+ "L_mult": 4,
+ "workers": 5,
+ "step_cap": 100,
+ "variants": {
+  "long": {
+   "lam": 2,
+   "L_mult": 64
+  },
+  "longer": {
+   "lam": 2,
+   "L_mult": 256
+  },
+  "short": {
+   "lam": 2,
+   "L_mult": 4
+  },
+  "short_rigid": {
+   "lam": "inf",
+   "L_mult": 4
+  }
+ },
+ "cells": {
+  "null_tri0": {
+   "id": 11,
+   "reps": 200,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri25": {
+   "id": 12,
+   "closure": 0.25,
+   "reps": 200,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri50": {
+   "id": 13,
+   "closure": 0.5,
+   "reps": 200,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri25_fixed_count": {
+   "id": 14,
+   "closure": 0.25,
+   "rerandomise": true,
+   "reps": 200,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri50_fixed_count": {
+   "id": 15,
+   "closure": 0.5,
+   "rerandomise": true,
+   "reps": 200,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri80": {
+   "id": 16,
+   "closure": 0.8,
+   "reps": 100,
+   "N": 500,
+   "deg": 10
+  },
+  "null_tri80_x6": {
+   "id": 17,
+   "closure": 0.8,
+   "rounds": 6,
+   "reps": 100,
+   "N": 500,
+   "deg": 10
+  },
+  "base_d10": {
+   "id": 21,
+   "deg": 10,
+   "reps": 40,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ],
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "N": 1000
+  },
+  "base_d30": {
+   "id": 22,
+   "deg": 30,
+   "reps": 20,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ],
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "N": 1000
+  },
+  "weak_d10": {
+   "id": 23,
+   "deg": 10,
+   "eta": 0.7,
+   "reps": 60,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ],
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "N": 1000
+  },
+  "sizes_d10": {
+   "id": 24,
+   "design": "sizes",
+   "N": 1000,
+   "deg": 10,
+   "reps": 60,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ]
+  },
+  "weak_d10_tri25": {
+   "id": 25,
+   "deg": 10,
+   "eta": 0.7,
+   "closure": 0.25,
+   "reps": 60,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ],
+   "design": "base",
+   "q": 5,
+   "size": 100,
+   "on": 0.3,
+   "om": 2,
+   "N": 1000
+  },
+  "sizes_d10_tri25": {
+   "id": 26,
+   "design": "sizes",
+   "N": 1000,
+   "deg": 10,
+   "closure": 0.25,
+   "reps": 60,
+   "variants": [
+    "long",
+    "short",
+    "short_rigid"
+   ]
+  }
+ }
+}

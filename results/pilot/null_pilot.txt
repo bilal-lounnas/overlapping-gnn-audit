@@ -1,0 +1,38 @@
+wall 240
+graph deg method | frac_nodes n_comm n_memb mean_dot epochs p_le_05 prec rec onmi sec
+er 10 nocd rho=.5 | 1 10 2.07e+03 0.53 1.48e+03 - - - - 46.1
+er 10 naive test, same edges | 0.836 10 1.05e+03 - - - - - - -
+er 10 candidates eps=0.2 | 0.999 10 1.9e+03 - - - - - - -
+er 10 held-out BH eps=0.2 | 0 0 0 - - 0.0145 - - - -
+er 10 candidates eps=0.5 | 0.992 10 1.57e+03 - - - - - - -
+er 10 held-out BH eps=0.5 | 0 0 0 - - 0.0157 - - - -
+er 30 nocd rho=.5 | 0.994 10 2.17e+03 0.569 1.1e+03 - - - - 41
+er 30 naive test, same edges | 0.794 10 1.1e+03 - - - - - - -
+er 30 candidates eps=0.2 | 0.997 10 2.21e+03 - - - - - - -
+er 30 held-out BH eps=0.2 | 0 0 0 - - 0.0188 - - - -
+er 30 candidates eps=0.5 | 0.999 10 2.21e+03 - - - - - - -
+er 30 held-out BH eps=0.5 | 0.0004 0 0.4 - - 0.0256 - - - -
+cm 10 nocd rho=.5 | 0.995 10 1.94e+03 0.484 1.66e+03 - - - - 41.9
+cm 10 naive test, same edges | 0.787 10 969 - - - - - - -
+cm 10 candidates eps=0.2 | 0.993 10 1.82e+03 - - - - - - -
+cm 10 held-out BH eps=0.2 | 0 0 0 - - 0.011 - - - -
+cm 10 candidates eps=0.5 | 0.977 10 1.52e+03 - - - - - - -
+cm 10 held-out BH eps=0.5 | 0 0 0 - - 0.0178 - - - -
+cm 30 nocd rho=.5 | 0.979 10 1.97e+03 0.551 765 - - - - 35.1
+cm 30 naive test, same edges | 0.783 10 1.06e+03 - - - - - - -
+cm 30 candidates eps=0.2 | 0.987 10 2.01e+03 - - - - - - -
+cm 30 held-out BH eps=0.2 | 0 0 0 - - 0.0197 - - - -
+cm 30 candidates eps=0.5 | 0.995 10 2.12e+03 - - - - - - -
+cm 30 held-out BH eps=0.5 | 0 0 0 - - 0.0243 - - - -
+planted 10 nocd rho=.5 | 0.991 10 1.37e+03 0.38 1.46e+03 - 0.866 0.909 0.711 36.4
+planted 10 naive test, same edges | 0.956 10 1.19e+03 - - - 0.937 0.856 0.725 -
+planted 10 candidates eps=0.2 | 0.99 10 1.39e+03 - - - 0.804 0.86 0.605 -
+planted 10 held-out BH eps=0.2 | 0.0994 9.2 101 - - 0.194 0.996 0.0777 0 -
+planted 10 candidates eps=0.5 | 0.974 10 1.37e+03 - - - 0.608 0.641 0.299 -
+planted 10 held-out BH eps=0.5 | 0.22 9 224 - - 0.247 0.982 0.17 0.06 -
+planted 30 nocd rho=.5 | 1 10 1.28e+03 0.424 1e+03 - 0.995 0.978 0.946 28.5
+planted 30 naive test, same edges | 1 10 1.27e+03 - - - 0.999 0.978 0.952 -
+planted 30 candidates eps=0.2 | 0.998 10 1.28e+03 - - - 0.986 0.977 0.931 -
+planted 30 held-out BH eps=0.2 | 0.828 10 936 - - 0.693 1 0.722 0.608 -
+planted 30 candidates eps=0.5 | 0.994 10 1.37e+03 - - - 0.878 0.924 0.775 -
+planted 30 held-out BH eps=0.5 | 0.969 10 1.19e+03 - - 0.851 0.961 0.885 0.812 -

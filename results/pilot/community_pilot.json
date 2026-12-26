@@ -1,0 +1,142 @@
+[
+ {
+  "graph": "er",
+  "deg": 10,
+  "seed": 0,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.11542288344831259
+ },
+ {
+  "graph": "er",
+  "deg": 10,
+  "seed": 1,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.2151482402569679
+ },
+ {
+  "graph": "er",
+  "deg": 10,
+  "seed": 2,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.06647497316419444
+ },
+ {
+  "graph": "er",
+  "deg": 10,
+  "seed": 3,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.19285021652602446
+ },
+ {
+  "graph": "er",
+  "deg": 10,
+  "seed": 4,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.18202236667505048
+ },
+ {
+  "graph": "cm",
+  "deg": 10,
+  "seed": 0,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.2905078812800789
+ },
+ {
+  "graph": "cm",
+  "deg": 10,
+  "seed": 1,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.3885980230573004
+ },
+ {
+  "graph": "cm",
+  "deg": 10,
+  "seed": 2,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.4007481243374115
+ },
+ {
+  "graph": "cm",
+  "deg": 10,
+  "seed": 3,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.1359177966037116
+ },
+ {
+  "graph": "cm",
+  "deg": 10,
+  "seed": 4,
+  "proposed": 10,
+  "kept": 0,
+  "min_p": 0.09299996582906343
+ },
+ {
+  "graph": "planted",
+  "deg": 10,
+  "seed": 0,
+  "proposed": 10,
+  "kept": 10,
+  "min_p": 2.2290610093817765e-24,
+  "onmi_before": 0.6420848532710874,
+  "onmi_after": 0.6420848532710874,
+  "prec": 0.844017094017094,
+  "rec": 0.8963691376701967
+ },
+ {
+  "graph": "planted",
+  "deg": 10,
+  "seed": 1,
+  "proposed": 10,
+  "kept": 9,
+  "min_p": 1.0358428717992783e-33,
+  "onmi_before": 0.5452613184584284,
+  "onmi_after": 0.580636507498252,
+  "prec": 0.7935779816513762,
+  "rec": 0.7996918335901386
+ },
+ {
+  "graph": "planted",
+  "deg": 10,
+  "seed": 2,
+  "proposed": 10,
+  "kept": 10,
+  "min_p": 5.444383332873629e-28,
+  "onmi_before": 0.5156622736329359,
+  "onmi_after": 0.5156622736329359,
+  "prec": 0.7232837933474876,
+  "rec": 0.7825421133231241
+ },
+ {
+  "graph": "planted",
+  "deg": 10,
+  "seed": 3,
+  "proposed": 10,
+  "kept": 10,
+  "min_p": 1.309650844124184e-29,
+  "onmi_before": 0.6681994073957794,
+  "onmi_after": 0.6681994073957794,
+  "prec": 0.8607038123167156,
+  "rec": 0.9003067484662577
+ },
+ {
+  "graph": "planted",
+  "deg": 10,
+  "seed": 4,
+  "proposed": 10,
+  "kept": 10,
+  "min_p": 6.139550942449824e-29,
+  "onmi_before": 0.6513850741116249,
+  "onmi_after": 0.6513850741116249,
+  "prec": 0.8487768717568569,
+  "rec": 0.8973354231974922
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "frozen_at": "2026-12-20T20:25:08+01:00",
+ "sha256": {
+  "configs/node_triangle_gate.json": "dee38bf7f6fac0fa12586a84007b34d34736c2dcc0ce6454b204e88c950d5b16",
+  "docs/10_node_triangle_protocol.md": "088490b55b40cb1024d2c20146eceb785290e8e472aebdb0a7f86199046a0be1",
+  "experiments/node_triangle_gate.py": "8e7a7873b7ae5042cb17828e08ca8fb37c8eedf22aa5fd9aa55b1098f545bd36",
+  "experiments/analyse_node_triangle_gate.py": "f67387afd12ccc06472fe07f6ace61cde9f45070e9845ca5e241d652d6092a4e",
+  "experiments/triangle_gate.py": "2a13830e7504c06682a3cdc5a90f1afff626260254e8ecce70ed61e784b0116e",
+  "experiments/calibration.py": "b11fa1ae60b78603a0c6234f05aa74dd781bad2ecd27e118903f205ba5e7ccc2",
+  "data/generators.py": "323b1e03f7da8414f98ce212786f78d75626d503ec4a7e1315e3ebbca097f690",
+  "algorithms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "algorithms/identifiability.py": "b1b899d50a3a8cbfdc55a897a501c956bf51502746bfcec4dbe0383bb5f3abb4",
+  "algorithms/multiple_testing.py": "a088b819a89e77ca511da9ae786aa532eb249318eb299f75e448bfc16d24fa50",
+  "algorithms/splitting.py": "efe3d5469ad600f5d700249c55a7963b8be0a0321f77dda5b51ad5040da8d211",
+  "algorithms/swap_test.py": "4cd14062cba45a64892bc4a9f44f02151bceea42036c3e446ee8b41890062c30",
+  "algorithms/swap_test_fast.py": "21253b0aa6731fca1650ac7c508b16e000a505e10074e8b23a06ee7edbb1f54f",
+  "algorithms/triangle_test.py": "4248deb123a8fbbc37a3105a47c7e6609939e7d9370461c45d44ac974ae0a46b",
+  "algorithms/triangle_test_node.py": "68295b150e7de5842537b7f5553edff1965b194823d55d95d3b4d907d75e13b6"
+ }
+}

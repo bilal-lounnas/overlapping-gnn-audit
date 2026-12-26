@@ -1,0 +1,5 @@
+{"version": 1, "alpha": 0.05, "eps": 0.2, "tau": 0.1, "L_mult": 4, "threshold": 0.5, "min_size": 3, "K_grid": [5, 10, 20, 50], "K_grid_small": [5, 10, 20], "small_N": 200, "random_draws": 50, "workers": 5,
+ "train": {"max_epochs": 5000, "check": 50, "patience": 10},
+ "real": {"fb_348": ["G", 10], "fb_414": ["G", 10], "fb_686": ["G", 10], "fb_698": ["G", 10], "fb_1684": ["G", 10], "fb_1912": ["G", 10], "mag_cs": ["X", 3], "mag_eng": ["X", 5]},
+ "synthetic": {"planted_d10": {"deg": 10, "reps": 10}, "planted_d30": {"deg": 30, "reps": 10}},
+ "null": {"rand_fb_348": 20, "rand_fb_414": 20, "rand_fb_686": 20, "rand_fb_698": 20, "rand_fb_1684": 20, "cm_N1000_d10": 20}}

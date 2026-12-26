@@ -1,0 +1,4 @@
+{"version": 1, "protocol": "docs/19_stage4_protocol.md", "master_seed": 20261229, "alpha": 0.05, "eps": 0.2, "tau": 0.1, "L_mult": 4, "min_size": 3, "K": 20, "N": 1000, "deg": 10,
+ "workers": 5, "seeds": 3, "copies": 25, "effects": [2.0, 3.0, 4.0], "real_f1": 0.5, "empty_excess": 1.05, "empty_excess_strict": 1.02, "margin": 0.05, "fdr_limit": 0.1, "tuned_level": 0.05, "bootstrap": 10000,
+ "sets": {"tune": {"first": 0, "reps": 50, "qs": 20, "closure": 0}, "main": {"first": 0, "reps": 100, "qs": 50, "closure": 0}, "tri": {"first": 100, "reps": 50, "qs": 0, "closure": 0.25}},
+ "detectors": {"nocd": {"max_epochs": 5000, "check": 50}, "ucode": {}, "dsfocd": {}}}

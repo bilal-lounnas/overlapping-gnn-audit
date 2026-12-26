@@ -1,0 +1,37 @@
+jobs 700 already done 0 {'config_hash': 'cea1dd815a99985c', 'code_version': '7dd9e3a5d7038d6c'}
+20 C fb_1912 4 nocd 134.1 minutes 22.7
+40 A0 dblp 4 nocd 553.1 minutes 56.1
+60 A1 amazon 9 nocd 540.4 minutes 87.6
+80 B amazon 5 nocd 186.4 minutes 108.0
+100 C fb_1684 4 nocd 235.6 minutes 120.5
+120 C dblp 9 nocd 318.5 minutes 139.4
+140 A0 fb_698 4 nocd 173.6 minutes 151.2
+160 A1 fb_698 3 nocd 191.3 minutes 163.1
+180 B fb_698 4 nocd 189.6 minutes 175.0
+200 C fb_698 4 nocd 138.3 minutes 183.8
+220 A1 fb_1912 4 ucode 325.9 minutes 205.5
+240 B fb_1912 4 dsfocd 161.0 minutes 220.2
+260 A0 amazon 4 ucode 98.4 minutes 229.3
+280 A0 fb_1684 4 dsfocd 300.6 minutes 239.6
+300 A0 dblp 8 dsfocd 172.5 minutes 250.2
+320 A0 dblp 2 oslom 254.7 minutes 259.7
+340 A1 amazon 7 ucode 116.5 minutes 269.4
+360 A1 amazon 4 dsfocd 163.5 minutes 281.0
+380 A1 fb_1684 3 oslom 111.8 minutes 291.1
+400 A1 dblp 8 oslom 74.6 minutes 296.3
+420 B dblp 4 ucode 22.5 minutes 298.2
+440 B amazon 9 dsfocd 38.1 minutes 301.7
+460 C amazon 4 ucode 23.7 minutes 304.4
+480 C fb_1684 4 dsfocd 105.9 minutes 307.3
+500 C dblp 8 dsfocd 45.5 minutes 310.1
+520 A0 fb_686 4 ucode 20.8 minutes 311.4
+540 A0 fb_698 4 dsfocd 8.9 minutes 313.9
+560 A0 fb_686 3 oslom 8.3 minutes 314.3
+580 A1 fb_686 4 ucode 16.5 minutes 315.7
+600 A1 fb_686 4 dsfocd 37.7 minutes 318.2
+620 A1 fb_686 3 oslom 8.6 minutes 318.6
+640 B fb_698 4 ucode 2.6 minutes 319.1
+660 B fb_698 4 dsfocd 5.1 minutes 320.0
+680 C fb_698 4 ucode 2.8 minutes 320.4
+700 C fb_698 4 dsfocd 4.5 minutes 321.3
+done minutes 321.3

@@ -1,0 +1,16 @@
+kind=planted deg=10 seed=0 true_K=10 jac_cand=20 jac_kept=15 jac_onmi_before=0.36 jac_onmi_after=0.451 lift_cand=20 lift_kept=15 lift_onmi_before=0.36 lift_onmi_after=0.451
+kind=planted deg=10 seed=1 true_K=10 jac_cand=20 jac_kept=12 jac_onmi_before=0.375 jac_onmi_after=0.547 lift_cand=20 lift_kept=12 lift_onmi_before=0.375 lift_onmi_after=0.547
+kind=planted deg=10 seed=2 true_K=10 jac_cand=20 jac_kept=14 jac_onmi_before=0.358 jac_onmi_after=0.476 lift_cand=20 lift_kept=14 lift_onmi_before=0.358 lift_onmi_after=0.476
+kind=planted deg=10 seed=3 true_K=10 jac_cand=20 jac_kept=13 jac_onmi_before=0.363 jac_onmi_after=0.512 lift_cand=20 lift_kept=13 lift_onmi_before=0.363 lift_onmi_after=0.512
+kind=planted deg=10 seed=4 true_K=10 jac_cand=20 jac_kept=14 jac_onmi_before=0.356 jac_onmi_after=0.474 lift_cand=20 lift_kept=14 lift_onmi_before=0.356 lift_onmi_after=0.474
+kind=planted deg=30 seed=0 true_K=10 jac_cand=19 jac_kept=11 jac_onmi_before=0.698 jac_onmi_after=0.918 lift_cand=16 lift_kept=10 lift_onmi_before=0.744 lift_onmi_after=0.943
+kind=planted deg=30 seed=1 true_K=10 jac_cand=16 jac_kept=11 jac_onmi_before=0.745 jac_onmi_after=0.912 lift_cand=16 lift_kept=11 lift_onmi_before=0.745 lift_onmi_after=0.912
+kind=planted deg=30 seed=2 true_K=10 jac_cand=19 jac_kept=10 jac_onmi_before=0.702 jac_onmi_after=0.943 lift_cand=18 lift_kept=10 lift_onmi_before=0.708 lift_onmi_after=0.942
+kind=planted deg=30 seed=3 true_K=10 jac_cand=20 jac_kept=10 jac_onmi_before=0.688 jac_onmi_after=0.936 lift_cand=20 lift_kept=10 lift_onmi_before=0.688 lift_onmi_after=0.936
+kind=planted deg=30 seed=4 true_K=10 jac_cand=19 jac_kept=10 jac_onmi_before=0.727 jac_onmi_after=0.959 lift_cand=17 lift_kept=10 lift_onmi_before=0.748 lift_onmi_after=0.955
+kind=cm deg=10 seed=0 true_K=0 jac_cand=20 jac_kept=0 lift_cand=20 lift_kept=0
+kind=cm deg=10 seed=1 true_K=0 jac_cand=20 jac_kept=0 lift_cand=20 lift_kept=0
+kind=cm deg=10 seed=2 true_K=0 jac_cand=20 jac_kept=0 lift_cand=20 lift_kept=0
+kind=cm deg=10 seed=3 true_K=0 jac_cand=20 jac_kept=0 lift_cand=20 lift_kept=0
+kind=cm deg=10 seed=4 true_K=0 jac_cand=20 jac_kept=0 lift_cand=20 lift_kept=0
+swap proposals per second (1 core): 7.1e+06

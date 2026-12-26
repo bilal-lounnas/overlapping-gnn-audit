@@ -1,0 +1,87 @@
+
+## nocd
+share of shuffled half covered by false groups the seed rule keeps: median, share of them covering > 50%
+  amazon   n    3 median 0.15 >50%: 0.00 | part C kept 21 median share of graph 0.05
+  dblp     n    0  | part C kept 19 median share of graph 0.07
+  fb_1684  n   75 median 0.40 >50%: 0.33 | part C kept 8 median share of graph 0.21
+  fb_1912  n   73 median 0.44 >50%: 0.21 | part C kept 29 median share of graph 0.34
+  fb_348   n   83 median 0.25 >50%: 0.14 | part C kept 43 median share of graph 0.19
+  fb_414   n  106 median 0.35 >50%: 0.19 | part C kept 108 median share of graph 0.15
+  fb_686   n  129 median 0.35 >50%: 0.02 | part C kept 127 median share of graph 0.12
+  fb_698   n  253 median 0.20 >50%: 0.00 | part C kept 244 median share of graph 0.13
+ limit    9 none         passes 0 57,57 62,64 20,18 22,22 42,38 42,52 50,51 63,63
+ limit    9 seed         passes 0 1,0 0,0 19,11 17,17 33,17 26,41 37,40 58,59
+ limit    9 poisson      passes 0 32,61 50,77 13,17 18,15 26,33 39,43 36,46 0,5
+ limit    9 test         passes 1 6,23 19,49 8,8 9,11 17,26 4,11 21,28 0,8
+ limit    9 oslom_hint   passes 1 0,26 1,18 0,10 9,14 4,14 20,12 15,17 3,0
+ limit    9 oslom_alone  passes 2 2,36 2,28 0,9 7,7 12,16 21,20 16,17 9,13
+ limit  0.5 none         passes 0 57,57 62,64 17,13 19,19 40,35 36,50 49,51 63,63
+ limit  0.5 seed         passes 0 1,0 0,0 15,5 13,14 31,13 17,39 36,39 58,59
+ limit  0.5 poisson      passes 0 32,61 50,77 7,12 13,8 24,32 37,42 35,46 0,5
+ limit  0.5 test         passes 2 6,23 19,49 0,1 2,2 13,24 4,11 19,28 0,8
+ limit  0.5 oslom_hint   passes 3 0,26 1,18 0,7 0,6 0,0 0,0 0,0 0,0
+ limit  0.5 oslom_alone  passes 4 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 none         passes 1 57,57 62,64 10,10 10,8 34,28 23,32 29,34 54,57
+ limit 0.25 seed         passes 2 1,0 0,0 7,1 3,2 24,3 4,14 7,16 45,52
+ limit 0.25 poisson      passes 2 32,61 50,77 7,7 8,2 11,16 6,17 5,23 0,0
+ limit 0.25 test         passes 4 6,23 19,49 0,0 0,0 0,3 0,0 0,3 0,5
+ limit 0.25 oslom_hint   passes 3 0,26 1,18 0,7 0,6 0,0 0,0 0,0 0,0
+ limit 0.25 oslom_alone  passes 4 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0
+
+## ucode
+share of shuffled half covered by false groups the seed rule keeps: median, share of them covering > 50%
+  amazon   n   10 median 0.16 >50%: 0.00 | part C kept 22 median share of graph 0.09
+  dblp     n   15 median 0.17 >50%: 0.00 | part C kept 23 median share of graph 0.09
+  fb_1684  n  386 median 0.72 >50%: 0.99 | part C kept 0 
+  fb_1912  n  374 median 0.71 >50%: 1.00 | part C kept 0 
+  fb_348   n  398 median 0.89 >50%: 1.00 | part C kept 86 median share of graph 0.23
+  fb_414   n  152 median 0.89 >50%: 1.00 | part C kept 42 median share of graph 0.22
+  fb_686   n  163 median 0.84 >50%: 0.99 | part C kept 49 median share of graph 0.21
+  fb_698   n  166 median 0.62 >50%: 0.77 | part C kept 193 median share of graph 0.18
+ limit    9 none         passes 0 56,55 80,80 32,33 26,27 49,50 29,29 37,37 31,31
+ limit    9 seed         passes 0 0,3 3,20 34,34 27,28 50,50 28,29 38,38 30,30
+ limit    9 poisson      passes 0 29,53 78,81 34,32 27,26 47,47 28,29 39,40 14,18
+ limit    9 test         passes 0 16,49 48,80 18,14 12,14 43,45 37,17 31,20 0,0
+ limit    9 oslom_hint   passes 2 2,27 3,16 3,6 7,9 15,17 21,20 17,18 17,10
+ limit    9 oslom_alone  passes 2 2,36 2,28 0,9 7,7 12,16 21,20 16,17 9,13
+ limit  0.5 none         passes 5 56,55 80,80 1,1 0,0 3,2 1,1 1,1 7,13
+ limit  0.5 seed         passes 4 0,3 3,20 1,0 0,0 0,0 0,0 1,0 5,11
+ limit  0.5 poisson      passes 5 29,53 78,81 1,1 1,1 1,2 0,0 0,2 3,12
+ limit  0.5 test         passes 1 16,49 48,80 0,0 0,2 0,0 0,0 0,0 0,0
+ limit  0.5 oslom_hint   passes 6 2,27 3,16 0,2 0,0 0,0 0,0 0,0 0,0
+ limit  0.5 oslom_alone  passes 6 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 none         passes 6 54,55 70,78 1,0 0,0 3,2 0,1 1,1 2,1
+ limit 0.25 seed         passes 5 0,3 2,20 0,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 poisson      passes 6 29,53 77,81 1,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 test         passes 1 16,49 48,80 0,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 oslom_hint   passes 6 1,27 3,16 0,2 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 oslom_alone  passes 6 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0
+
+## dsfocd
+share of shuffled half covered by false groups the seed rule keeps: median, share of them covering > 50%
+  amazon   n    1 median 0.08 >50%: 0.00 | part C kept 18 median share of graph 0.05
+  dblp     n    0  | part C kept 8 median share of graph 0.06
+  fb_1684  n  105 median 0.35 >50%: 0.11 | part C kept 4 median share of graph 0.01
+  fb_1912  n   83 median 0.44 >50%: 0.34 | part C kept 0 
+  fb_348   n  102 median 0.38 >50%: 0.35 | part C kept 42 median share of graph 0.03
+  fb_414   n   80 median 0.54 >50%: 0.55 | part C kept 63 median share of graph 0.17
+  fb_686   n   87 median 0.42 >50%: 0.28 | part C kept 70 median share of graph 0.10
+  fb_698   n  170 median 0.25 >50%: 0.03 | part C kept 191 median share of graph 0.13
+ limit    9 none         passes 0 51,47 54,56 22,21 22,23 33,30 39,44 42,41 56,59
+ limit    9 seed         passes 0 2,0 0,0 19,22 19,23 29,31 29,30 29,30 43,53
+ limit    9 poisson      passes 0 11,42 31,56 23,22 26,23 31,30 36,36 33,38 3,4
+ limit    9 test         passes 1 7,39 14,51 8,10 11,12 16,20 4,12 23,31 4,8
+ limit    9 oslom_hint   passes 0 1,27 1,19 0,3 9,13 7,15 23,20 17,16 3,0
+ limit    9 oslom_alone  passes 2 2,36 2,28 0,9 7,7 12,16 21,20 16,17 9,13
+ limit  0.5 none         passes 0 51,47 54,56 20,19 18,17 27,22 27,37 37,38 55,59
+ limit  0.5 seed         passes 0 2,0 0,0 17,20 13,16 21,20 12,18 20,25 41,53
+ limit  0.5 poisson      passes 0 11,42 31,56 22,21 24,17 20,25 34,30 22,34 3,4
+ limit  0.5 test         passes 2 7,39 14,51 6,8 7,2 0,12 0,9 9,26 4,8
+ limit  0.5 oslom_hint   passes 2 1,27 1,19 0,0 0,5 0,0 0,0 0,0 0,0
+ limit  0.5 oslom_alone  passes 4 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0
+ limit 0.25 none         passes 1 51,47 54,56 11,9 9,5 15,16 19,27 25,22 41,49
+ limit 0.25 seed         passes 4 2,0 0,0 5,8 2,2 6,13 1,7 6,6 23,40
+ limit 0.25 poisson      passes 2 11,42 31,56 13,9 8,6 12,9 7,6 2,2 0,4
+ limit 0.25 test         passes 2 7,39 14,51 0,0 0,0 0,5 0,0 3,0 4,4
+ limit 0.25 oslom_hint   passes 2 1,27 1,19 0,0 0,5 0,0 0,0 0,0 0,0
+ limit 0.25 oslom_alone  passes 4 2,36 2,28 0,0 0,0 0,0 0,0 0,0 0,0

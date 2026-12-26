@@ -1,0 +1,6 @@
+eta2 0.0 deg 10 P(p<=.05): conditional 0.028 degree-only 0.040 | conditional P(p<=.1) 0.068 P(p<=.5) 0.417
+eta2 0.0 deg 30 P(p<=.05): conditional 0.028 degree-only 0.055 | conditional P(p<=.1) 0.072 P(p<=.5) 0.455
+eta2 1.0 deg 10 P(p<=.05): conditional 0.980 degree-only 0.983 | conditional P(p<=.1) 0.998 P(p<=.5) 1.000
+eta2 1.0 deg 30 P(p<=.05): conditional 1.000 degree-only 1.000 | conditional P(p<=.1) 1.000 P(p<=.5) 1.000
+eta2 2.0 deg 10 P(p<=.05): conditional 1.000 degree-only 1.000 | conditional P(p<=.1) 1.000 P(p<=.5) 1.000
+eta2 2.0 deg 30 P(p<=.05): conditional 1.000 degree-only 1.000 | conditional P(p<=.1) 1.000 P(p<=.5) 1.000

@@ -1,0 +1,4 @@
+{"version": 1, "protocol": "docs/21_stage5_protocol.md", "master_seed": 20261231, "alpha": 0.05, "eps": 0.2, "tau": 0.1, "L_mult": 4, "min_size": 3, "K": 50, "K_small": 20, "small": 200, "runs": 3,
+ "workers": 5, "cutoff": 0.7, "real_f1": 0.5, "false_share": 0.8, "mix": 0.1, "closure": {"A0": 0, "A1": 0.25}, "size_factor": 1.25, "fdr_limit": 0.1, "retention": 0.8, "min_count": 10,
+ "units": {"fb_348": 5, "fb_414": 5, "fb_686": 5, "fb_698": 5, "fb_1684": 5, "fb_1912": 5, "amazon": 10, "dblp": 10},
+ "detectors": {"nocd": {"max_epochs": 5000, "check": 50}, "ucode": {}, "dsfocd": {}}}

@@ -1,0 +1,34 @@
+runs 128 wall seconds 527 {}
+null_tri0 30 K 6.0 R 293.0
+    current any certified 0.0 power None seconds 0.1 moved None
+    node16 any certified 0.033 power None seconds 0.2 moved 0.358
+    node64 any certified 0.033 power None seconds 0.6 moved 0.4275
+    node256 any certified 0.0 power None seconds 2.4 moved 0.4763
+null_tri25 40 K 6.0 R 293.0
+    current any certified 0.175 power None seconds 0.1 moved None
+    node16 any certified 0.0 power None seconds 0.2 moved 0.1061
+    node64 any certified 0.025 power None seconds 0.6 moved 0.1718
+    node256 any certified 0.05 power None seconds 2.9 moved 0.2345
+null_tri50 30 K 6.0 R 293.0
+    current any certified 0.867 power None seconds 0.1 moved None
+    node16 any certified 0.0 power None seconds 0.1 moved 0.014
+    node64 any certified 0.0 power None seconds 0.4 moved 0.0344
+    node256 any certified 0.0 power None seconds 1.4 moved 0.0474
+base_d10 5 K 11.0 R 664.0
+    current any certified 1.0 power 1.0 seconds 1.1 moved None
+    node16 any certified 1.0 power 1.0 seconds 5.4 moved 0.4917
+    node64 any certified 1.0 power 1.0 seconds 22.3 moved 0.5455
+    node256 any certified 1.0 power 1.0 seconds 86.9 moved 0.5812
+weak_d10 10 K 11.0 R 664.0
+    current any certified 1.0 power 0.62 seconds 1.2 moved None
+    node16 any certified 0.5 power 0.14 seconds 4.2 moved 0.5381
+    node64 any certified 0.8 power 0.26000000000000006 seconds 18.9 moved 0.5887
+    node256 any certified 0.8 power 0.32 seconds 76.6 moved 0.6429
+weak_d10_tri25 10 K 11.0 R 664.0
+    current any certified 0.8 power 0.32 seconds 0.9 moved None
+    node16 any certified 0.1 power 0.02 seconds 2.1 moved 0.1524
+    node64 any certified 0.1 power 0.02 seconds 11.0 moved 0.2082
+    node256 any certified 0.1 power 0.02 seconds 47.5 moved 0.2604
+base_d30 3 K 11.0 R 664.0
+    current any certified 1.0 power 1.0 seconds 4.8 moved None
+    node16 any certified 0.667 power 0.3333333333333333 seconds 13.8 moved 0.0546

@@ -1,0 +1,1 @@
+tail points 2786 | violations using true conditional mean: 0 | using odds share pi: 485 | E[T|M]/(M*pi) range 0.391 3.431

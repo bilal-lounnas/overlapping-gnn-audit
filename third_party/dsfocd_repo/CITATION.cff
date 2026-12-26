@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "DSF-OCD: Dual-stream fusion of node attributes and random-projection structural encodings for overlapping community detection in social networks"
+authors:
+  - family-names: Khan
+    given-names: Sajid Hossain
+    affiliation: "Department of Computer Science and Engineering, University of Dhaka"
+  - family-names: Rana
+    given-names: Md. Shohel
+    affiliation: "Department of Computer Science and Engineering, Notre Dame University Bangladesh"
+  - family-names: Kadir
+    given-names: Shah Md. Rafiul
+    affiliation: "Department of Computer Science and Engineering, University of Dhaka"
+  - family-names: Khan
+    given-names: Nusrat Kaniz
+    affiliation: "Department of Computer Science and Engineering, Bangladesh University of Business and Technology"
+license: MIT
+repository-code: "https://github.com/SajidHossainKhan01/DSF-OCD"
+date-released: 2026-10-30
+keywords:
+  - overlapping community detection
+  - graph neural networks
+  - social network analysis

@@ -1,0 +1,7 @@
+graphs_without_communities,graphs,NOCD_reports_any,NOCD_mean_K,NOCD_coverage,certified_any,low95,high95
+rand_fb_348,20,1.00,19.7,0.70,0,0.000,0.168
+rand_fb_414,20,1.00,18.9,0.95,0,0.000,0.168
+rand_fb_686,20,1.00,19.4,0.94,1,0.001,0.249
+rand_fb_698,20,1.00,19.3,0.99,0,0.000,0.168
+rand_fb_1684,20,1.00,17.0,0.59,0,0.000,0.168
+cm_N1000_d10,20,1.00,45.2,0.96,0,0.000,0.168

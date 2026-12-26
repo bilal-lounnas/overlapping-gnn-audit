@@ -1,0 +1,78 @@
+
+false_alarms
+cell                    transitivity  test         graphs  with_certified_set  share  low95  high95  failed_walks
+null_tri0               0.067         current      200     1                   0.005  0.0    0.028   0           
+null_tri0               0.067         node         200     0                   0.0    0.0    0.018   0           
+null_tri25              0.104         current      200     46                  0.23   0.174  0.295   0           
+null_tri25              0.104         node         200     0                   0.0    0.0    0.018   0           
+null_tri25              0.104         node_longer  200     1                   0.005  0.0    0.028   0           
+null_tri25              0.104         total        200     22                  0.11   0.07   0.162   0           
+null_tri50              0.149         current      200     171                 0.855  0.798  0.901   0           
+null_tri50              0.149         node         200     1                   0.005  0.0    0.028   0           
+null_tri50              0.149         node_longer  200     1                   0.005  0.0    0.028   0           
+null_tri50              0.149         total        200     105                 0.525  0.453  0.596   0           
+null_tri25_fixed_count  0.103         current      200     116                 0.58   0.508  0.649   0           
+null_tri25_fixed_count  0.103         node         200     0                   0.0    0.0    0.018   0           
+null_tri50_fixed_count  0.148         current      200     200                 1.0    0.982  1.0     0           
+null_tri50_fixed_count  0.148         node         200     3                   0.015  0.003  0.043   0           
+null_tri80              0.251         current      100     100                 1.0    0.964  1.0     0           
+null_tri80              0.251         node         100     0                   0.0    0.0    0.036   0           
+null_tri80_x6           0.382         current      100     48                  0.48   0.379  0.582   0           
+null_tri80_x6           0.382         node         100     0                   0.0    0.0    0.036   0           
+
+power
+cell             transitivity  test         graphs  power  ratio_to_current  low95  high95  mean_false_share  failed_walks
+base_d30         0.099         current      20      1.0    1.0               1.0    1.0     0.0               0           
+base_d30         0.099         node         20      0.49   0.49              0.38   0.6     0.0               0           
+base_d30_longer  0.098         current      10      1.0    1.0               1.0    1.0     0.0               0           
+base_d30_longer  0.098         node_longer  10      0.72   0.72              0.62   0.84    0.0               0           
+base_d10         0.053         current      40      1.0    1.0               1.0    1.0     0.0042            0           
+base_d10         0.053         node         40      1.0    1.0               1.0    1.0     0.0042            0           
+weak_d10         0.043         current      40      0.53   1.0               1.0    1.0     0.0112            0           
+weak_d10         0.043         node         40      0.22   0.415             0.292  0.544   0.0               0           
+sizes_d10        0.055         current      40      0.719  1.0               1.0    1.0     0.0125            0           
+sizes_d10        0.055         node         40      0.625  0.87              0.813  0.922   0.0               0           
+weak_d10_tri25   0.076         current      40      0.225  1.0               1.0    1.0     0.0               0           
+weak_d10_tri25   0.076         node         40      0.05   0.222             0.083  0.425   0.0125            0           
+sizes_d10_tri25  0.082         current      40      0.662  1.0               1.0    1.0     0.0062            0           
+sizes_d10_tri25  0.082         node         40      0.481  0.726             0.657  0.791   0.0               0           
+
+chains
+cell                    test         acceptance  return_rate  seconds
+base_d30                current      0.2995      1.0          4.32   
+base_d30                node         0.0023      1.0          89.94  
+base_d30_longer         current      0.302       1.0          4.43   
+base_d30_longer         node_longer  0.0023      1.0          413.4  
+null_tri0               current      0.5784      1.0          0.03   
+null_tri0               node         0.0672      1.0          0.48   
+null_tri25              current      0.5907      1.0          0.08   
+null_tri25              node         0.006       1.0          0.52   
+null_tri25              node_longer  0.006       1.0          2.25   
+null_tri25              total        0.202       0.735        0.88   
+null_tri50              current      0.5696      1.0          0.14   
+null_tri50              node         0.0003      1.0          0.39   
+null_tri50              node_longer  0.0003      1.0          1.65   
+null_tri50              total        0.1374      0.673        1.58   
+null_tri25_fixed_count  current      0.5612      1.0          0.1    
+null_tri25_fixed_count  node         0.0655      1.0          0.49   
+null_tri50_fixed_count  current      0.5267      1.0          0.12   
+null_tri50_fixed_count  node         0.0611      1.0          0.51   
+null_tri80              current      0.4632      1.0          0.2    
+null_tri80              node         0.0001      1.0          0.28   
+null_tri80_x6           current      0.2459      1.0          0.11   
+null_tri80_x6           node         0.0         1.0          0.27   
+base_d10                current      0.3017      1.0          1.23   
+base_d10                node         0.0729      1.0          22.74  
+weak_d10                current      0.4462      1.0          1.15   
+weak_d10                node         0.1019      1.0          15.95  
+sizes_d10               current      0.5054      1.0          0.68   
+sizes_d10               node         0.0884      1.0          12.81  
+weak_d10_tri25          current      0.4534      1.0          0.98   
+weak_d10_tri25          node         0.0098      1.0          11.48  
+sizes_d10_tri25         current      0.5214      1.0          0.72   
+sizes_d10_tri25         node         0.0074      1.0          13.22  
+
+GATE DECISION: node: false alarms pass, power {'base_d10': np.True_, 'base_d30': np.False_}: FAIL
+weak communities, power ratio: {'weak_d10': np.float64(0.415), 'weak_d10_tri25': np.float64(0.222)}
+validity violations where assumptions hold: none
+share of hidden edges replaced by one walk: {'base_d30': 0.103, 'null_tri0': 0.501, 'null_tri25': 0.165, 'null_tri50': 0.024, 'null_tri25_fixed_count': 0.456, 'null_tri50_fixed_count': 0.416, 'null_tri80': 0.007, 'null_tri80_x6': 0.0, 'base_d10': 0.507, 'weak_d10': 0.586, 'sizes_d10': 0.53, 'weak_d10_tri25': 0.196, 'sizes_d10_tri25': 0.176}

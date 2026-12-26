@@ -1,0 +1,16 @@
+{
+ "frozen_at": "2026-12-20T09:10:24+01:00",
+ "sha256": {
+  "configs/calibration.json": "6917fb8bc518d7817847bb128ac6f42f871d80646a201735169d2e2f8e1b9399",
+  "experiments/calibration.py": "b11fa1ae60b78603a0c6234f05aa74dd781bad2ecd27e118903f205ba5e7ccc2",
+  "experiments/analyse_calibration.py": "7843fa05a27c3365e0ce48d9a7faab9a7468ebadbc6d5d441003de7a3104f393",
+  "data/generators.py": "323b1e03f7da8414f98ce212786f78d75626d503ec4a7e1315e3ebbca097f690",
+  "docs/04_calibration_protocol.md": "d8fdab4e839358cd778e3ba2d776abb1acac80593e61af0f156eaac58dc4e53b",
+  "docs/03_proofs.md": "005b4bb5473d9e929b89ff88ede49d216350a375682254a3222e201412182646",
+  "algorithms/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "algorithms/identifiability.py": "b1b899d50a3a8cbfdc55a897a501c956bf51502746bfcec4dbe0383bb5f3abb4",
+  "algorithms/multiple_testing.py": "a088b819a89e77ca511da9ae786aa532eb249318eb299f75e448bfc16d24fa50",
+  "algorithms/splitting.py": "efe3d5469ad600f5d700249c55a7963b8be0a0321f77dda5b51ad5040da8d211",
+  "algorithms/swap_test.py": "4cd14062cba45a64892bc4a9f44f02151bceea42036c3e446ee8b41890062c30"
+ }
+}
